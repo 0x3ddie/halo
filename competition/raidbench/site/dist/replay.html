@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raid replays | ClashBench</title>
+  <meta name="description" content="Compare the same army entering a simulated base from two directions. Watch the raids side by side or scrub through each second.">
+  <link rel="icon" href="kit/assets/logo-mark.svg">
+  <link rel="stylesheet" href="kit/tokens/tokens.css">
+  <link rel="stylesheet" href="kit/components/components.css">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="replay.css">
+  <script src="art/game/catalog.js" defer></script><script src="artwork.js" defer></script><script src="site.js" defer></script>
+  <script>window.raidData={}</script>
+  <script defer src="data/replays/900001.js"></script>
+  <script defer src="data/replays/900002.js"></script>
+  <script defer src="replay.js"></script>
+</head>
+<body class="cb-root">
+<header data-header></header>
+<main id="main" class="cb-container replay">
+  <div class="rp-title">
+    <h1 class="cb-h2">Raid replays</h1>
+    <div class="rp-options" role="group" aria-label="Select a base">
+      <button type="button" class="cb-pill" data-base="900001">Base 02</button>
+      <button type="button" class="cb-pill" data-base="900002">Base 03</button>
+    </div>
+  </div>
+  <p class="rp-description">The same dragon army attacks from two sides.</p>
+  <section aria-label="Synchronized playback" class="rp-controls">
+    <button class="rp-play cb-btn" type="button" id="rp-play" aria-label="Play both replays"><span aria-hidden="true"></span><b>Play</b></button>
+    <div class="rp-progress">
+      <output id="rp-clock" for="rp-seek">0:00</output>
+      <input id="rp-seek" type="range" aria-label="Replay position" min="0" max="180" step="1" value="0">
+      <span>3:00</span>
+    </div>
+    <button type="button" id="rp-speed" class="rp-minor" aria-label="Playback speed, 2 times">2×</button>
+    <button type="button" id="rp-end" class="rp-minor">Final score</button>
+  </section>
+  <div class="rp-compare" id="rp-compare"></div>
+  <div class="rp-legend">
+    <span><i class="rp-attacker"></i>Attackers</span><span><i class="rp-guard"></i>Defenders</span>
+    <span><i class="rp-spell"></i>Active spells</span><span><i class="rp-hp"></i>Health remaining</span>
+  </div>
+  <div class="rp-explain">
+    <div><h2 class="cb-h3">How the raids ended</h2><p id="rp-summary"></p></div>
+    <a class="cb-btn cb-btn--small" id="rp-scout" href="scout.html">Scout this base</a>
+  </div>
+  <p class="cb-caption rp-caption">Each frame lasts one simulated second. Select a building to check its health.</p>
+</main>
+<footer data-footer></footer>
+</body>
+</html>

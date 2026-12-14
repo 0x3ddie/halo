@@ -1,0 +1,71 @@
+/* ClashBench design tokens. Light theme. */
+:root {
+  /* Color */
+  --cb-ground: #FFFFFF;
+  --cb-surface: #F4F4F4;
+  --cb-ink: #111111;
+  --cb-ink-2: #3D3D3D;
+  --cb-muted: #5F5F5F;
+  --cb-line: #E8E8E8;
+  --cb-line-soft: #EFEFEF;
+  --cb-baseline: #B5B5B5;
+  --cb-on-ink: #FFFFFF;
+  --cb-on-ink-muted: #BDBDBD;
+  --cb-code-text: #E8E8E8;
+  --cb-code-line: #333333;
+
+  /* Accent: fill only, never text on white. Swap --cb-accent to retheme. */
+  --cb-accent-gold: #FFC83D;
+  --cb-accent-green: #9BE06A;
+  --cb-accent-blue: #8CC4FF;
+  --cb-accent-pink: #F59BE6;
+  --cb-accent: var(--cb-accent-gold);
+
+  /* Tints for card art and panels */
+  --cb-tint-peach: #FFE3D6;
+  --cb-tint-sky: #DCEBFF;
+  --cb-tint-butter: #FFF1C2;
+  --cb-tint-orchid: #F9DDF5;
+  --cb-tint-meadow: #DDF1C4;
+
+  /* Type */
+  --cb-font-sans: Inter, system-ui, sans-serif;
+  --cb-font-mono: ui-monospace, Menlo, Consolas, monospace;
+  --cb-weight-regular: 400;
+  --cb-weight-medium: 500;
+  --cb-weight-semibold: 600;
+  --cb-weight-bold: 700;
+  --cb-size-display: clamp(40px, 6vw, 84px);
+  --cb-size-h2: clamp(30px, 3.6vw, 48px);
+  --cb-size-h3: 26px;
+  --cb-size-lead: 20px;
+  --cb-size-body: 17px;
+  --cb-size-small: 16px;
+  --cb-size-caption: 15px;
+  --cb-size-label: 14px;
+  --cb-size-code: 13px;
+
+  /* Shape */
+  --cb-radius-pill: 999px;
+  --cb-radius-panel: 32px;
+  --cb-radius-card: 24px;
+  --cb-radius-inset: 20px;
+  --cb-radius-logo: 9px;
+  --cb-radius-bar: 5px;
+
+  /* Space */
+  --cb-space-1: 8px;
+  --cb-space-2: 12px;
+  --cb-space-3: 16px;
+  --cb-space-4: 20px;
+  --cb-space-5: 24px;
+  --cb-space-6: 28px;
+  --cb-space-7: 36px;
+  --cb-space-8: 48px;
+  --cb-space-section: 96px;
+
+  /* Layout */
+  --cb-container: 1200px;
+  --cb-gutter: 24px;
+  --cb-touch-min: 44px;
+}

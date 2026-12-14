@@ -1,0 +1,203 @@
+{
+  "episode_sha256": "8750d3be7245a31b7c626b62f04382ad7b5a306153905db9cc24e2e3f26244d2",
+  "model": "thinkingmachines/inkling-2-mini",
+  "service": "openrouter",
+  "army": {
+    "super_witch": 6,
+    "super_yeti": 3
+  },
+  "housing": 345,
+  "valid_deployments": 2,
+  "invalid_responses": 0,
+  "ticks": 34,
+  "hall_destroyed": false,
+  "first_deployment": {
+    "type": "deploy",
+    "unit": "super_witch",
+    "count": 6,
+    "side": "W",
+    "slot": 2
+  },
+  "comparisons": [
+    {
+      "condition": "original scripted west (mixed army)",
+      "planning_rollouts": 0,
+      "stars": 0,
+      "destruction_pct": 12.371,
+      "destroyed": 12,
+      "total_buildings": 97,
+      "done": true,
+      "ticks": 42
+    },
+    {
+      "condition": "original scripted search (mixed army)",
+      "planning_rollouts": 20,
+      "stars": 0,
+      "destruction_pct": 11.34,
+      "destroyed": 11,
+      "total_buildings": 97,
+      "done": true,
+      "ticks": 54
+    },
+    {
+      "condition": "original scripted west (air army)",
+      "planning_rollouts": 0,
+      "stars": 0,
+      "destruction_pct": 9.278,
+      "destroyed": 9,
+      "total_buildings": 97,
+      "done": true,
+      "ticks": 37
+    },
+    {
+      "condition": "scripted west (Inkling army)",
+      "planning_rollouts": 0,
+      "stars": 0,
+      "destruction_pct": 8.247,
+      "destroyed": 8,
+      "total_buildings": 97,
+      "done": true,
+      "ticks": 34
+    },
+    {
+      "condition": "scripted search (Inkling army)",
+      "planning_rollouts": 20,
+      "stars": 0,
+      "destruction_pct": 9.278,
+      "destroyed": 9,
+      "total_buildings": 97,
+      "done": true,
+      "ticks": 39
+    },
+    {
+      "condition": "base Inkling (own army)",
+      "planning_rollouts": 0,
+      "stars": 0,
+      "destruction_pct": 8.247,
+      "destroyed": 8,
+      "total_buildings": 97,
+      "done": true,
+      "ticks": 34
+    }
+  ],
+  "map_seed": 0,
+  "model_condition": "Untuned model served by OpenRouter. Structured JSON replies, minimal reasoning, temperature 0 and sampling seed 0. Up to three draft corrections allowed, none used.",
+  "simulator_commit": "0c2b4c93898da7c934059a2dfd00652ad53710d4",
+  "attempts": [
+    {
+      "condition": "inkling-base",
+      "draft_error": "missing final JSON text",
+      "result": {
+        "stars": 0,
+        "destruction_pct": 0.0,
+        "destroyed": 0,
+        "total_buildings": 97,
+        "done": true,
+        "ticks": 0
+      },
+      "calls": [
+        {
+          "phase": "scout/draft",
+          "tick": 0,
+          "model": "thinkingmachines/inkling-2-mini",
+          "provider": "Chutes",
+          "finish_reason": "length",
+          "response_format": null,
+          "reasoning_effort": null,
+          "input_tokens": 6945,
+          "output_tokens": 8192,
+          "reported_usd": "0.000992825"
+        }
+      ]
+    },
+    {
+      "condition": "inkling-base-feedback",
+      "draft_error": "missing final JSON text",
+      "result": {
+        "stars": 0,
+        "destruction_pct": 0.0,
+        "destroyed": 0,
+        "total_buildings": 97,
+        "done": true,
+        "ticks": 0
+      },
+      "calls": [
+        {
+          "phase": "scout/draft",
+          "tick": 0,
+          "model": "thinkingmachines/inkling-2-mini",
+          "provider": "PrimeIntellect",
+          "finish_reason": "length",
+          "response_format": null,
+          "reasoning_effort": null,
+          "input_tokens": 6945,
+          "output_tokens": 8192,
+          "reported_usd": "0.00238278"
+        },
+        {
+          "phase": "scout/draft",
+          "tick": 0,
+          "model": "thinkingmachines/inkling-2-mini",
+          "provider": "Chutes",
+          "finish_reason": "length",
+          "response_format": null,
+          "reasoning_effort": null,
+          "input_tokens": 6976,
+          "output_tokens": 8192,
+          "reported_usd": "0.0009936"
+        }
+      ]
+    },
+    {
+      "condition": "inkling-base-structured",
+      "draft_error": null,
+      "result": {
+        "stars": 0,
+        "destruction_pct": 8.247,
+        "destroyed": 8,
+        "total_buildings": 97,
+        "done": true,
+        "ticks": 34
+      },
+      "calls": [
+        {
+          "phase": "scout/draft",
+          "tick": 0,
+          "model": "thinkingmachines/inkling-2-mini",
+          "provider": "PrimeIntellect",
+          "finish_reason": "stop",
+          "response_format": "json_schema",
+          "reasoning_effort": "minimal",
+          "input_tokens": 7437,
+          "output_tokens": 849,
+          "reported_usd": "0.00064998"
+        },
+        {
+          "phase": "deployment",
+          "tick": 0,
+          "model": "thinkingmachines/inkling-2-mini",
+          "provider": "PrimeIntellect",
+          "finish_reason": "stop",
+          "response_format": "json_schema",
+          "reasoning_effort": "minimal",
+          "input_tokens": 5763,
+          "output_tokens": 962,
+          "reported_usd": "0.00057666"
+        },
+        {
+          "phase": "deployment",
+          "tick": 1,
+          "model": "thinkingmachines/inkling-2-mini",
+          "provider": "Chutes",
+          "finish_reason": "stop",
+          "response_format": "json_schema",
+          "reasoning_effort": "minimal",
+          "input_tokens": 5517,
+          "output_tokens": 485,
+          "reported_usd": "0.000186425"
+        }
+      ]
+    }
+  ],
+  "reported_total_usd": "0.005782270"
+}

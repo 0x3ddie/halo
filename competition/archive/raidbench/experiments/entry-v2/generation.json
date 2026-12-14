@@ -1,0 +1,26 @@
+{
+  "families": {
+    "paired_rooms": 667,
+    "central_keep": 667,
+    "broken_lanes": 666
+  },
+  "boards": 2000,
+  "raids": 8000,
+  "grpo_groups": 2000,
+  "sft_examples": 1909,
+  "sft_labels": {
+    "S": 716,
+    "N": 269,
+    "W": 371,
+    "E": 553
+  },
+  "tied_boards": 91,
+  "max_matching_buildings": 26,
+  "sha256": {
+    "train-grpo-matched.jsonl": "3b92a76736a0b1ad90c4a0f49b13f56f3fb676957b8f7d7f45a5019a512b6952",
+    "train-sft.jsonl": "62dcf70b20d7c68a3d12ad2843164fb1e05c1fb8ecdf6c9c5d367000e97e5e52",
+    "train-grpo.jsonl": "38c53b9cf51f0658da7305c3fb707da420c7a78ae417fc3e197c77ded1406ebe",
+    "origins.jsonl": "0db27d4cf22aaed4c0674a475c8256920963d1f07533a8016d1d60ab0e9048c2",
+    "scores.jsonl": "a40bef66832c54c0658adf35993e752e2cecee03d77ee70034bcd58cd0f43b41"
+  }
+}

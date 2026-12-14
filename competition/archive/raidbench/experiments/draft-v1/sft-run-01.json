@@ -1,0 +1,45 @@
+{
+  "run_id": "20261207-112517Z-226c82ace8d3-f80545",
+  "training_commit": "58374b698dc2da1a9459ff7a2bd33ae2055caeb7",
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "model_revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+  "modal_app": "(removed: the address named the Modal workspace)",
+  "modal_call_id": "fc-01M9840PA8HSESYP2KG4MVC13Z",
+  "volume": "halo-inkling-raid-drafts",
+  "checkpoint": "runs/20261207-112517Z-226c82ace8d3-f80545/adapter/checkpoint-229",
+  "gpu": "H200",
+  "gpu_count": 1,
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "training_examples": 229,
+  "training_data_sha256": "226c82ace8d3b782f5cf6d7a2aac091899387e5861686e5594970998bb64ebc1",
+  "loss_mask_audit": {
+    "rows": 229,
+    "supervised_tokens": 36526,
+    "prompt_tokens_ignored": 1672739
+  },
+  "training": {
+    "expected_steps": 229,
+    "global_step": 229,
+    "epoch": 1.0,
+    "logged_step_losses": 229,
+    "first_logged_loss": 1.0975109338760376,
+    "last_logged_loss": 0.028652068227529526,
+    "train_loss": 0.1145,
+    "train_runtime": 652.5
+  },
+  "verified_adapter": {
+    "sha256": "b48dab8e6fa59f96ba04006d608dad245cb5b30dada2718681d000d08b9a8b95",
+    "parameter_count": 7716864,
+    "rank": 16,
+    "alpha": 32,
+    "tensor_counts_by_dtype": {
+      "BF16": 240
+    },
+    "nonzero_B_values": 2998272
+  },
+  "evaluation": {
+    "development_bases_played_with_checkpoint": 0,
+    "test_bases_played_with_checkpoint": 0,
+    "frozen_test_size": 40
+  }
+}

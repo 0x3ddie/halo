@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Player-built TH19 bases | ClashBench</title>
+<link rel="icon" href="kit/assets/logo-mark.svg">
+<link rel="stylesheet" href="kit/tokens/tokens.css"><link rel="stylesheet" href="kit/components/components.css">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="home.css"><link rel="stylesheet" href="pairs.css">
+<script defer src="site.js"></script><script defer src="art/game/catalog.js"></script><script defer src="artwork.js"></script>
+<script defer src="village.js"></script><script defer src="data/meta.js"></script><script defer src="meta.js"></script>
+</head><body class="cb-root"><header data-header></header>
+<main class="cb-container pairs" id="main">
+<h1 class="cb-display">Player-built TH19 bases</h1>
+<p>We imported 12 Clash of Clans layouts from Goofy Goblins. Each Inkling model chose where to send the same dragon army. The raids run in our simulator.</p>
+<div class="filters" style="grid-template-columns:1fr;max-width:440px"><label>Published layout<select id="village"></select></label></div>
+<div class="experiment">
+<div><figure class="village-panel"><svg class="village-art"></svg><figcaption class="figure-name">350 wall tiles</figcaption></figure>
+<p class="note"><a id="source"></a> <span id="credit"></span></p></div>
+<div aria-live="polite"><h2 id="name"></h2>
+<table><thead><tr><th>Inkling</th><th>Entries</th><th>Stars</th><th>Damage</th></tr></thead><tbody id="local"></tbody></table>
+<p class="note">Each letter is one entry choice, in seed order. N is north, E east, S south and W west.</p>
+<p id="best"></p></div></div>
+<section><h2>Across all 12 bases</h2>
+<table><thead><tr><th>Policy</th><th>Stars</th><th>Destruction</th></tr></thead><tbody id="means"></tbody></table>
+<p>Each model made 60 choices. We scored each choice across five simulator seeds. The fixed-side comparison uses the best single side selected after scoring all 12 bases.</p>
+<details><summary>What came from the game?</summary>
+<p>Each published plan contains 500 placements. We checked the detailed coordinates against the publisher’s compact map and kept the walls, buildings and traps in place. The creators describe some layouts as anti-meta or Legend designs. We have no independent ranking or live defense logs.</p>
+<p>The layouts omit upgrade levels. We use the simulator’s max-level TH19 profiles, with approximations for special abilities. We standardize defense variants, including the guardian and spell towers. These results measure the layouts under those assumptions.</p>
+<p id="modes"></p>
+<p>These bases are separate from the synthetic development set and were never used for training. No live game attacks were performed.</p></details>
+<a href="downloads/meta.json" download>Download coordinates and results</a></section>
+</main><footer data-footer></footer></body></html>

@@ -1,0 +1,24 @@
+{
+  "openings": {
+    "task": "suite",
+    "model": "thinkingmachines/Inkling-2-Mini",
+    "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+    "dataset_sha256": "4ef887c9c0dd5cf47365b5856837364be30ae65908da73d1e9910b6a4e7f2118",
+    "exact_inference_prefixes": 160,
+    "ceiling": 8192,
+    "max_total_tokens": 6594,
+    "rows_fitting": 160,
+    "config_max_length": 6656
+  },
+  "spells": {
+    "task": "suite",
+    "model": "thinkingmachines/Inkling-2-Mini",
+    "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+    "dataset_sha256": "88577694b5078fc3705414094a7bb136058ac0d3c18613862792f162673de1c6",
+    "exact_inference_prefixes": 356,
+    "ceiling": 8192,
+    "max_total_tokens": 5240,
+    "rows_fitting": 356,
+    "config_max_length": 5376
+  }
+}

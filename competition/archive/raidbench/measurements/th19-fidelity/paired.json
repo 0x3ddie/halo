@@ -1,0 +1,67 @@
+{
+  "ruleset": "home-village-strategy-v3",
+  "seeds": [
+    9101,
+    9102,
+    9103,
+    9104,
+    9105
+  ],
+  "layouts": 12,
+  "replayed": 60,
+  "previous": {
+    "n": 60,
+    "stars": 2.783333333333333,
+    "destruction": 98.00686666666667,
+    "triples": 47,
+    "zero": 0
+  },
+  "modes": {
+    "spell-tower/unspecified": 17,
+    "guardian-shrine/logger": 8,
+    "hero-banner/barbarian-king": 12,
+    "hero-banner/archer-queen": 12,
+    "hero-banner/minion-prince": 12,
+    "hero-banner/dragon-duke": 8,
+    "inferno-tower/multi": 27,
+    "x-bow/ground-air": 25,
+    "spell-tower/invisibility": 3,
+    "spell-tower/rage": 2,
+    "inferno-tower/single": 1,
+    "x-bow/unspecified": 21,
+    "spell-tower/poison": 2,
+    "inferno-tower/unspecified": 8,
+    "guardian-shrine/smasher": 3,
+    "x-bow/ground": 2,
+    "hero-banner/grand-warden": 4,
+    "guardian-shrine/unspecified": 1
+  },
+  "current": {
+    "n": 60,
+    "stars": 0.35,
+    "destruction": 38.608183333333336,
+    "triples": 0,
+    "zero": 43
+  },
+  "instant": {
+    "n": 60,
+    "stars": 1.6333333333333333,
+    "destruction": 73.29895,
+    "triples": 3,
+    "zero": 3
+  },
+  "one_second": {
+    "n": 60,
+    "stars": 1.1,
+    "destruction": 53.2818,
+    "triples": 0,
+    "zero": 17
+  },
+  "spread": {
+    "n": 60,
+    "stars": 0.5833333333333334,
+    "destruction": 45.36083333333333,
+    "triples": 0,
+    "zero": 34
+  }
+}

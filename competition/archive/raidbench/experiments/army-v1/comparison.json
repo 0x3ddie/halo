@@ -1,0 +1,386 @@
+{
+  "army": {
+    "base": {
+      "stars": 1.35,
+      "destruction_pct": 52.14285,
+      "valid": 1,
+      "triples": 0,
+      "armies": {
+        "{\"headhunter\": 45, \"ice_hound\": 2}": 1,
+        "{\"apprentice_warden\": 16, \"ice_golem\": 2}": 1,
+        "{\"lava_hound\": 5, \"super_bowler\": 6}": 1,
+        "{\"golem\": 4, \"lava_hound\": 7}": 1,
+        "{\"electro_titan\": 1, \"super_barbarian\": 64}": 1,
+        "{\"golem\": 5, \"super_yeti\": 5}": 1,
+        "{\"barbarian\": 1, \"super_archer\": 29}": 1,
+        "{\"ruin_witch\": 6, \"super_miner\": 8}": 1,
+        "{\"barbarian\": 30, \"golem\": 10}": 1,
+        "{\"electro_dragon\": 10, \"super_barbarian\": 5}": 1,
+        "{\"super_miner\": 12, \"valkyrie\": 8}": 1,
+        "{\"electro_titan\": 10, \"super_wall_breaker\": 1}": 1,
+        "{\"golem\": 10, \"super_witch\": 1}": 1,
+        "{\"electro_dragon\": 1, \"super_dragon\": 8}": 1,
+        "{\"pekka\": 7, \"super_witch\": 4}": 1,
+        "{\"ice_hound\": 5, \"minion\": 76}": 1,
+        "{\"super_bowler\": 5, \"super_valkyrie\": 10}": 1,
+        "{\"giant\": 5, \"yeti\": 18}": 1,
+        "{\"meteor_golem\": 7, \"root_rider\": 3}": 1,
+        "{\"super_valkyrie\": 12, \"super_wall_breaker\": 14}": 1,
+        "{\"electro_titan\": 10, \"super_barbarian\": 6}": 1,
+        "{\"super_hog_rider\": 5, \"super_minion\": 24}": 1,
+        "{\"meteor_golem\": 1, \"super_bowler\": 10}": 1,
+        "{\"inferno_dragon\": 2, \"super_dragon\": 8}": 1,
+        "{\"ice_golem\": 18, \"meteor_golem\": 2}": 1,
+        "{\"baby_dragon\": 10, \"electro_dragon\": 8}": 1,
+        "{\"super_dragon\": 2, \"super_giant\": 27}": 1,
+        "{\"balloon\": 5, \"yeti\": 18}": 1,
+        "{\"barbarian\": 2, \"super_yeti\": 10}": 1,
+        "{\"rocket_balloon\": 12, \"thrower\": 16}": 1,
+        "{\"super_yeti\": 10, \"wall_breaker\": 1}": 1,
+        "{\"ice_hound\": 8, \"thrower\": 2}": 1,
+        "{\"electro_dragon\": 7, \"thrower\": 8}": 1,
+        "{\"super_bowler\": 9, \"super_wall_breaker\": 8}": 1,
+        "{\"baby_dragon\": 2, \"furnace\": 18}": 1,
+        "{\"golem\": 10, \"super_dragon\": 1}": 1,
+        "{\"dragon\": 5, \"inferno_dragon\": 16}": 1,
+        "{\"apprentice_warden\": 15, \"meteor_golem\": 1}": 1,
+        "{\"meteor_golem\": 6, \"super_dragon\": 2}": 1,
+        "{\"super_archer\": 12, \"super_barbarian\": 41}": 1,
+        "{\"meteor_golem\": 4, \"super_archer\": 14}": 1,
+        "{\"golem\": 9, \"super_dragon\": 2}": 1,
+        "{\"super_archer\": 12, \"super_hog_rider\": 17}": 1,
+        "{\"giant\": 64, \"super_bowler\": 1}": 1,
+        "{\"super_archer\": 12, \"super_dragon\": 5}": 1,
+        "{\"headhunter\": 58, \"minion\": 2}": 1,
+        "{\"apprentice_warden\": 1, \"furnace\": 18}": 1,
+        "{\"super_bowler\": 1, \"super_dragon\": 8}": 1,
+        "{\"root_rider\": 12, \"thrower\": 7}": 1,
+        "{\"super_minion\": 8, \"super_yeti\": 7}": 1,
+        "{\"headhunter\": 22, \"yeti\": 12}": 1,
+        "{\"super_bowler\": 8, \"super_wall_breaker\": 14}": 1,
+        "{\"electro_dragon\": 1, \"super_bowler\": 10}": 1,
+        "{\"apprentice_warden\": 1, \"dragon\": 16}": 1,
+        "{\"inferno_dragon\": 15, \"thrower\": 7}": 1,
+        "{\"ice_hound\": 2, \"super_archer\": 22}": 1,
+        "{\"lava_hound\": 6, \"super_miner\": 6}": 1,
+        "{\"super_archer\": 12, \"thrower\": 13}": 1,
+        "{\"electro_dragon\": 9, \"super_wall_breaker\": 8}": 1,
+        "{\"meteor_golem\": 8, \"minion\": 2}": 1
+      }
+    },
+    "sft": {
+      "stars": 2.65,
+      "destruction_pct": 93.26008333333334,
+      "valid": 1,
+      "triples": 41,
+      "armies": {
+        "{\"electro_dragon\": 9, \"minion\": 41}": 4,
+        "{\"electro_dragon\": 11, \"minion\": 11}": 35,
+        "{\"baby_dragon\": 2, \"electro_dragon\": 11}": 1,
+        "{\"dragon\": 1, \"electro_dragon\": 11}": 4,
+        "{\"dragon\": 4, \"electro_dragon\": 9}": 1,
+        "{\"electro_dragon\": 10, \"minion\": 26}": 3,
+        "{\"electro_dragon\": 7, \"super_bowler\": 4}": 1,
+        "{\"electro_dragon\": 7, \"minion\": 71}": 3,
+        "{\"electro_dragon\": 10, \"ice_golem\": 3}": 1,
+        "{\"electro_dragon\": 9, \"rocket_balloon\": 10}": 1,
+        "{\"dragon_rider\": 3, \"electro_dragon\": 9}": 1,
+        "{\"headhunter\": 13, \"minion\": 137}": 1,
+        "{\"dragon\": 1, \"furnace\": 18}": 1,
+        "{\"dragon_rider\": 12, \"electro_dragon\": 1}": 1,
+        "{\"dragon\": 5, \"electro_dragon\": 8}": 1,
+        "{\"bowler\": 3, \"electro_dragon\": 11}": 1
+      }
+    },
+    "script": {
+      "stars": 2.0833333333333335,
+      "destruction_pct": 77.83875,
+      "valid": 1
+    },
+    "paired": {
+      "wins": 48,
+      "ties": 11,
+      "losses": 1
+    },
+    "seed_star_deltas": {
+      "17": 1.5833333333333333,
+      "29": 1.4166666666666667,
+      "53": 1.4166666666666667,
+      "71": 0.9166666666666666,
+      "97": 1.1666666666666667
+    },
+    "board_star_deltas": {
+      "1": 2,
+      "2": 2,
+      "3": 1.8,
+      "4": 1.6,
+      "5": 0.6,
+      "6": 0.6,
+      "7": 1.6,
+      "8": 1.4,
+      "9": 1.8,
+      "10": 0.2,
+      "11": 1.4,
+      "12": 0.6
+    }
+  },
+  "scout": {
+    "base": {
+      "stars": 1.75,
+      "destruction_pct": 72.56403333333333,
+      "valid": 1,
+      "hall_correct": 60,
+      "coverage_correct": 32
+    },
+    "sft": {
+      "stars": 1.8833333333333333,
+      "destruction_pct": 74.32226666666666,
+      "valid": 1,
+      "hall_correct": 60,
+      "coverage_correct": 12
+    },
+    "script": {
+      "stars": 1.4166666666666667,
+      "destruction_pct": 69.96333333333334,
+      "valid": 1
+    },
+    "paired": {
+      "wins": 9,
+      "ties": 50,
+      "losses": 1
+    },
+    "seed_star_deltas": {
+      "17": 0.16666666666666666,
+      "29": 0.08333333333333333,
+      "53": 0.16666666666666666,
+      "71": 0.25,
+      "97": 0
+    },
+    "board_star_deltas": {
+      "1": 0.2,
+      "2": 0.2,
+      "3": 0,
+      "4": -0.2,
+      "5": 0.4,
+      "6": 0.4,
+      "7": 0.2,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0.4
+    }
+  },
+  "plan": {
+    "base": {
+      "stars": 1.8,
+      "destruction_pct": 68.93766666666667,
+      "valid": 1
+    },
+    "sft": {
+      "stars": 1.8333333333333333,
+      "destruction_pct": 73.51646666666666,
+      "valid": 1
+    },
+    "script": {
+      "stars": 1.5,
+      "destruction_pct": 65.29308333333333,
+      "valid": 1
+    },
+    "paired": {
+      "wins": 12,
+      "ties": 38,
+      "losses": 10
+    },
+    "seed_star_deltas": {
+      "17": 0.16666666666666666,
+      "29": 0,
+      "53": 0,
+      "71": 0.08333333333333333,
+      "97": -0.08333333333333333
+    },
+    "board_star_deltas": {
+      "1": 0.2,
+      "2": 0.4,
+      "3": 0.2,
+      "4": 0.4,
+      "5": 0.4,
+      "6": -0.6,
+      "7": 0.2,
+      "8": 0,
+      "9": -0.4,
+      "10": 0,
+      "11": -0.2,
+      "12": -0.2
+    }
+  },
+  "adapt": {
+    "base": {
+      "stars": 1.9833333333333334,
+      "destruction_pct": 76.20868333333334,
+      "valid": 1
+    },
+    "sft": {
+      "stars": 2.1166666666666667,
+      "destruction_pct": 77.0695,
+      "valid": 1
+    },
+    "script": {
+      "stars": 2,
+      "destruction_pct": 76.923,
+      "valid": 1
+    },
+    "paired": {
+      "wins": 9,
+      "ties": 50,
+      "losses": 1
+    },
+    "seed_star_deltas": {
+      "17": 0.08333333333333333,
+      "29": 0.08333333333333333,
+      "53": 0.08333333333333333,
+      "71": 0.16666666666666666,
+      "97": 0.25
+    },
+    "board_star_deltas": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0.6,
+      "7": 0,
+      "8": 1,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0
+    }
+  },
+  "full": {
+    "base": {
+      "stars": 0.7166666666666667,
+      "destruction_pct": 39.6337,
+      "valid": 1,
+      "triples": 0,
+      "armies": {
+        "{\"electro_dragon\": 8, \"wall_breaker\": 56}": 1,
+        "{\"super_witch\": 1, \"super_yeti\": 8}": 1,
+        "{\"golem\": 1, \"miner\": 53}": 1,
+        "{\"ice_hound\": 4, \"super_dragon\": 4}": 1,
+        "{\"super_bowler\": 6, \"super_valkyrie\": 8}": 1,
+        "{\"apprentice_warden\": 11, \"ice_hound\": 3}": 1,
+        "{\"apprentice_warden\": 1, \"super_dragon\": 8}": 1,
+        "{\"giant\": 58, \"lava_hound\": 2}": 1,
+        "{\"super_miner\": 5, \"super_wizard\": 23}": 1,
+        "{\"super_bowler\": 1, \"super_witch\": 8}": 1,
+        "{\"archer\": 1, \"baby_dragon\": 35}": 1,
+        "{\"ice_golem\": 15, \"super_yeti\": 3}": 1,
+        "{\"miner\": 6, \"super_barbarian\": 63}": 1,
+        "{\"rocket_balloon\": 8, \"super_wall_breaker\": 36}": 1,
+        "{\"bowler\": 6, \"giant\": 63}": 1,
+        "{\"golem\": 1, \"super_dragon\": 8}": 1,
+        "{\"apprentice_warden\": 1, \"super_bowler\": 11}": 1,
+        "{\"baby_dragon\": 10, \"balloon\": 50}": 1,
+        "{\"miner\": 6, \"super_miner\": 13}": 1,
+        "{\"apprentice_warden\": 11, \"super_barbarian\": 25}": 1,
+        "{\"ice_golem\": 15, \"super_hog_rider\": 10}": 1,
+        "{\"super_bowler\": 9, \"super_wall_breaker\": 8}": 1,
+        "{\"electro_titan\": 3, \"meteor_golem\": 6}": 1,
+        "{\"super_archer\": 17, \"super_miner\": 6}": 1,
+        "{\"electro_titan\": 8, \"super_bowler\": 3}": 2,
+        "{\"electro_dragon\": 10, \"pekka\": 2}": 1,
+        "{\"pekka\": 1, \"super_dragon\": 8}": 2,
+        "{\"goblin\": 2, \"super_yeti\": 10}": 1,
+        "{\"ice_hound\": 8, \"ruin_witch\": 1}": 1,
+        "{\"electro_dragon\": 4, \"super_bowler\": 7}": 1,
+        "{\"archer\": 2, \"bowler\": 58}": 1,
+        "{\"inferno_dragon\": 13, \"super_minion\": 12}": 1,
+        "{\"ice_hound\": 7, \"super_dragon\": 1}": 1,
+        "{\"electro_titan\": 8, \"inferno_dragon\": 6}": 1,
+        "{\"inferno_dragon\": 3, \"lava_hound\": 10}": 1,
+        "{\"golem\": 1, \"meteor_golem\": 8}": 1,
+        "{\"ice_hound\": 5, \"super_bowler\": 5}": 1,
+        "{\"archer\": 208, \"witch\": 12}": 1,
+        "{\"electro_titan\": 8, \"meteor_golem\": 2}": 1,
+        "{\"electro_titan\": 1, \"super_dragon\": 8}": 1,
+        "{\"baby_dragon\": 25, \"super_giant\": 10}": 1,
+        "{\"baby_dragon\": 20, \"super_witch\": 3}": 1,
+        "{\"ice_golem\": 15, \"lava_hound\": 4}": 1,
+        "{\"ice_hound\": 1, \"super_bowler\": 10}": 1,
+        "{\"lava_hound\": 9, \"super_dragon\": 2}": 1,
+        "{\"golem\": 9, \"super_wall_breaker\": 8}": 1,
+        "{\"ice_hound\": 2, \"thrower\": 16}": 1,
+        "{\"minion\": 2, \"yeti\": 19}": 1,
+        "{\"super_bowler\": 5, \"super_giant\": 20}": 1,
+        "{\"electro_titan\": 5, \"meteor_golem\": 4}": 1,
+        "{\"minion\": 2, \"super_yeti\": 9}": 1,
+        "{\"lava_hound\": 8, \"ruin_witch\": 4}": 1,
+        "{\"super_dragon\": 4, \"super_wizard\": 19}": 1,
+        "{\"baby_dragon\": 10, \"inferno_dragon\": 16}": 1,
+        "{\"headhunter\": 25, \"meteor_golem\": 5}": 1,
+        "{\"golem\": 10, \"super_wall_breaker\": 6}": 1,
+        "{\"electro_dragon\": 1, \"ice_hound\": 8}": 1,
+        "{\"ice_hound\": 7, \"yeti\": 2}": 1
+      }
+    },
+    "sft": {
+      "stars": 2.283333333333333,
+      "destruction_pct": 89.96333333333334,
+      "valid": 1,
+      "triples": 26,
+      "armies": {
+        "{\"dragon_rider\": 3, \"electro_dragon\": 9}": 2,
+        "{\"electro_dragon\": 11, \"minion\": 11}": 29,
+        "{\"dragon\": 1, \"electro_dragon\": 11}": 9,
+        "{\"electro_dragon\": 5, \"minion\": 101}": 1,
+        "{\"electro_dragon\": 7, \"super_barbarian\": 28}": 1,
+        "{\"electro_dragon\": 4, \"super_wall_breaker\": 29}": 1,
+        "{\"dragon_rider\": 6, \"electro_dragon\": 6}": 1,
+        "{\"electro_dragon\": 9, \"super_bowler\": 2}": 1,
+        "{\"electro_dragon\": 10, \"minion\": 26}": 3,
+        "{\"electro_dragon\": 4, \"minion\": 116}": 1,
+        "{\"dragon_rider\": 5, \"electro_dragon\": 7}": 1,
+        "{\"electro_dragon\": 9, \"minion\": 41}": 3,
+        "{\"electro_dragon\": 8, \"minion\": 56}": 1,
+        "{\"electro_dragon\": 7, \"rocket_balloon\": 17}": 1,
+        "{\"baby_dragon\": 8, \"electro_dragon\": 9}": 1,
+        "{\"electro_dragon\": 6, \"minion\": 86}": 1,
+        "{\"dragon_rider\": 8, \"electro_dragon\": 5}": 1,
+        "{\"electro_dragon\": 5, \"super_barbarian\": 40}": 1,
+        "{\"electro_dragon\": 4, \"inferno_dragon\": 15}": 1
+      }
+    },
+    "script": {
+      "stars": 1.75,
+      "destruction_pct": 72.80208333333333,
+      "valid": 1
+    },
+    "paired": {
+      "wins": 53,
+      "ties": 6,
+      "losses": 1
+    },
+    "seed_star_deltas": {
+      "17": 1.5,
+      "29": 1.5833333333333333,
+      "53": 1.6666666666666667,
+      "71": 1.5833333333333333,
+      "97": 1.5
+    },
+    "board_star_deltas": {
+      "1": 1.8,
+      "2": 2,
+      "3": 1.4,
+      "4": 1.4,
+      "5": 0.4,
+      "6": 1.4,
+      "7": 1.6,
+      "8": 1.6,
+      "9": 1.6,
+      "10": 2,
+      "11": 2,
+      "12": 1.6
+    }
+  }
+}

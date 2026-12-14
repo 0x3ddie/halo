@@ -1,0 +1,17 @@
+{
+  "base": "thinkingmachines/Inkling-2-Mini",
+  "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+  "adapter_sha256": "b48dab8e6fa59f96ba04006d608dad245cb5b30dada2718681d000d08b9a8b95",
+  "device": "NVIDIA H200",
+  "attention": "inkling2_relative_flex",
+  "transformers": "5.24.1",
+  "torch": "2.11.0+cu130",
+  "peft": "0.22.0",
+  "batch_size": 12,
+  "temperature": 0.2,
+  "top_p": 1,
+  "max_tokens": 4096,
+  "constrained_final": "generic RFC 8259 object syntax; no schema; Inkling thinking channel unrestricted by JSON",
+  "tokenizer_chat_template_sha256": "53a9035f3255945704b5857657cfb00c1165090c0641c4f782a0cbf268cc16dc",
+  "sampling": "independent identically seeded per-row Gumbel max over all legal token IDs, reset each request"
+}

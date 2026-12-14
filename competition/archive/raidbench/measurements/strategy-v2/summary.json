@@ -1,0 +1,49 @@
+{
+  "ruleset": "home-village-strategy-v2",
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "completed_rollouts": 72,
+  "unique_map_seeds": 24,
+  "result_order": [
+    "stars",
+    "destruction_pct"
+  ],
+  "objective": "army composition given the same map and deployment policy",
+  "wins": {
+    "train": {
+      "air": 10,
+      "witch_yeti": 2
+    },
+    "dev": {
+      "air": 4
+    },
+    "test": {
+      "witch_yeti": 1,
+      "air": 7
+    }
+  },
+  "train_sft_rows": 12,
+  "train_preference_rows": 36,
+  "token_audit": {
+    "model": "thinkingmachines/Inkling-2-Mini",
+    "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+    "dataset_sha256": "bd375692fcf7e33e52536fdbf102f747f37bf4a6f135ecc9674ac1b8bfe22cd8",
+    "ceiling": 8192,
+    "max_total_tokens": 7424,
+    "rows_fitting": 12,
+    "config_max_length": 7424
+  },
+  "central_cc_scripted": {
+    "stars": 0,
+    "destruction_pct": 31.959,
+    "destroyed": 31,
+    "total_buildings": 97,
+    "done": true,
+    "ticks": 180
+  },
+  "trained_checkpoint": null
+}

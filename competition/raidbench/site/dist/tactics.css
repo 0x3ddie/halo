@@ -1,0 +1,47 @@
+.tk-bases{display:flex;flex-shrink:0;padding:4px;background:var(--cb-surface);border-radius:40px}
+.tk-bases .cb-pill{background:transparent}
+.tk-bases .cb-pill[aria-pressed=true]{background:var(--cb-ink)}
+.tactics .scout-action{padding-top:1rem}
+.tactics .scout-action h2{margin-bottom:.875rem}
+.tactics .scout-action h2:focus{outline:none}
+.tk-options{display:grid;gap:10px;margin:1.3rem 0 1rem}
+.tk-option{display:flex;align-items:center;gap:16px;padding:.85rem 1.13rem;background:var(--cb-surface);border-radius:20px;border:none;color:#111;text-align:left;width:100%;font-size:1rem;font-weight:600;line-height:1.5}
+.tk-option:hover{background:#eee}
+.tk-option[aria-pressed=true]{background:var(--cb-accent)}
+.tk-option span:first-child{display:grid;place-items:center;background:white;width:34px;height:34px;border-radius:50%;font-size:1rem;flex-shrink:0}
+.tk-option[aria-pressed=true] span:first-child{background:black;color:white}
+.tk-option small{display:block;font-size:.9rem;font-weight:400;color:var(--cb-ink-2)}
+.tk-options.tk-directions{grid-template-columns:1fr 1fr}
+.tk-directions .tk-option{border-radius:999px}
+#tk-commit{display:block;width:100%;margin:1.25rem 0 0}
+#tk-commit:disabled{cursor:default;background:#e8e8e8;color:#666}
+.tk-icons{margin-bottom:1rem;display:flex;gap:1.2rem;align-items:baseline;flex-wrap:wrap;color:#3d3d3d;font-size:1rem}
+.tk-icons b{font-weight:700;font-size:1.1rem;color:#111}
+.tactics .map-legend .tk-blue,.tactics .map-legend .tk-red,.tactics .map-legend .tk-spell{border-radius:50%;background:#285dd4;outline:2px solid #fff}
+.tactics .map-legend .tk-red{background:#b43f40}
+.tactics .map-legend .tk-spell{background:#e39ffc;outline-color:#9b53ae}
+.tactics .map-legend .tk-hp{background:#92f05c;outline:2px solid #203021;height:5px;width:18px}
+.tk-readout{margin-top:.8rem!important}
+.tactics .tk-mark{cursor:pointer}
+.tactics .tk-mark:hover .tk-ring{stroke:#ffc83d;stroke-width:3px}
+.tk-extra{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.5rem;margin-top:.65rem}
+.tk-extra button,.tk-extra a{font-weight:600;padding:.6rem 0;min-height:44px;text-decoration:underline;text-underline-offset:3px;color:var(--cb-ink);align-content:center;background:none;border:none;font-size:.95rem}
+.tk-result-table{margin-top:1rem}
+.tk-result-table .mine{display:block;margin-left:0}
+.tactics .scout-table tbody th{max-width:15rem}
+.tactics .tk-continue{font-size:.93rem;font-weight:600;border:none;background:none;color:#3d3d3d;padding:0;text-decoration:underline;text-underline-offset:3px;margin-top:.55rem}
+@media(max-width:830px){
+ .tactics .scout-action{display:block;grid-row:2;margin:auto;width:100%;max-width:570px;padding-top:0}
+ .tactics .map-area{grid-row:1}
+}
+@media(max-width:530px){
+ .tactics .scout-top h1{font-size:1.65rem}
+ .tk-bases{padding:3px}
+ .tk-bases .cb-pill{font-size:.875rem;padding:8px 12px}
+ .tk-options.tk-directions{gap:8px}.tk-option{padding:.8rem .95rem;gap:12px}
+ .tk-icons{gap:.6rem 1rem}.tk-icons b,.tk-icons{font-size:.95rem}
+ .tk-result-table :is(th,td){padding:.64rem .25rem}
+}
+@media(max-width:350px){
+ .tactics .scout-top h1{font-size:1.35rem}.tk-bases .cb-pill{font-size:.825rem;padding:8px 10px}
+}

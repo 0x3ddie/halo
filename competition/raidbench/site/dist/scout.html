@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scout a base | ClashBench</title>
+  <meta name="description" content="Scout 12 ClashBench development bases, choose an entry side for a fixed dragon army, and compare simulated raids.">
+  <link rel="icon" href="kit/assets/logo-mark.svg">
+  <link rel="stylesheet" href="kit/tokens/tokens.css">
+  <link rel="stylesheet" href="kit/components/components.css">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="scout.css">
+  <script src="art/game/catalog.js" defer></script><script src="artwork.js" defer></script><script src="site.js" defer></script>
+  <script src="data/scouts.js" defer></script>
+  <script src="scout.js" defer></script>
+</head>
+<body class="cb-root" data-page="scout">
+<header data-header></header>
+<main id="main" class="cb-container scout">
+  <div class="scout-top">
+    <h1 class="cb-h2">Scout a base</h1>
+    <button id="my-raids" type="button" aria-haspopup="dialog">My raids <span id="played">0/12</span></button>
+  </div>
+  <div class="scout-grid">
+    <section class="map-area" aria-label="Base map">
+      <div class="map-frame">
+        <div class="map-canvas">
+          <svg id="village" viewBox="0 0 440 440" role="img" aria-label="Village map"></svg>
+          <div id="map-sides"></div>
+        </div>
+        <div class="map-legend">
+          <span><i class="hall-key"></i>Town Hall</span>
+          <span><i class="air-key"></i>Air defense</span>
+          <span><i class="wall-key"></i>Walls</span>
+        </div>
+      </div>
+      <div id="building-info">
+        <label class="building-select"><select id="building" aria-label="Inspect building"></select></label>
+        <p id="stats" aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="scout-action" aria-label="Entry challenge">
+      <div class="base-nav">
+        <button type="button" class="base-back" aria-label="Previous base"></button>
+        <label><select id="base" aria-label="Choose a base"></select></label>
+        <button type="button" class="base-fwd" aria-label="Next base"></button>
+      </div>
+      <div id="choose">
+        <h2 class="cb-h3">Where would you enter?</h2>
+        <p>Choose where to send in 17 dragons and 6 minions. The same controller handles the rest of the raid.</p>
+        <div id="army-preview" class="game-roster"></div><details class="army-info">
+          <summary>See the full army</summary>
+          <dl id="army-detail"></dl>
+        </details>
+        <fieldset id="sides"><legend class="scout-vh">Choose your entry side</legend></fieldset>
+        <button id="attack" class="cb-btn" type="button" disabled>Choose a side</button>
+        <p class="rules">Earn a star for each objective. Destroy the Town Hall, clear half the buildings, and clear the whole base. Destruction breaks ties.</p>
+      </div>
+      <div id="outcome" hidden></div>
+    </section>
+  </div>
+  <noscript>Enable JavaScript to load the 12 simulated development bases and make your picks.</noscript>
+</main>
+<dialog id="scorebox" class="scout-dialog" aria-labelledby="my-title">
+  <div class="box-title">
+    <h2 id="my-title" class="cb-h3">My raids</h2>
+    <form method="dialog"><button type="submit" aria-label="Close my raids" class="close-box"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M3 15 15 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></form>
+  </div>
+  <div id="scorebody"></div>
+  <div id="raid-tools">
+    <button class="cb-btn cb-btn--small" type="button" id="download-answers">Download answers</button>
+    <button class="quiet-btn" id="reset" type="button">Reset my raids</button>
+  </div>
+  <div id="reset-confirm" hidden>
+    <p>Clear your entry choices on all 12 bases in this browser?</p>
+    <button id="clear" class="cb-btn cb-btn--small" type="button">Clear my choices</button>
+    <button class="quiet-btn" id="keep" type="button">Cancel</button>
+  </div>
+</dialog>
+<footer data-footer></footer>
+</body>
+</html>

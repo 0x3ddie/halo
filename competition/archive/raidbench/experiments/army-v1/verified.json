@@ -1,0 +1,19 @@
+{
+  "run": "runs/20261209-135746Z-9259c5bf9258-158d18",
+  "checkpoint": "runs/20261209-135746Z-9259c5bf9258-158d18/adapter/checkpoint-142/",
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "sha256": "25e89f5ff61b1a39b981369a165d20927920e98ea3dae10d960eeb35887b76e4",
+  "dataset_sha256": "9259c5bf92582fe5f38438a7d271f65fc1ddbbb4bc792704d31978138a1cc96f",
+  "parameters": 7716864,
+  "steps": 142,
+  "epoch": 1.0,
+  "loss_mask": {
+    "rows": 566,
+    "supervised_tokens": 31778,
+    "prompt_tokens_ignored": 2770831
+  },
+  "mean_logged_loss": 0.8319852091896702,
+  "first_loss": 1.6789484024047852,
+  "last_loss": 0.49882251024246216,
+  "training_commit": "54c258f5fda0e4925e00b6cc78ebd9237ebb85d9"
+}

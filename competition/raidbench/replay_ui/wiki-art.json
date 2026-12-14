@@ -1,0 +1,672 @@
+{
+  "air_defense": {
+    "page": "https://clashofclans.fandom.com/wiki/Air_Defense",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/4/4f/Air_Defense17.png/revision/latest",
+    "variant": "Level 17",
+    "group": "defenses"
+  },
+  "air_sweeper": {
+    "page": "https://clashofclans.fandom.com/wiki/Air_Sweeper",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/9/9c/Air_Sweeper7.png/revision/latest",
+    "variant": "Level 7",
+    "group": "defenses"
+  },
+  "apprentice_warden": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/3/39/Apprentice_Warden4.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Apprentice_Warden",
+    "variant": "Level 4 field sprite",
+    "group": "troops"
+  },
+  "archer": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/6/63/Archer12.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Archer",
+    "variant": "Level 12 field sprite",
+    "group": "troops"
+  },
+  "archer_queen": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/7/72/Archer_Queen1.png",
+    "page": "https://clashofclans.fandom.com/wiki/Archer_Queen",
+    "variant": "Level 1 illustration",
+    "group": "companions"
+  },
+  "army_camp": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/c/c6/Army_Camp14.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Army_Camp",
+    "variant": "Army Camp level 14",
+    "group": "village"
+  },
+  "b_o_b_s_hut": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/8/80/O.T.T.O_Hut5.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/B.O.B's_Hut",
+    "variant": "B.O.B's Hut (the wiki article uses O.T.T.O Hut5.png)",
+    "group": "village"
+  },
+  "baby_dragon": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/2/29/Baby_Dragon10.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Baby_Dragon",
+    "variant": "Level 10 field sprite",
+    "group": "troops"
+  },
+  "balloon": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/1/18/Balloon11.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Balloon",
+    "variant": "Level 11 field sprite",
+    "group": "troops"
+  },
+  "barbarian": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/1/1c/Barbarian12.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Barbarian",
+    "variant": "Level 12 field sprite",
+    "group": "troops"
+  },
+  "barbarian_king": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/f/fd/Barbarian_King1.png",
+    "page": "https://clashofclans.fandom.com/wiki/Barbarian_King",
+    "variant": "Level 1 illustration",
+    "group": "companions"
+  },
+  "barracks": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/4/41/Barracks19.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Barracks",
+    "variant": "Barracks level 19",
+    "group": "village"
+  },
+  "blacksmith": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/e/e8/Blacksmith9.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Blacksmith",
+    "variant": "Blacksmith level 9",
+    "group": "village"
+  },
+  "bomb_tower": {
+    "page": "https://clashofclans.fandom.com/wiki/Bomb_Tower",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/3/3b/Bomb_Tower13.png/revision/latest",
+    "variant": "Level 13",
+    "group": "defenses"
+  },
+  "bowler": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/f/f6/Bowler8.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Bowler",
+    "variant": "Level 8 field sprite",
+    "group": "troops"
+  },
+  "builder_s_hut": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/f/fa/Builders_Hut9.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Builder's_Hut",
+    "variant": "Builder's Hut level 9",
+    "group": "village"
+  },
+  "cannon": {
+    "page": "https://clashofclans.fandom.com/wiki/File:Cannon21.png",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/8/8d/Cannon21.png/revision/latest",
+    "variant": "Level 21 Home Village Cannon, normal mode. The reference layout does not specify a cannon level.",
+    "group": "defenses"
+  },
+  "clan_castle": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/4/4c/Clan_Castle15.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Clan_Castle",
+    "variant": "Clan Castle level 15",
+    "group": "village"
+  },
+  "crafting_station": {
+    "page": "https://clashofclans.fandom.com/wiki/File:Cake-A-Pult1.png",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/e/e9/Cake-A-Pult1.png/revision/latest",
+    "variant": "Cake-A-Pult level 1. Wiki depicts the entire crafted defense including its foundation.",
+    "group": "defenses"
+  },
+  "dark_barracks": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/1/1e/Dark_Barracks13.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Dark_Barracks",
+    "variant": "Dark Barracks level 13",
+    "group": "village"
+  },
+  "dark_elixir_drill": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/d/da/Dark_Elixir_Drill12.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Dark_Elixir_Drill",
+    "variant": "Dark Elixir Drill level 12",
+    "group": "village"
+  },
+  "dark_elixir_storage": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/9/9c/Dark_Elixir_Storage14.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Dark_Elixir_Storage",
+    "variant": "Dark Elixir Storage level 14",
+    "group": "village"
+  },
+  "dark_spell_factory": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/9/93/Dark_Spell_Factory8.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Dark_Spell_Factory",
+    "variant": "Dark Spell Factory level 8",
+    "group": "village"
+  },
+  "defending_longshot": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/b/b1/Longshot1.png",
+    "page": "https://clashofclans.fandom.com/wiki/Longshot",
+    "variant": "Level 1 illustration",
+    "group": "companions"
+  },
+  "dragon": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/0/0b/Dragon11.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Dragon",
+    "variant": "Level 11 field sprite",
+    "group": "troops"
+  },
+  "dragon_duke": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/2/2e/Dragon_Duke_info.png",
+    "page": "https://clashofclans.fandom.com/wiki/Dragon_Duke",
+    "variant": "Info portrait",
+    "group": "companions"
+  },
+  "dragon_rider": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/9/91/Dragon_Rider4.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Dragon_Rider",
+    "variant": "Level 4 field sprite",
+    "group": "troops"
+  },
+  "druid": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/a/a5/Druid1.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Druid",
+    "variant": "Level 1 field sprite",
+    "group": "troops"
+  },
+  "electro_dragon": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/2/24/Electro_Dragon7.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Electro_Dragon",
+    "variant": "Level 7 field sprite",
+    "group": "troops"
+  },
+  "electro_owl": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/a/a1/Electro_Owl_info.png",
+    "page": "https://clashofclans.fandom.com/wiki/Electro_Owl",
+    "variant": "Info portrait",
+    "group": "companions"
+  },
+  "electro_titan": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/a/a7/Electro_Titan4.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Electro_Titan",
+    "variant": "Level 4 field sprite",
+    "group": "troops"
+  },
+  "elixir_collector": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/b/bd/Elixir_Collector18.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Elixir_Collector",
+    "variant": "Elixir Collector level 18",
+    "group": "village"
+  },
+  "elixir_storage": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/7/70/Elixir_Storage20.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Elixir_Storage",
+    "variant": "Elixir Storage level 20",
+    "group": "village"
+  },
+  "firecracker_tower": {
+    "page": "https://clashofclans.fandom.com/wiki/File:Firecracker_Tower2.png",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/b/b3/Firecracker_Tower2.png/revision/latest",
+    "variant": "Level 2",
+    "group": "defenses"
+  },
+  "firespitter": {
+    "page": "https://clashofclans.fandom.com/wiki/Firespitter",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/e/eb/Firespitter3.png/revision/latest",
+    "variant": "Level 3",
+    "group": "defenses"
+  },
+  "furnace": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/6/6d/Furnace3.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Furnace",
+    "variant": "Level 3 field sprite",
+    "group": "troops"
+  },
+  "giant": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/c/cf/Giant12.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Giant",
+    "variant": "Level 12 field sprite",
+    "group": "troops"
+  },
+  "goblin": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/7/7f/Goblin9.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Goblin",
+    "variant": "Level 9 field sprite",
+    "group": "troops"
+  },
+  "gold_mine": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/f/f8/Gold_Mine18.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Gold_Mine",
+    "variant": "Gold Mine level 18",
+    "group": "village"
+  },
+  "gold_storage": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/e/ea/Gold_Storage20.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Gold_Storage",
+    "variant": "Gold Storage level 20",
+    "group": "village"
+  },
+  "golem": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/e/ef/Golem13.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Golem",
+    "variant": "Level 13 field sprite",
+    "group": "troops"
+  },
+  "grand_warden": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/7/70/Grand_Warden1.png",
+    "page": "https://clashofclans.fandom.com/wiki/Grand_Warden",
+    "variant": "Level 1 illustration",
+    "group": "companions"
+  },
+  "guardian_shrine_longshot": {
+    "page": "https://clashofclans.fandom.com/wiki/File:Guardian_Shrine.png",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/4/4d/Guardian_Shrine.png/revision/latest",
+    "variant": "Guardian Shrine with Longshot1 sprite layered on the platform. The composite position is for this replay. The layout identifies the guardian but does not record a guardian level.",
+    "additional_sources": [
+      {
+        "page": "https://clashofclans.fandom.com/wiki/File:Longshot1.png",
+        "image": "https://static.wikia.nocookie.net/clashofclans/images/b/b1/Longshot1.png/revision/latest",
+        "variant": "Longshot1 sprite"
+      }
+    ],
+    "composition": {
+      "canvas": [
+        256,
+        320
+      ],
+      "background_fit": [
+        240,
+        228
+      ],
+      "overlay_fit": [
+        135,
+        145
+      ],
+      "overlay_feet_in_background": [
+        0.5,
+        0.42
+      ],
+      "background_anchor": "bottom center",
+      "overlay_anchor": "bottom center",
+      "alpha_trim_threshold": 5
+    },
+    "group": "defenses"
+  },
+  "headhunter": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/4/4c/Headhunter3.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Headhunter",
+    "variant": "Level 3 field sprite",
+    "group": "troops"
+  },
+  "healer": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/7/72/Healer9.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Healer",
+    "variant": "Level 9 field sprite",
+    "group": "troops"
+  },
+  "helper_hut": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/9/93/Helper_Hut.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Helper_Hut",
+    "variant": "Helper Hut",
+    "group": "village"
+  },
+  "hero_hall": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/d/d2/Hero_Hall13.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Hero_Hall",
+    "variant": "Hero Hall level 13",
+    "group": "village"
+  },
+  "hidden_tesla": {
+    "page": "https://clashofclans.fandom.com/wiki/Hidden_Tesla/Home_Village",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/f/f1/Hidden_Tesla18.png/revision/latest",
+    "variant": "Level 18",
+    "group": "defenses"
+  },
+  "hog_rider": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/c/c1/Hog_Rider13.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Hog_Rider",
+    "variant": "Level 13 field sprite",
+    "group": "troops"
+  },
+  "ice_golem": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/a/aa/Ice_Golem8.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Ice_Golem",
+    "variant": "Level 8 field sprite",
+    "group": "troops"
+  },
+  "ice_hound": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/2/21/Ice_Hound5.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Ice_Hound",
+    "variant": "Level 5 field sprite",
+    "group": "troops"
+  },
+  "inferno_dragon": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/b/b8/Inferno_Dragon6.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Inferno_Dragon",
+    "variant": "Level 6 field sprite",
+    "group": "troops"
+  },
+  "inferno_tower": {
+    "page": "https://clashofclans.fandom.com/wiki/File:Inferno_Tower12_Multi.png",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/b/b5/Inferno_Tower12_Multi.png/revision/latest",
+    "variant": "Level 12, multi-target",
+    "group": "defenses"
+  },
+  "laboratory": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/7/7a/Laboratory17.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Laboratory",
+    "variant": "Laboratory level 17",
+    "group": "village"
+  },
+  "lassi": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/e/eb/L.A.S.S.I_info.png",
+    "page": "https://clashofclans.fandom.com/wiki/L.A.S.S.I",
+    "variant": "Info portrait",
+    "group": "companions"
+  },
+  "lava_hound": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/b/bb/Lava_Hound7.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Lava_Hound",
+    "variant": "Level 7 field sprite",
+    "group": "troops"
+  },
+  "meteor_golem": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/0/09/Meteor_Golem3.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Meteor_Golem",
+    "variant": "Level 3 field sprite",
+    "group": "troops"
+  },
+  "mighty_yak": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/5/58/Mighty_Yak_info.png",
+    "page": "https://clashofclans.fandom.com/wiki/Mighty_Yak",
+    "variant": "Info portrait",
+    "group": "companions"
+  },
+  "miner": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/4/43/Miner10.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Miner",
+    "variant": "Level 10 field sprite",
+    "group": "troops"
+  },
+  "minion": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/d/df/Minion12.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Minion",
+    "variant": "Level 12 field sprite",
+    "group": "troops"
+  },
+  "minion_prince": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/8/81/Minion_Prince_info.png",
+    "page": "https://clashofclans.fandom.com/wiki/Minion_Prince",
+    "variant": "Info portrait",
+    "group": "companions"
+  },
+  "monolith": {
+    "page": "https://clashofclans.fandom.com/wiki/Monolith",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/9/96/Monolith5.png/revision/latest",
+    "variant": "Level 5",
+    "group": "defenses"
+  },
+  "mortar": {
+    "page": "https://clashofclans.fandom.com/wiki/File:Mortar18.png",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/6/69/Mortar18.png/revision/latest",
+    "variant": "Level 18",
+    "group": "defenses"
+  },
+  "multi_archer_tower": {
+    "page": "https://clashofclans.fandom.com/wiki/Multi-Archer_Tower",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/0/02/Multi-Archer_Tower5.png/revision/latest",
+    "variant": "Level 5",
+    "group": "defenses"
+  },
+  "multi_gear_tower": {
+    "page": "https://clashofclans.fandom.com/wiki/Multi-Gear_Tower",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/a/a9/Multi-Gear_Tower4_FastAttack.png/revision/latest",
+    "variant": "Level 4, fast attack",
+    "group": "defenses"
+  },
+  "pekka": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/c/c8/PEKKA1.png",
+    "page": "https://clashofclans.fandom.com/wiki/P.E.K.K.A",
+    "variant": "Level 1 field sprite",
+    "group": "troops"
+  },
+  "pet_house": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/e/e6/Pet_House12.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Pet_House",
+    "variant": "Pet House level 12",
+    "group": "village"
+  },
+  "phoenix": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/d/d5/Phoenix_info.png",
+    "page": "https://clashofclans.fandom.com/wiki/Phoenix",
+    "variant": "Info portrait",
+    "group": "companions"
+  },
+  "revenge_tower": {
+    "page": "https://clashofclans.fandom.com/wiki/Revenge_Tower",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/2/21/Revenge_Tower2_Stage1.png/revision/latest",
+    "variant": "Level 2, stage 1",
+    "group": "defenses"
+  },
+  "ricochet_cannon": {
+    "page": "https://clashofclans.fandom.com/wiki/Ricochet_Cannon",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/a/a6/Ricochet_Cannon5.png/revision/latest",
+    "variant": "Level 5",
+    "group": "defenses"
+  },
+  "rocket_balloon": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/3/3f/Rocket_Balloon8.png",
+    "page": "https://clashofclans.fandom.com/wiki/Rocket_Balloon",
+    "variant": "Level 8 field sprite",
+    "group": "troops"
+  },
+  "root_rider": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/b/b8/Root_Rider3.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Root_Rider",
+    "variant": "Level 3 field sprite",
+    "group": "troops"
+  },
+  "royal_champion": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/b/b0/Royal_Champion_info.png",
+    "page": "https://clashofclans.fandom.com/wiki/Royal_Champion",
+    "variant": "Info portrait",
+    "group": "companions"
+  },
+  "ruin_witch": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/6/62/Ruin_Witch3.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Ruin_Witch",
+    "variant": "Level 3 field sprite",
+    "group": "troops"
+  },
+  "sneaky_goblin": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/9/90/Sneaky_Goblin7.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Sneaky_Goblin",
+    "variant": "Level 7 field sprite",
+    "group": "troops"
+  },
+  "spell_factory": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/7/7d/Spell_Factory10.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Spell_Factory",
+    "variant": "Spell Factory level 10",
+    "group": "village"
+  },
+  "spell_tower": {
+    "page": "https://clashofclans.fandom.com/wiki/Spell_Tower",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/3/33/Spell_Tower4_Rage.png/revision/latest",
+    "variant": "Level 4, rage, default for mode-unspecified layout",
+    "group": "defenses"
+  },
+  "spiky_tower": {
+    "page": "https://clashofclans.fandom.com/wiki/File:Spiky_Tower2.png",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/f/f6/Spiky_Tower2.png/revision/latest",
+    "variant": "Level 2",
+    "group": "defenses"
+  },
+  "squad_barracks": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/2/29/Squad_Barracks12.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Squad_Barracks",
+    "variant": "Squad Barracks level 12",
+    "group": "village"
+  },
+  "stone_slammer": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/0/0b/Stone_Slammer1.png",
+    "page": "https://clashofclans.fandom.com/wiki/Stone_Slammer",
+    "variant": "Level 1 illustration",
+    "group": "companions"
+  },
+  "super_archer": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/b/be/Super_Archer8.png",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Archer",
+    "variant": "Level 8 field sprite",
+    "group": "troops"
+  },
+  "super_barbarian": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/4/43/Super_Barbarian1.png",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Barbarian",
+    "variant": "Level 1 field sprite",
+    "group": "troops"
+  },
+  "super_bowler": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/f/f7/Super_Bowler4.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Bowler",
+    "variant": "Level 4 field sprite",
+    "group": "troops"
+  },
+  "super_dragon": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/c/c4/Super_Dragon7.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Dragon",
+    "variant": "Level 7 field sprite",
+    "group": "troops"
+  },
+  "super_giant": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/0/02/Super_Giant9.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Giant",
+    "variant": "Level 9 field sprite",
+    "group": "troops"
+  },
+  "super_hog_rider": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/f/fc/Super_Hog_Rider10.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Hog_Rider",
+    "variant": "Level 10 field sprite",
+    "group": "troops"
+  },
+  "super_miner": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/6/64/Super_Miner7.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Miner",
+    "variant": "Level 7 field sprite",
+    "group": "troops"
+  },
+  "super_minion": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/3/3a/Super_Minion8.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Minion",
+    "variant": "Level 8 field sprite",
+    "group": "troops"
+  },
+  "super_valkyrie": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/8/85/Super_Valkyrie7.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Valkyrie",
+    "variant": "Level 7 field sprite",
+    "group": "troops"
+  },
+  "super_wall_breaker": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/1/12/Super_Wall_Breaker7.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Wall_Breaker",
+    "variant": "Level 7 field sprite",
+    "group": "troops"
+  },
+  "super_witch": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/6/66/Super_Witch5.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Witch",
+    "variant": "Level 5 field sprite",
+    "group": "troops"
+  },
+  "super_wizard": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/d/d0/Super_Wizard9.png",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Wizard",
+    "variant": "Level 9 field sprite",
+    "group": "troops"
+  },
+  "super_wizard_tower": {
+    "page": "https://clashofclans.fandom.com/wiki/Super_Wizard_Tower",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/9/98/Super_Wizard_Tower2.png/revision/latest",
+    "variant": "Level 2",
+    "group": "defenses"
+  },
+  "super_yeti": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/5/52/Super_Yeti3.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Super_Yeti",
+    "variant": "Level 3 field sprite",
+    "group": "troops"
+  },
+  "thrower": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/9/9e/Thrower3.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Thrower",
+    "variant": "Level 3 field sprite",
+    "group": "troops"
+  },
+  "town_hall": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/7/77/Town_Hall19.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Town_Hall",
+    "variant": "Town Hall level 19",
+    "group": "village"
+  },
+  "trap_skeleton_air": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/1/1f/Skeleton1.png",
+    "page": "https://clashofclans.fandom.com/wiki/Skeleton",
+    "variant": "Level 1 illustration",
+    "group": "companions"
+  },
+  "valkyrie": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/c/c2/Valkyrie11.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Valkyrie",
+    "variant": "Level 11 field sprite",
+    "group": "troops"
+  },
+  "wall": {
+    "page": "https://clashofclans.fandom.com/wiki/Wall/Home_Village",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/6/6d/Wall20.png/revision/latest",
+    "variant": "Level 20",
+    "group": "defenses"
+  },
+  "wall_breaker": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/c/cb/Wall_Breaker12.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Wall_Breaker",
+    "variant": "Level 12 field sprite",
+    "group": "troops"
+  },
+  "wall_wrecker": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/d/d4/Wall_Wrecker1.png",
+    "page": "https://clashofclans.fandom.com/wiki/Wall_Wrecker",
+    "variant": "Level 1 illustration",
+    "group": "companions"
+  },
+  "witch": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/0/06/Witch7.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Witch",
+    "variant": "Level 7 field sprite",
+    "group": "troops"
+  },
+  "wizard": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/c/cb/Wizard12.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Wizard",
+    "variant": "Level 12 field sprite",
+    "group": "troops"
+  },
+  "wizard_tower": {
+    "page": "https://clashofclans.fandom.com/wiki/File:Wizard_Tower17.png",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/e/ef/Wizard_Tower17.png/revision/latest",
+    "variant": "Level 17",
+    "group": "defenses"
+  },
+  "workshop": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/8/8c/Workshop9.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Workshop",
+    "variant": "Workshop level 9",
+    "group": "village"
+  },
+  "x_bow": {
+    "page": "https://clashofclans.fandom.com/wiki/X-Bow/Home_Village",
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/2/20/X-Bow14_Ground.png/revision/latest",
+    "variant": "Level 14, ground",
+    "group": "defenses"
+  },
+  "yeti": {
+    "image": "https://static.wikia.nocookie.net/clashofclans/images/d/df/Yeti6.png/revision/latest",
+    "page": "https://clashofclans.fandom.com/wiki/Yeti",
+    "variant": "Level 6 field sprite",
+    "group": "troops"
+  }
+}

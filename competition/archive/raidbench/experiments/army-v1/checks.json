@@ -1,0 +1,18 @@
+{
+  "boards": 192,
+  "examples": 566,
+  "families": {
+    "paired_rooms": 64,
+    "central_keep": 64,
+    "broken_lanes": 64
+  },
+  "winners": {
+    "4": 13,
+    "1": 121,
+    "6": 8,
+    "3": 27,
+    "5": 13,
+    "0": 10
+  },
+  "max_dev_geometry_jaccard": 0.12345679012345678
+}

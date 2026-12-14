@@ -1,0 +1,85 @@
+map_seed,battle_seed,arm,decoding_seed,valid,stars,destruction_pct,destroyed,total_buildings,ticks,error
+900000,900000,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900000,900000,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900000,900000,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900000,900000,fixed_air,,True,3,100.0,91,91,110,
+900000,900000,tuned,17,True,3,100.0,91,91,110,
+900000,900000,tuned,29,True,3,100.0,91,91,110,
+900000,900000,tuned,53,True,3,100.0,91,91,110,
+900001,900001,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900001,900001,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900001,900001,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900001,900001,fixed_air,,True,2,72.527,66,91,180,
+900001,900001,tuned,17,True,2,72.527,66,91,180,
+900001,900001,tuned,29,True,2,72.527,66,91,180,
+900001,900001,tuned,53,True,2,72.527,66,91,180,
+900002,900002,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900002,900002,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900002,900002,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900002,900002,fixed_air,,True,2,78.022,71,91,180,
+900002,900002,tuned,17,True,2,78.022,71,91,180,
+900002,900002,tuned,29,True,2,78.022,71,91,180,
+900002,900002,tuned,53,True,2,78.022,71,91,180,
+900003,900003,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900003,900003,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900003,900003,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900003,900003,fixed_air,,True,2,81.319,74,91,180,
+900003,900003,tuned,17,True,2,81.319,74,91,180,
+900003,900003,tuned,29,True,2,81.319,74,91,180,
+900003,900003,tuned,53,True,2,81.319,74,91,180,
+900004,900004,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900004,900004,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900004,900004,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900004,900004,fixed_air,,True,2,69.231,63,91,180,
+900004,900004,tuned,17,True,2,69.231,63,91,180,
+900004,900004,tuned,29,True,2,69.231,63,91,180,
+900004,900004,tuned,53,True,2,69.231,63,91,180,
+900005,900005,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900005,900005,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900005,900005,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900005,900005,fixed_air,,True,2,78.022,71,91,180,
+900005,900005,tuned,17,True,2,78.022,71,91,180,
+900005,900005,tuned,29,True,2,78.022,71,91,180,
+900005,900005,tuned,53,True,2,78.022,71,91,180,
+900006,900006,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900006,900006,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900006,900006,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900006,900006,fixed_air,,True,2,78.022,71,91,180,
+900006,900006,tuned,17,True,2,78.022,71,91,180,
+900006,900006,tuned,29,True,2,78.022,71,91,180,
+900006,900006,tuned,53,True,2,78.022,71,91,180,
+900007,900007,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900007,900007,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900007,900007,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900007,900007,fixed_air,,True,2,78.022,71,91,180,
+900007,900007,tuned,17,True,2,78.022,71,91,180,
+900007,900007,tuned,29,True,2,78.022,71,91,180,
+900007,900007,tuned,53,True,2,78.022,71,91,180,
+900008,900008,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900008,900008,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900008,900008,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900008,900008,fixed_air,,True,2,85.714,78,91,180,
+900008,900008,tuned,17,True,2,85.714,78,91,180,
+900008,900008,tuned,29,True,2,85.714,78,91,180,
+900008,900008,tuned,53,True,2,85.714,78,91,180,
+900009,900009,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900009,900009,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900009,900009,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900009,900009,fixed_air,,True,2,64.835,59,91,180,
+900009,900009,tuned,17,True,2,64.835,59,91,180,
+900009,900009,tuned,29,True,2,64.835,59,91,180,
+900009,900009,tuned,53,True,2,64.835,59,91,180,
+900010,900010,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900010,900010,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900010,900010,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900010,900010,fixed_air,,True,2,74.725,68,91,180,
+900010,900010,tuned,17,True,2,74.725,68,91,180,
+900010,900010,tuned,29,True,2,74.725,68,91,180,
+900010,900010,tuned,53,True,2,74.725,68,91,180,
+900011,900011,base,17,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900011,900011,base,29,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900011,900011,base,53,False,0,0.0,,,,Return one JSON object without duplicate keys or non-finite numbers.
+900011,900011,fixed_air,,True,2,73.626,67,91,180,
+900011,900011,tuned,17,True,2,73.626,67,91,180,
+900011,900011,tuned,29,True,2,73.626,67,91,180,
+900011,900011,tuned,53,True,2,73.626,67,91,180,

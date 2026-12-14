@@ -1,0 +1,146 @@
+[
+  {
+    "map_seed": 900000,
+    "fixed_air": [
+      3,
+      100.0
+    ],
+    "best_among_previous_five": "fixed_air",
+    "best_result": [
+      3,
+      100.0
+    ]
+  },
+  {
+    "map_seed": 900001,
+    "fixed_air": [
+      2,
+      72.527
+    ],
+    "best_among_previous_five": "riders",
+    "best_result": [
+      2,
+      92.308
+    ]
+  },
+  {
+    "map_seed": 900002,
+    "fixed_air": [
+      2,
+      78.022
+    ],
+    "best_among_previous_five": "electro_air",
+    "best_result": [
+      3,
+      100.0
+    ]
+  },
+  {
+    "map_seed": 900003,
+    "fixed_air": [
+      2,
+      81.319
+    ],
+    "best_among_previous_five": "fixed_air",
+    "best_result": [
+      2,
+      81.319
+    ]
+  },
+  {
+    "map_seed": 900004,
+    "fixed_air": [
+      2,
+      69.231
+    ],
+    "best_among_previous_five": "fixed_air",
+    "best_result": [
+      2,
+      69.231
+    ]
+  },
+  {
+    "map_seed": 900005,
+    "fixed_air": [
+      2,
+      78.022
+    ],
+    "best_among_previous_five": "fixed_air",
+    "best_result": [
+      2,
+      78.022
+    ]
+  },
+  {
+    "map_seed": 900006,
+    "fixed_air": [
+      2,
+      78.022
+    ],
+    "best_among_previous_five": "fixed_air",
+    "best_result": [
+      2,
+      78.022
+    ]
+  },
+  {
+    "map_seed": 900007,
+    "fixed_air": [
+      2,
+      78.022
+    ],
+    "best_among_previous_five": "riders",
+    "best_result": [
+      3,
+      100.0
+    ]
+  },
+  {
+    "map_seed": 900008,
+    "fixed_air": [
+      2,
+      85.714
+    ],
+    "best_among_previous_five": "electro_air",
+    "best_result": [
+      3,
+      100.0
+    ]
+  },
+  {
+    "map_seed": 900009,
+    "fixed_air": [
+      2,
+      64.835
+    ],
+    "best_among_previous_five": "riders",
+    "best_result": [
+      2,
+      83.516
+    ]
+  },
+  {
+    "map_seed": 900010,
+    "fixed_air": [
+      2,
+      74.725
+    ],
+    "best_among_previous_five": "fixed_air",
+    "best_result": [
+      2,
+      74.725
+    ]
+  },
+  {
+    "map_seed": 900011,
+    "fixed_air": [
+      2,
+      73.626
+    ],
+    "best_among_previous_five": "fixed_air",
+    "best_result": [
+      2,
+      73.626
+    ]
+  }
+]

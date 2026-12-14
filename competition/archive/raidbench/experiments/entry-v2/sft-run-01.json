@@ -1,0 +1,25 @@
+{
+  "run": "runs/20261209-103505Z-62dcf70b20d7-9a6e0b",
+  "checkpoint": "runs/20261209-103505Z-62dcf70b20d7-9a6e0b/adapter/checkpoint-239/",
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "sha256": "3ef0c1b0a66713477b158e92425b3f77a06915b8ffbff8dd903526df1768c7db",
+  "dataset_sha256": "62dcf70b20d7c68a3d12ad2843164fb1e05c1fb8ecdf6c9c5d367000e97e5e52",
+  "parameters": 7716864,
+  "steps": 239,
+  "epoch": 1.0,
+  "loss_mask": {
+    "rows": 1909,
+    "supervised_tokens": 9545,
+    "prompt_tokens_ignored": 18074438
+  },
+  "mean_logged_loss": 0.6860134017392682,
+  "first_loss": 6.782573223114014,
+  "last_loss": 0.2417476773262024,
+  "training_commit": "641558f13e44d77fcdd4f7680b08a1fbd4734501",
+  "tensors": 240,
+  "modal_url": "(removed: the address named the Modal workspace)",
+  "runtime_seconds": 6708,
+  "device": "H200",
+  "volume": "halo-inkling-raid-drafts",
+  "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9"
+}

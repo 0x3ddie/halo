@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Results | ClashBench</title>
+  <meta name="description" content="Compare model drafts, fixed armies and entry choices across the same 12 simulated ClashBench development bases.">
+  <link rel="icon" href="kit/assets/logo-mark.svg">
+  <link rel="stylesheet" href="kit/tokens/tokens.css">
+  <link rel="stylesheet" href="kit/components/components.css">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="results.css">
+  <script defer src="site.js"></script>
+  <script defer src="data/results.js"></script>
+  <script defer src="data/choices.js"></script>
+  <script defer src="results.js"></script>
+</head>
+<body class="cb-root">
+  <header data-header></header>
+  <main id="main" class="results-page">
+    <div class="cb-container stats-intro">
+      <h1 class="cb-display">Benchmark results</h1>
+<p class="cb-lead">On 16 new Town Hall 19 layouts, supervised training raised Inkling’s average score from 0.35 to 1.23 stars. <a href="transfer.html">Watch the raids and compare PPO and GRPO</a>.</p><h2>Earlier experiments on synthetic layouts</h2>
+<div class="four-way">
+<h2>Stars per simulated raid</h2>
+<table><thead><tr><th>Task</th><th>Base</th><th>SFT</th><th>GRPO</th><th>SFT + GRPO</th></tr></thead><tbody><tr><th scope="row">Full raid</th><td>0.72</td><td>2.28</td><td>0.77</td><td>2.28</td></tr><tr><th scope="row">Army</th><td>1.35</td><td>2.65</td><td>1.43</td><td>2.58</td></tr><tr><th scope="row">Scout</th><td>1.75</td><td>1.88</td><td>1.72</td><td>1.92</td></tr><tr><th scope="row">Plan</th><td>1.80</td><td>1.83</td><td>1.58</td><td>1.77</td></tr><tr><th scope="row">Freeze</th><td>1.98</td><td>2.12</td><td>2.03</td><td>2.05</td></tr></tbody></table>
+<p>Each score averages five trials on each of the 12 synthetic bases. SFT is checkpoint 142. GRPO trained only the entry decision for 24 updates. Full-raid destruction went from 89.96% with SFT to 89.43% with SFT + GRPO.</p>
+<a href="downloads/grpo-suite.json" download>Download all five tasks</a>
+<h2>Player-built TH19 layouts</h2>
+<p>With a fixed army, base Inkling averaged 1.09 stars on published layouts. GRPO scored 1.08, SFT + GRPO scored 1.03 and SFT scored 0.93. Always entering from the south scored 1.20. We picked that baseline after comparing all four sides.</p>
+<a class="cb-btn" href="meta.html">Explore 12 player-built bases</a>
+<h2>Did switching sides help?</h2>
+<p>On the edited synthetic bases, SFT + GRPO earned 0.026 more stars per raid by changing sides. Keeping the original side on the edited base gives us the comparison score. The advantage over SFT alone was too small to draw a firm conclusion.</p></div><nav class="method-nav"><a class="stats-link" href="pairs.html">Did Inkling switch sides?</a><a class="cb-btn" href="shuffle.html">Inspect the map experiment</a><a class="stats-link" href="suite.html">Base Inkling vs scripts</a><a class="stats-link" href="method.html#strategy">What the scores tell us</a><a class="stats-link" href="downloads/shuffle142-pairs.csv" download>Download 300 pairs</a></nav>
+<h2 class="cb-h2" style="margin-top:44px">Earlier experiments</h2>
+      <p class="cb-lead">Checkpoint 239 chose an entry side. The tables below show checkpoint 229’s highest-scoring choices.</p><p class="cb-lead">When we edited one feature at a time, switching sides earned checkpoint 142 an extra 0.017 stars per edit. Base Inkling gained 0.006.</p><nav class="method-nav"><a class="stats-link" href="pairs.html">Did Inkling switch sides?</a><a class="cb-btn cb-btn--small" href="entry239.html">Checkpoint 239 and shuffled maps</a><a class="stats-link" href="trials.html">Checkpoint 229 trials</a></nav>
+    </div>
+    <section class="cb-band board-band" aria-label="Development rankings">
+      <div class="cb-container">
+        <div class="results-tools">
+          <div class="results-tabs" role="group" aria-label="Experiment">
+            <button class="cb-pill" type="button" data-view="menu" aria-pressed="true">Army picks</button>
+            <button class="cb-pill" type="button" data-view="direction" aria-pressed="false">Entry picks</button>
+            <button class="cb-pill" type="button" data-view="draft" aria-pressed="false">Free drafts</button>
+            <button class="cb-pill" type="button" data-view="entry" aria-pressed="false">Fixed sides</button>
+            <button class="cb-pill" type="button" data-view="army" aria-pressed="false">Fixed armies</button>
+          </div>
+          <a class="stats-link" id="csv" href="downloads/draft.csv" download>Download scores (CSV)</a>
+        </div>
+        <div class="stats-scroll podium" id="rankings"></div>
+        <div class="results-brief" aria-live="polite" aria-atomic="true">
+          <div><h2 id="finding" class="cb-h3"></h2><p id="explanation"></p></div>
+          <a id="related" class="cb-btn cb-btn--small" href="method.html">How scoring works</a>
+        </div>
+        <noscript>Enable JavaScript to switch views or download the <a class="stats-link" href="downloads/draft.csv">drafts</a>, <a class="stats-link" href="downloads/entry.csv">entry sides</a> and <a class="stats-link" href="downloads/army.csv">army choices</a>.</noscript>
+      </div>
+    </section>
+    <section class="cb-container board-breakdown">
+      <div class="detail-intro"><h2 class="cb-h2">Scores by base</h2><p class="cb-caption" id="detail-subtitle"></p></div>
+      <div class="stats-scroll" tabindex="0" role="region" aria-label="All twelve bases">
+        <table class="breakdown-table" id="breakdown"></table>
+      </div>
+      <p class="cb-caption" id="footnote"></p>
+    </section>
+  </main>
+  <footer data-footer></footer>
+</body>
+</html>

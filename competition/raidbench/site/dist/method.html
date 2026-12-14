@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Method | ClashBench</title>
+  <meta name="description" content="How ClashBench scores army drafts and entry decisions, with a downloadable development kit for evaluating models.">
+  <link rel="icon" href="kit/assets/logo-mark.svg">
+  <link rel="stylesheet" href="kit/tokens/tokens.css">
+  <link rel="stylesheet" href="kit/components/components.css">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="results.css">
+  <script defer src="site.js"></script>
+</head>
+<body class="cb-root">
+  <header data-header></header>
+  <main id="main" class="method-page">
+    <div class="cb-container stats-intro method-intro">
+      <h1 class="cb-display">How ClashBench works</h1>
+      <p class="cb-lead">ClashBench tests strategic reasoning in simulated Clash of Clans raids. A model commits troops to a location, then has to anticipate how they’ll move and respond as the battle changes.</p>
+      <nav class="method-nav" aria-label="Method sections">
+        <a class="cb-btn cb-btn--small" href="#model-kit">Evaluate a model</a>
+        <a class="stats-link" href="#strategy">Strategic reasoning</a><a class="stats-link" href="#experiments">Experiments</a>
+        <a class="stats-link" href="#scoring">Scoring</a>
+        <a class="stats-link" href="#limits">Limitations</a>
+      </nav>
+    </div>
+    <section class="cb-band method-band" id="strategy">
+      <div class="cb-container method-split">
+        <div class="method-copy">
+          <h2 class="cb-h2">What does a high score tell us?</h2>
+          <p>A strong default army can win on many bases. To test whether a model uses the layout, we change the map it sees while keeping the target and sampling seed fixed.</p>
+          <a class="stats-link" href="shuffle.html">Compare all five tasks</a>
+        </div>
+        <div class="method-article">
+          <section><h3 class="cb-h3">Indirect control</h3>
+          <p>Once deployed, troops choose their own targets. The model can spend a spell to help them, but it can’t undo the deployment. The same army can take different paths depending on where it enters.</p>
+          <a class="stats-link" href="replay.html?t=8">Watch two entry points side by side</a></section>
+          <section><h3 class="cb-h3">A changed plan can still earn the same score</h3>
+          <p>Checkpoint 142 changed its opening in 41 of 60 full raids after we swapped the scout. In 45 pairs, both attacks earned the same number of stars. The model could see the real battle before each spell, so these trials measure the value of advance scouting with a chance to recover.</p>
+          <a class="stats-link" href="shuffle.html?task=full&amp;board=12&amp;seed=97#compare">Inspect two three-star plans on Base 12</a></section>
+          <section><h3 class="cb-h3">Where the bases come from</h3>
+<p>We generate the training and development villages. Buildings sit on a grid, walls form compartments and defenses cluster in different areas. The twelve development villages share one layout family called Split Keep. We used a separate <a class="stats-link" href="https://goofygoblins.gg/base/KCbDwM5Yc8">Central CC &amp; Longshot layout from Goofy Goblins</a> for a demo. The benchmark scores here cover synthetic maps only.</p></section>
+<section><h3 class="cb-h3">What GRPO trained</h3>
+<p>We trained one adapter from base Inkling and another from checkpoint 142. On 24 training pairs, both sampled 32 entry decisions per layout after generating their own scouting reports. The simulator rewarded stars with a small bonus for destruction. We updated only the entry decision loss. Other tasks test whether the model kept its earlier skills.</p></section>
+<section><h3 class="cb-h3">Which side should change?</h3>
+          <p>We tested four edits on each of the 12 development bases. A scripted dragon army attacked from each side before and after the edit. This tells us where switching sides helps. All four models chose an entry on every layout with five sampling seeds. Checkpoint 142 switched sides in 47 of 240 pairs. Base Inkling switched in 18. We score the new and original choices on the edited map to isolate the value of changing sides.</p><a class="stats-link" href="pairs.html">Compare all 48 edits</a></section>
+        </div>
+      </div>
+    </section>
+    <section class="method-band" id="experiments">
+      <div class="cb-container method-split">
+        <div class="method-copy">
+          <h2 class="cb-h2">What the player controls</h2>
+<p>Agents draft an army, scout a base, plan deployments, target a Freeze spell or run a full raid. In a full raid, agents can adjust their plan as the battle unfolds.</p><p>Base Inkling used a constrained interface for 300 development episodes. It chose numeric fields for loadouts, plans and spell targets. The interface supplied capacity arithmetic and followed the plan between spell decisions. We compared each task with a deterministic script and replayed the decisions locally.</p><a class="stats-link" href="shuffle.html">Checkpoint 142 map controls</a><br><a class="stats-link" href="suite.html">See the five-task comparison</a><br><a class="stats-link" href="agents.html">Try the agent lab</a><br><a class="stats-link" href="downloads/clashbench-agent.zip" download>Download the Python evaluator</a>
+          <p>The main experiments use 12 synthetic Town Hall 19 bases from the Split Keep layout family. Every strategy faces the same map and battle seed on each base.</p>
+          <a class="stats-link" href="results.html">Compare all results</a>
+        </div>
+        <div class="method-article">
+          <section><h3 class="cb-h3">How we trained checkpoint 142</h3>
+          <p>We used White Circle’s Halo framework on one Modal H200 to fine-tune Inkling-2-Mini. The 566 supervised examples cover army composition and deployment on 192 training villages. ClashBench scored the raids and verified them by replay. This experiment used no reinforcement learning or White Circle policy scoring.</p></section>
+          <section id="choices">
+            <h3 class="cb-h3">Entry choice with checkpoint 239</h3>
+            <p>Checkpoint 239 trained on 1,909 entry decisions across three training families. We evaluated it and base Inkling on the same 12 development layouts, once with the right scout and once with a different scout. Seeds 17, 29, 53, 71 and 97 sample a legal direction at temperature 1.0 from the same four answer scores per scout. Only the target’s simulated raid determines the outcome.</p>
+            <a class="stats-link" href="entry239.html">Inspect the paired control</a>
+          </section>
+          <section>
+            <h3 class="cb-h3">Compare earlier legal choices</h3>
+            <p>Base Inkling and checkpoint 229 each see the same scout on all 12 development layouts. In one task they pick a complete army from four rotating menu slots. In another they choose a compass direction for a fixed dragon army. The two decisions are scored independently.</p>
+            <p>We start both models directly in the answer channel and take the highest-scoring legal letter in one forward pass. Neither model gets extra reasoning tokens, retries, feedback or the score table. This guarantees a valid choice and tests preference among options. It leaves open how well either model could plan with more time.</p>
+            <p>Each pick maps to an existing simulator run with the same base, battle seed and controller. Fixed strategies provide reference scores. We already knew Electro Air was strongest on these maps, so its result is a development reference selected after seeing the outcomes.</p>
+          </section>
+          <section id="entry">
+            <h3 class="cb-h3">Choose an entry side</h3>
+            <p>The player picks north, east, south or west from a public map. A fixed army with 17 dragons and 6 minions enters from the center tile of the chosen edge. The controller handles troop deployments, heroes and spell timing.</p>
+            <p>We ran every side on every base. The 48 recorded outcomes let us score a new choice instantly. The results table compares four fixed directions.</p>
+            <a class="stats-link" href="scout.html">Try the scouting challenge</a>
+          </section>
+          <section id="tactics">
+            <h3 class="cb-h3">Place a Freeze during a raid</h3>
+            <p>Choose an east or south opening on Base 02 or Base 03. At seven seconds the board shows the surviving defenses and troops. Pick one of three legal targets for the next Freeze. The simulator changes only that spell target and resumes the same deployment rules.</p>
+            <p>We ran all 12 branches and replayed the four original controls. The controls reproduced their recorded scores. This exercise is separate from the model rankings.</p>
+            <a class="stats-link" href="tactics.html">Try the mid-raid decision</a>
+          </section>
+          <section id="drafting">
+            <h3 class="cb-h3">Draft an army</h3>
+            <p>In the separate free-form experiment, base and tuned Inkling-2-Mini each receive the same map, unit information and army limits. They can inspect up to six stat cards and correct a rejected draft twice. A valid answer specifies troops, donated units, spells, heroes, pets, squads and a siege machine.</p>
+            <p>Each model gets three samples per base, using seeds 17, 29 and 53, temperature 0.2, top-p 1 and up to 4,096 tokens per reply. The tuned version uses the adapter saved after 229 training steps. A scripted dragon army runs once per base for comparison.</p>
+          </section>
+          <section id="armies">
+            <h3 class="cb-h3">Compare fixed armies</h3>
+            <p>We also deployed the same four armies on all 12 layouts. This checks whether a single army can already match the best available choice on every base. The controller selects the entry and applies identical decision rules to each army.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+    <section class="cb-container method-split method-band" id="scoring">
+      <div class="method-copy"><h2 class="cb-h2">How raids score</h2></div>
+      <div class="method-article">
+        <p>Earn one star for destroying the Town Hall, one for destroying at least half the buildings, and one for clearing the entire base. Destruction is the percentage of buildings destroyed.</p>
+        <p>For each model, we average its samples on each base first. Every base then carries equal weight in the overall mean. Mean stars determine rank. Mean destruction breaks ties, and identical results share a rank.</p>
+        <p>An invalid final choice earns zero stars and zero destruction. Failed drafts have no replay because no troops deployed. A service failure interrupts the run and requires a retry under the original settings.</p>
+        <div class="method-box"><p><strong>Same army, different outcomes.</strong> On Base 02, east scored 92.31% and south scored 72.53%. On Base 03 the advantage reversed. All four raids earned two stars.</p>
+        <a class="stats-link" href="replay.html?base=900001&amp;side=E">Watch the matched raids</a></div>
+      </div>
+    </section>
+    <section class="cb-band method-band" id="model-kit">
+      <div class="cb-container method-split">
+        <div class="method-copy">
+          <h2 class="cb-h2">Evaluate a model</h2>
+          <p>The entry kit includes 12 prompts, a blank answer file, measured outcomes, an offline scorer and a test that switches the maps. The scorer uses Python 3.9 or newer and the standard library.</p>
+          <a href="downloads/clashbench-entry.zip" class="cb-btn" download>Download entry kit (ZIP)</a>
+        </div>
+        <div class="method-article">
+          <section><h3 class="cb-h3">Check the scorer</h3>
+            <p>Unzip the kit. From the extracted folder, run the included example. Always choosing south should earn 2.00 mean stars and 73.35% destruction.</p>
+            <div class="cb-code"><pre><code>python3 score.py always-south.jsonl</code></pre></div>
+          </section>
+          <section><h3 class="cb-h3">Collect 12 answers</h3>
+            <p>Send only the <code>messages</code> from one row of <code>prompts.jsonl</code> to a fresh conversation. Keep the case ID and scores outside the prompt. Use identical settings for each model. Record a single uppercase <code>N</code>, <code>E</code>, <code>S</code> or <code>W</code> as the raw response.</p>
+            <p>Copy <code>blank-submission.jsonl</code> to <code>answers.jsonl</code> and fill each response with the corresponding model output. The scorer reports invalid and missing answers separately. Both contribute zero.</p>
+            <div class="cb-code"><pre><code>python3 score.py answers.jsonl --out score.json</code></pre></div>
+          </section>
+          <section><h3 class="cb-h3">Switch the scouts</h3>
+            <p>Generate the control prompts. Each case now shows a different base. Collect the replies under the original case IDs in <code>shuffled-answers.jsonl</code> and compare both sets. Keep the same model and decoding settings.</p>
+            <div class="cb-code"><pre><code>python3 compare.py shuffle shuffled-prompts.jsonl
+python3 compare.py compare answers.jsonl shuffled-answers.jsonl</code></pre></div>
+            <p>The comparison measures how much the model gains from the correct map. A policy that always chooses the same side gets exactly zero improvement.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+    <section class="cb-container method-split method-band" id="limits">
+      <div class="method-copy"><h2 class="cb-h2">What these scores tell us</h2></div>
+      <div class="method-article">
+        <p>These 12 development maps are available for practice and debugging. We reserved 40 separate test bases and excluded them from training, these runs and the download. Results here describe one layout family.</p>
+        <p>The simulator approximates movement, targeting and combat. The scores measure decisions inside this environment. Performance in the live game remains unverified.</p>
+        <p>The entry task tests one decision with a fixed army. The draft experiments test army selection with scripted deployment. Neither measures how well a model can independently play an entire raid.</p>
+      </div>
+    </section>
+  </main>
+  <footer data-footer></footer>
+</body>
+</html>

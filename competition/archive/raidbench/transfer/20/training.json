@@ -1,0 +1,13 @@
+{
+  "halo_commit": "8e81d35c2604917e988209aad44066e7ad2c97e5",
+  "dataset_sha256": "88cc35b922bce7615dca254158df48ffcb05b6f9c3164f60e0e6a8cbb7728a28",
+  "rows": 160,
+  "max_total_tokens": 6594,
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "adapter_sha256": "7e35e347d7e1ba829ffeb0b09c5da063427b5972cd6e7e8609f27623064742ff",
+  "mask": {
+    "rows": 160,
+    "supervised_tokens": 8160,
+    "prompt_tokens_ignored": 991416
+  }
+}

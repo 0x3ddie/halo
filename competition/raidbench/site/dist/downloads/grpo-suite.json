@@ -1,0 +1,166 @@
+{
+  "base": {
+    "army": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.35,
+      "destruction_pct": 52.14285,
+      "triples": 0
+    },
+    "scout": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.75,
+      "destruction_pct": 72.56403333333333,
+      "triples": 0,
+      "hall": 60,
+      "coverage": 32
+    },
+    "plan": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.8,
+      "destruction_pct": 68.93766666666667,
+      "triples": 1
+    },
+    "adapt": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.9833333333333334,
+      "destruction_pct": 76.20868333333334,
+      "triples": 5
+    },
+    "full": {
+      "n": 60,
+      "valid": 60,
+      "stars": 0.7166666666666667,
+      "destruction_pct": 39.6337,
+      "triples": 0,
+      "overrides": 490,
+      "casts": 540
+    }
+  },
+  "sft": {
+    "army": {
+      "n": 60,
+      "valid": 60,
+      "stars": 2.65,
+      "destruction_pct": 93.26008333333334,
+      "triples": 41
+    },
+    "scout": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.8833333333333333,
+      "destruction_pct": 74.32226666666666,
+      "triples": 0,
+      "hall": 60,
+      "coverage": 12
+    },
+    "plan": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.8333333333333333,
+      "destruction_pct": 73.51646666666666,
+      "triples": 4
+    },
+    "adapt": {
+      "n": 60,
+      "valid": 60,
+      "stars": 2.1166666666666667,
+      "destruction_pct": 77.0695,
+      "triples": 10
+    },
+    "full": {
+      "n": 60,
+      "valid": 60,
+      "stars": 2.283333333333333,
+      "destruction_pct": 89.96333333333334,
+      "triples": 26,
+      "overrides": 477,
+      "casts": 540
+    }
+  },
+  "grpo": {
+    "army": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.4333333333333333,
+      "destruction_pct": 49.76185,
+      "triples": 0
+    },
+    "scout": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.7166666666666666,
+      "destruction_pct": 72.619,
+      "triples": 0,
+      "hall": 60,
+      "coverage": 29
+    },
+    "plan": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.5833333333333333,
+      "destruction_pct": 65.93406666666667,
+      "triples": 0
+    },
+    "adapt": {
+      "n": 60,
+      "valid": 60,
+      "stars": 2.033333333333333,
+      "destruction_pct": 76.59331666666667,
+      "triples": 7
+    },
+    "full": {
+      "n": 60,
+      "valid": 60,
+      "stars": 0.7666666666666667,
+      "destruction_pct": 42.96703333333333,
+      "triples": 0,
+      "overrides": 485,
+      "casts": 540
+    }
+  },
+  "sft-grpo": {
+    "army": {
+      "n": 60,
+      "valid": 60,
+      "stars": 2.5833333333333335,
+      "destruction_pct": 91.9231,
+      "triples": 39
+    },
+    "scout": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.9166666666666667,
+      "destruction_pct": 73.42488333333334,
+      "triples": 0,
+      "hall": 60,
+      "coverage": 15
+    },
+    "plan": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.7666666666666666,
+      "destruction_pct": 74.50545,
+      "triples": 3
+    },
+    "adapt": {
+      "n": 60,
+      "valid": 60,
+      "stars": 2.05,
+      "destruction_pct": 76.26365,
+      "triples": 9
+    },
+    "full": {
+      "n": 60,
+      "valid": 60,
+      "stars": 2.283333333333333,
+      "destruction_pct": 89.43221666666666,
+      "triples": 23,
+      "overrides": 499,
+      "casts": 540
+    }
+  }
+}

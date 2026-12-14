@@ -1,0 +1,57 @@
+{
+  "verified": true,
+  "board_count": 12,
+  "scored_rows": 84,
+  "unique_verified_replays": 12,
+  "arms": {
+    "base": {
+      "stars": 0,
+      "destruction_pct": 0.0,
+      "valid": 0,
+      "total": 36,
+      "star_counts": {
+        "0": 36
+      },
+      "unique_armies": 0,
+      "same_army_as_script": 0,
+      "valid_only_means": {
+        "stars": null,
+        "destruction_pct": null
+      }
+    },
+    "tuned": {
+      "stars": 2.0833333333333335,
+      "destruction_pct": 77.83875,
+      "valid": 36,
+      "total": 36,
+      "star_counts": {
+        "2": 33,
+        "3": 3
+      },
+      "unique_armies": 1,
+      "same_army_as_script": 36,
+      "valid_only_means": {
+        "stars": 2.0833333333333335,
+        "destruction_pct": 77.83875
+      }
+    },
+    "fixed_air": {
+      "stars": 2.0833333333333335,
+      "destruction_pct": 77.83875,
+      "valid": 12,
+      "total": 12,
+      "star_counts": {
+        "2": 11,
+        "3": 1
+      },
+      "unique_armies": 1,
+      "same_army_as_script": 12,
+      "valid_only_means": {
+        "stars": 2.0833333333333335,
+        "destruction_pct": 77.83875
+      }
+    }
+  },
+  "package_bytes": 6256435,
+  "package_sha256": "2f1e95082efc27673d7693b3f7e867bb21885c442a73e58a6daa9081bb0bd4bf"
+}

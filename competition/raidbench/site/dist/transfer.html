@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What did Inkling learn? | ClashBench</title>
+<link rel="icon" href="kit/assets/logo-mark.svg"><link rel="stylesheet" href="kit/tokens/tokens.css"><link rel="stylesheet" href="kit/components/components.css"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="transfer.css">
+<script defer src="site.js"></script><script defer src="art/game/catalog.js"></script><script defer src="artwork.js"></script><script defer src="data/transfer.js"></script><script defer src="transfer.js"></script>
+</head><body class="cb-root"><header data-header></header><main id="main" class="cb-container">
+<h1>Can Inkling read a Town Hall 19 base?</h1>
+<p class="lead" id="headline"></p>
+<div class="stage"><div><canvas width="880" height="880" aria-label="Top-down raid replay with connected walls and health bars"></canvas>
+<div class="controls"><button id="play">Play</button><input type="range" id="seek" min="0" value="0" aria-label="Raid time"><output id="clock"></output></div></div>
+<section class="desk"><h2>Watch the raid</h2>
+<label>Player-built base<select id="map"></select></label>
+<label>Attacker<select id="model"></select></label>
+<strong id="live"></strong><p id="plan"></p><div id="roster"></div>
+<p id="outcome"></p><a id="credit" rel="noreferrer" target="_blank"></a>
+<button id="triple">Watch the three-star raid</button><p class="small">Standard replays use seed 17. The three-star raid uses seed 29. Tables average three seeds. Scores come from simulated Clash of Clans raids.</p>
+</section></div>
+<article><h2>Who won the full raids?</h2>
+<p>Each model picked its troops, scheduled deployments and could retarget spells during combat. Every model faced the same 16 layouts with seeds 17, 29 and 53. SFT 20 and SFT 80 refer to training layouts. SFT 142 refers to the earlier checkpoint number.</p>
+<table><thead><tr><th>Attacker</th><th>Stars</th><th>Destruction</th></tr></thead><tbody id="full"></tbody></table>
+<p id="scale"></p><p>Both smaller runs saw 160 demonstrations. Electro dragons won on 95% of their training layouts, yet neither model reproduced that exact draft on any of its 48 raids. Checkpoint 142 reproduced it 20 times.</p><p>Only one of 576 attempts by the scripted strategies on the evaluation layouts reached 100% destruction. These strategies provide very few examples of how to finish a base.</p>
+<h2>Does the plan fit the base?</h2><p>We replayed each army and opening plan twice, with live spell adjustments switched off. We compared scores on the intended base and the next base in a fixed rotation. A positive difference favors the correct map.</p>
+<table><thead><tr><th>Attacker</th><th>Own map</th><th>Swapped</th><th>Gain</th></tr></thead><tbody id="swap"></tbody></table>
+<p class="small" id="confidence"></p>
+<h2>Can reinforcement learning beat a fixed strategy?</h2>
+<p>Here the model makes just one choice. It picks one of three armies and an entry side. A script handles deployment and spells. We trained on 80 bases and compared each policy’s most likely choice against the strongest fixed strategy from training.</p>
+<table><thead><tr><th>Strategy</th><th>Stars</th><th>Destruction</th></tr></thead><tbody id="menu"></tbody></table>
+<p id="pick"></p><p id="learning"></p>
+<details><summary>Did the choices match the layouts?</summary>
+<p>For each base, we also tried the choices the policy made for the other 15 bases. A positive difference means it did better when it saw the matching layout.</p>
+<table><thead><tr><th>Policy</th><th>Own map</th><th>Other maps</th><th>Gain</th></tr></thead><tbody id="match"></tbody></table>
+<p>The PPO and GRPO runs each started from the same weights within a pair. SFT + GRPO changed entry sides more often than SFT. Those changes did not improve the score against the other-map control.</p></details><p class="small">The hindsight row picks the highest score after seeing the outcomes on each map. It shows how much room there is to improve within these 12 options.</p>
+<h2>Can a raid recover from a misplaced entry?</h2>
+<p>On 80 training layouts, shifting the deployment one slot dropped a script from 1.84 to 1.46 stars. Retargeting spells brought it back to 1.70.</p>
+<p>On 12 separate development layouts, a small policy trained with disturbances always chose to retarget. It gained 0.04 stars on shifted entries, with a 95% interval from −0.17 to +0.25. It tied the simple rule of always retargeting. This pilot used a separate controller and left Inkling’s weights unchanged.</p>
+<h2>Try an entry yourself</h2><p id="challenge"></p><div class="practice"><canvas id="preview" width="880" height="880" aria-label="Starting layout, north at the top"></canvas><div><label>Base<select id="practice-map"></select></label><label>Army<select id="army"><option>Dragons</option><option selected>Electro dragons</option><option>Super dragons</option></select></label>
+<div id="choices"></div><p id="feedback" aria-live="polite"></p></div></div>
+<details><summary>How we separated the layouts and scored the raids</summary>
+<p>We grouped public Goofy Goblins layouts by creator and by at least 280 shared wall tiles after translation, rotation or reflection. We kept one credited layout per group and excluded groups linked to the earlier diagnostic set. The split contains 80 training, 12 development and 16 evaluation layouts. The original 40 test bases remain sealed.</p>
+<p>Every layout has 500 placements including 350 wall tiles. We assume maximum-level profiles and standardize defense modes. Combat, movement and abilities are approximations. No live game was involved.</p>
+<p>The 20-layout and 80-layout runs each used 160 demonstrations and 40 updates. Checkpoint 142 used 566 demonstrations on synthetic layouts. The separate strategy experiment uses a compact defense list, 32 samples per map and two updates per batch. Each method has one training seed. Reported intervals resample layouts 10,000 times.</p>
+</details><p><a href="meta.html">Earlier entry-only experiment</a> &nbsp; <a href="method.html">Simulator details</a></p></article>
+</main><footer data-footer></footer></body></html>

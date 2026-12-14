@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent lab | ClashBench</title><link rel="icon" href="kit/assets/logo-mark.svg">
+<link rel="stylesheet" href="kit/tokens/tokens.css"><link rel="stylesheet" href="kit/components/components.css">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="agents.css">
+<script src="art/game/catalog.js" defer></script><script src="artwork.js" defer></script><script defer src="site.js"></script><script defer src="data/scouts.js"></script><script defer src="data/suite.js"></script><script defer src="agents.js"></script></head>
+<body class="cb-root"><header data-header></header><main id="main">
+<div class="cb-container lab">
+<div class="labtop"><h1>Agent lab</h1><div class="links"><a href="shuffle.html">Map controls</a><a href="#scores">Scripted results</a><a class="cb-btn cb-btn--small" href="downloads/clashbench-agent.zip" download>Download agent kit</a></div></div>
+<div class="tools"><div id="tasks" role="group" aria-label="Choose task"></div><select id="board" aria-label="Development base"></select></div>
+<div class="work">
+<section><div class="field"><svg id="village" viewBox="0 0 440 440" role="img" aria-label="Village map"></svg>
+<div class="readout" id="readout"></div></div><p id="inspect">Choose a building to inspect it.</p></section>
+<section class="controls"><h2 id="title"></h2><p id="intro"></p><div id="live" hidden>
+<div id="army-preview" class="game-roster"></div><div id="quick"></div><label for="reply" id="label">Agent response</label>
+<textarea id="reply" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<div class="actions"><button id="submit" class="cb-btn">Submit</button><button id="finish" class="cb-btn cb-btn--ghost" hidden>Finish plan</button><button id="reset" class="plain">Restart</button></div>
+</div><p id="notice" role="status"></p><div id="completed" hidden><h3 id="outcome"></h3><p id="detail"></p><div class="actions"><button id="back" class="cb-btn">Try again</button><button id="export" class="plain">Save run</button></div></div>
+<details id="protocol"><summary>Observation and rules</summary><pre id="observation"></pre></details>
+<details><summary>Scripted run on this base</summary><p id="reference"></p><pre id="trace"></pre></details>
+</section></div></div>
+<section id="scores" class="cb-band"><div class="cb-container">
+<h2>Scripted results</h2><p>Each script ran once per base. <a href="suite.html">Compare with base Inkling</a></p>
+<div class="scroll"><table><thead><tr><th>Task</th><th>Valid</th><th>Stars</th><th>Destruction</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>The scripted scout located all 12 Town Halls and got all 48 coverage counts right. It still averaged only 1.42 stars by choosing the least-covered side.</p>
+<p>The plan and full raid use identical openings. Updating eight spell orders per raid raised mean destruction by 7.51 percentage points and mean stars by 0.25 for this script.</p><div class="links"><a href="downloads/suite-scores.csv" download>All 60 scores</a><a href="downloads/suite-episodes.jsonl" download>Action histories</a><a href="tactics.html">Try the Freeze challenge</a></div></div></section>
+<section class="cb-container run"><h2>Connect an agent</h2><p>Unzip the kit and run the example from its folder with Python 3.11 or later. Each agent receives a public observation and returns one JSON response per line. Replace the example command with your own agent.</p><pre>python3 -m competition.raidbench.unified_run --out my-run --agent python3 -m competition.raidbench.example_agent</pre>
+<p>The kit includes the simulator, the five task contracts and a scripted agent. It runs locally without credentials.</p></section>
+</main><footer data-footer></footer></body></html>

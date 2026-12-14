@@ -1,0 +1,1748 @@
+{
+  "army": {
+    "inkling": {
+      "n": 60,
+      "valid": 60,
+      "stars": 2.566666666666667,
+      "destruction_pct": 92.50916666666667,
+      "triples": 36
+    },
+    "script": {
+      "n": 12,
+      "valid": 12,
+      "stars": 2.0833333333333335,
+      "destruction_pct": 77.83875,
+      "triples": 1
+    },
+    "seeds": {
+      "17": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.6666666666666665,
+        "destruction_pct": 93.13191666666667,
+        "triples": 9
+      },
+      "29": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.4166666666666665,
+        "destruction_pct": 88.00366666666666,
+        "triples": 6
+      },
+      "53": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.8333333333333335,
+        "destruction_pct": 95.87916666666666,
+        "triples": 10
+      },
+      "71": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.5833333333333335,
+        "destruction_pct": 94.32233333333333,
+        "triples": 7
+      },
+      "97": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.3333333333333335,
+        "destruction_pct": 91.20875000000001,
+        "triples": 4
+      }
+    },
+    "boards": {
+      "1": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.8,
+          "destruction_pct": 99.3406,
+          "triples": 4
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 3,
+          "destruction_pct": 100.0,
+          "destroyed": 91,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 110,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "2": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.8,
+          "destruction_pct": 99.3406,
+          "triples": 4
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 72.527,
+          "destroyed": 66,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "3": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.6,
+          "destruction_pct": 91.6484,
+          "triples": 3
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 78.022,
+          "destroyed": 71,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "4": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.6,
+          "destruction_pct": 88.5714,
+          "triples": 3
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 81.319,
+          "destroyed": 74,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "5": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 84.39580000000001,
+          "triples": 0
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 69.231,
+          "destroyed": 63,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "6": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.6,
+          "destruction_pct": 84.3956,
+          "triples": 3
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 78.022,
+          "destroyed": 71,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "7": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 3,
+          "destruction_pct": 100.0,
+          "triples": 5
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 78.022,
+          "destroyed": 71,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "8": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.8,
+          "destruction_pct": 98.6814,
+          "triples": 4
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 78.022,
+          "destroyed": 71,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "9": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 3,
+          "destruction_pct": 100.0,
+          "triples": 5
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 85.714,
+          "destroyed": 78,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "10": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 72.5274,
+          "triples": 2
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 64.835,
+          "destroyed": 59,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "11": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.4,
+          "destruction_pct": 98.901,
+          "triples": 2
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 74.725,
+          "destroyed": 68,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      },
+      "12": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.2,
+          "destruction_pct": 92.3078,
+          "triples": 1
+        },
+        "script": {
+          "task": "army",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 73.626,
+          "destroyed": 67,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4
+        }
+      }
+    },
+    "paired_stars": {
+      "higher": 32,
+      "equal": 25,
+      "lower": 3
+    }
+  },
+  "scout": {
+    "inkling": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.8833333333333333,
+      "destruction_pct": 74.249,
+      "triples": 0,
+      "hall": 20,
+      "coverage": 12
+    },
+    "script": {
+      "n": 12,
+      "valid": 12,
+      "stars": 1.4166666666666667,
+      "destruction_pct": 69.96333333333334,
+      "triples": 0,
+      "hall": 12,
+      "coverage": 48
+    },
+    "seeds": {
+      "17": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.9166666666666667,
+        "destruction_pct": 74.54208333333334,
+        "triples": 0
+      },
+      "29": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.9166666666666667,
+        "destruction_pct": 69.59691666666667,
+        "triples": 0
+      },
+      "53": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.9166666666666667,
+        "destruction_pct": 76.09875,
+        "triples": 0
+      },
+      "71": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.8333333333333333,
+        "destruction_pct": 72.61908333333334,
+        "triples": 0
+      },
+      "97": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.8333333333333333,
+        "destruction_pct": 78.38816666666666,
+        "triples": 0
+      }
+    },
+    "boards": {
+      "1": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 83.0768,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 67.033,
+          "destroyed": 61,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              31,
+              27
+            ],
+            "coverage": {
+              "N": 5,
+              "E": 6,
+              "S": 7,
+              "W": 5
+            }
+          }
+        }
+      },
+      "2": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 84.3956,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 0,
+          "destruction_pct": 47.253,
+          "destroyed": 43,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              27,
+              27
+            ],
+            "coverage": {
+              "N": 4,
+              "E": 4,
+              "S": 7,
+              "W": 5
+            }
+          }
+        }
+      },
+      "3": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 70.3294,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 78.022,
+          "destroyed": 71,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              15,
+              19
+            ],
+            "coverage": {
+              "N": 4,
+              "E": 5,
+              "S": 5,
+              "W": 2
+            }
+          }
+        }
+      },
+      "4": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1,
+          "destruction_pct": 72.527,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 76.923,
+          "destroyed": 70,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              19,
+              23
+            ],
+            "coverage": {
+              "N": 5,
+              "E": 6,
+              "S": 3,
+              "W": 6
+            }
+          }
+        }
+      },
+      "5": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.8,
+          "destruction_pct": 64.17580000000001,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 62.637,
+          "destroyed": 57,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              31,
+              27
+            ],
+            "coverage": {
+              "N": 4,
+              "E": 5,
+              "S": 5,
+              "W": 4
+            }
+          }
+        }
+      },
+      "6": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 59.780199999999994,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 71.429,
+          "destroyed": 65,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              31,
+              27
+            ],
+            "coverage": {
+              "N": 4,
+              "E": 4,
+              "S": 9,
+              "W": 2
+            }
+          }
+        }
+      },
+      "7": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 59.5608,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 61.538,
+          "destroyed": 56,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              35,
+              27
+            ],
+            "coverage": {
+              "N": 4,
+              "E": 5,
+              "S": 4,
+              "W": 3
+            }
+          }
+        }
+      },
+      "8": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 88.791,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 76.923,
+          "destroyed": 70,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              27,
+              27
+            ],
+            "coverage": {
+              "N": 7,
+              "E": 5,
+              "S": 2,
+              "W": 5
+            }
+          }
+        }
+      },
+      "9": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.8,
+          "destruction_pct": 88.79079999999999,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 65.934,
+          "destroyed": 60,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              27,
+              27
+            ],
+            "coverage": {
+              "N": 4,
+              "E": 5,
+              "S": 7,
+              "W": 6
+            }
+          }
+        }
+      },
+      "10": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 63.7364,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 68.132,
+          "destroyed": 62,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              31,
+              27
+            ],
+            "coverage": {
+              "N": 4,
+              "E": 3,
+              "S": 5,
+              "W": 5
+            }
+          }
+        }
+      },
+      "11": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 74.725,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 91.209,
+          "destroyed": 83,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              23,
+              23
+            ],
+            "coverage": {
+              "N": 2,
+              "E": 5,
+              "S": 4,
+              "W": 6
+            }
+          }
+        }
+      },
+      "12": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 81.0992,
+          "triples": 0
+        },
+        "script": {
+          "task": "scout",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 72.527,
+          "destroyed": 66,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "hall_correct": true,
+          "coverage_correct": 4,
+          "answer": {
+            "hall": [
+              35,
+              27
+            ],
+            "coverage": {
+              "N": 7,
+              "E": 4,
+              "S": 7,
+              "W": 3
+            }
+          }
+        }
+      }
+    },
+    "paired_stars": {
+      "higher": 28,
+      "equal": 27,
+      "lower": 5
+    }
+  },
+  "plan": {
+    "inkling": {
+      "n": 60,
+      "valid": 60,
+      "stars": 1.8166666666666667,
+      "destruction_pct": 72.85715,
+      "triples": 2
+    },
+    "script": {
+      "n": 12,
+      "valid": 12,
+      "stars": 1.5,
+      "destruction_pct": 65.29308333333333,
+      "triples": 0
+    },
+    "seeds": {
+      "17": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.9166666666666667,
+        "destruction_pct": 70.238,
+        "triples": 1
+      },
+      "29": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.8333333333333333,
+        "destruction_pct": 73.718,
+        "triples": 0
+      },
+      "53": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.5833333333333333,
+        "destruction_pct": 70.51291666666667,
+        "triples": 0
+      },
+      "71": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.8333333333333333,
+        "destruction_pct": 71.88658333333333,
+        "triples": 1
+      },
+      "97": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.9166666666666667,
+        "destruction_pct": 77.93025,
+        "triples": 0
+      }
+    },
+    "boards": {
+      "1": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 71.8682,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 75.824,
+          "destroyed": 69,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "2": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.8,
+          "destruction_pct": 72.088,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 62.637,
+          "destroyed": 57,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "3": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 72.5274,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 69.231,
+          "destroyed": 63,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "4": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.4,
+          "destruction_pct": 92.7474,
+          "triples": 2
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 92.308,
+          "destroyed": 84,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "5": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.2,
+          "destruction_pct": 65.055,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 58.242,
+          "destroyed": 53,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "6": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.6,
+          "destruction_pct": 70.5496,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 58.242,
+          "destroyed": 53,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "7": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.8,
+          "destruction_pct": 66.3738,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 67.033,
+          "destroyed": 61,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "8": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 83.9562,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 73.626,
+          "destroyed": 67,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "9": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.6,
+          "destruction_pct": 68.5712,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 0,
+          "destruction_pct": 48.352,
+          "destroyed": 44,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "10": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.6,
+          "destruction_pct": 56.0438,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 57.143,
+          "destroyed": 52,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "11": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.8,
+          "destruction_pct": 80.4394,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 58.242,
+          "destroyed": 53,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      },
+      "12": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 74.0658,
+          "triples": 0
+        },
+        "script": {
+          "task": "plan",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 62.637,
+          "destroyed": 57,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "plan_length": 52
+        }
+      }
+    },
+    "paired_stars": {
+      "higher": 21,
+      "equal": 34,
+      "lower": 5
+    }
+  },
+  "adapt": {
+    "inkling": {
+      "n": 60,
+      "valid": 60,
+      "stars": 2.0166666666666666,
+      "destruction_pct": 76.42851666666667,
+      "triples": 5
+    },
+    "script": {
+      "n": 12,
+      "valid": 12,
+      "stars": 2,
+      "destruction_pct": 76.923,
+      "triples": 1
+    },
+    "seeds": {
+      "17": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2,
+        "destruction_pct": 76.09883333333333,
+        "triples": 1
+      },
+      "29": {
+        "n": 12,
+        "valid": 12,
+        "stars": 1.9166666666666667,
+        "destruction_pct": 75.73258333333334,
+        "triples": 0
+      },
+      "53": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.0833333333333335,
+        "destruction_pct": 76.46516666666668,
+        "triples": 2
+      },
+      "71": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2,
+        "destruction_pct": 76.923,
+        "triples": 1
+      },
+      "97": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.0833333333333335,
+        "destruction_pct": 76.923,
+        "triples": 1
+      }
+    },
+    "boards": {
+      "1": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 97.802,
+          "triples": 0
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 90.11,
+          "destroyed": 82,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      },
+      "2": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.8,
+          "destruction_pct": 98.6814,
+          "triples": 4
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 3,
+          "destruction_pct": 100.0,
+          "destroyed": 91,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 100
+        }
+      },
+      "3": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 62.637,
+          "triples": 0
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 62.637,
+          "destroyed": 57,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      },
+      "4": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 85.714,
+          "triples": 0
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 72.527,
+          "destroyed": 66,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      },
+      "5": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 68.7914,
+          "triples": 0
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 69.231,
+          "destroyed": 63,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      },
+      "6": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.2,
+          "destruction_pct": 50.7696,
+          "triples": 0
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 56.044,
+          "destroyed": 51,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      },
+      "7": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 59.7804,
+          "triples": 0
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 59.341,
+          "destroyed": 54,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      },
+      "8": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.2,
+          "destruction_pct": 97.36240000000001,
+          "triples": 1
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 96.703,
+          "destroyed": 88,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      },
+      "9": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 74.72500000000001,
+          "triples": 0
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 94.505,
+          "destroyed": 86,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      },
+      "10": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 68.132,
+          "triples": 0
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 68.132,
+          "destroyed": 62,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      },
+      "11": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 73.8458,
+          "triples": 0
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 74.725,
+          "destroyed": 68,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      },
+      "12": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 78.9012,
+          "triples": 0
+        },
+        "script": {
+          "task": "adapt",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 79.121,
+          "destroyed": 72,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180
+        }
+      }
+    },
+    "paired_stars": {
+      "higher": 6,
+      "equal": 49,
+      "lower": 5
+    }
+  },
+  "full": {
+    "inkling": {
+      "n": 60,
+      "valid": 60,
+      "stars": 2.316666666666667,
+      "destruction_pct": 89.9633,
+      "triples": 26,
+      "overrides": 483,
+      "casts": 539
+    },
+    "script": {
+      "n": 12,
+      "valid": 12,
+      "stars": 1.75,
+      "destruction_pct": 72.80208333333333,
+      "triples": 1
+    },
+    "seeds": {
+      "17": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.4166666666666665,
+        "destruction_pct": 89.46883333333334,
+        "triples": 6
+      },
+      "29": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.25,
+        "destruction_pct": 91.02558333333333,
+        "triples": 4
+      },
+      "53": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.5,
+        "destruction_pct": 90.93408333333333,
+        "triples": 7
+      },
+      "71": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2,
+        "destruction_pct": 85.07316666666667,
+        "triples": 3
+      },
+      "97": {
+        "n": 12,
+        "valid": 12,
+        "stars": 2.4166666666666665,
+        "destruction_pct": 93.31483333333334,
+        "triples": 6
+      }
+    },
+    "boards": {
+      "1": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.4,
+          "destruction_pct": 94.9448,
+          "triples": 2
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 83.516,
+          "destroyed": 76,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "2": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.4,
+          "destruction_pct": 91.4286,
+          "triples": 3
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 51.648,
+          "destroyed": 47,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "3": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.8,
+          "destruction_pct": 76.4836,
+          "triples": 1
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 70.33,
+          "destroyed": 64,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "4": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.6,
+          "destruction_pct": 91.2088,
+          "triples": 3
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 3,
+          "destruction_pct": 100.0,
+          "destroyed": 91,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 98,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "5": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 1.4,
+          "destruction_pct": 83.077,
+          "triples": 0
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 76.923,
+          "destroyed": 70,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "6": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.4,
+          "destruction_pct": 87.6922,
+          "triples": 2
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 64.835,
+          "destroyed": 59,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "7": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2,
+          "destruction_pct": 85.7142,
+          "triples": 0
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 76.923,
+          "destroyed": 70,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "8": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.4,
+          "destruction_pct": 91.4284,
+          "triples": 2
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 79.121,
+          "destroyed": 72,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "9": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.6,
+          "destruction_pct": 94.0658,
+          "triples": 3
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 1,
+          "destruction_pct": 62.637,
+          "destroyed": 57,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "10": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.8,
+          "destruction_pct": 99.5604,
+          "triples": 4
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 54.945,
+          "destroyed": 50,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "11": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.4,
+          "destruction_pct": 93.846,
+          "triples": 3
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 83.516,
+          "destroyed": 76,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      },
+      "12": {
+        "inkling": {
+          "n": 5,
+          "valid": 5,
+          "stars": 2.6,
+          "destruction_pct": 90.1098,
+          "triples": 3
+        },
+        "script": {
+          "task": "full",
+          "valid": true,
+          "stars": 2,
+          "destruction_pct": 69.231,
+          "destroyed": 63,
+          "total_buildings": 91,
+          "done": true,
+          "ticks": 180,
+          "camp_used": 352,
+          "cc_used": 60,
+          "spell_used": 11,
+          "cc_spell_used": 4,
+          "plan_length": 52,
+          "overrides": 8
+        }
+      }
+    },
+    "paired_stars": {
+      "higher": 32,
+      "equal": 21,
+      "lower": 7
+    }
+  }
+}

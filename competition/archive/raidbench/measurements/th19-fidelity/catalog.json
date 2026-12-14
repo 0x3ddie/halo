@@ -1,0 +1,35 @@
+{
+  "build": "19.32.5",
+  "tables": {
+    "troops": {
+      "matched": 58,
+      "compared": 163
+    },
+    "heroes": {
+      "matched": 6,
+      "compared": 18
+    },
+    "pets": {
+      "matched": 12,
+      "compared": 35
+    },
+    "buildings": {
+      "matched": 41,
+      "compared": 82,
+      "unmatched": 4
+    },
+    "traps": {
+      "matched": 8,
+      "compared": 22
+    },
+    "squads": {
+      "matched": 12,
+      "compared": 24
+    },
+    "spells": {
+      "matched": 19,
+      "compared": 38
+    }
+  },
+  "differences": []
+}

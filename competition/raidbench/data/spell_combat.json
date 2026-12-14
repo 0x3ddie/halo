@@ -1,0 +1,264 @@
+{
+  "as_of": "2026-12-07",
+  "cards": {
+    "angry": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 4,
+      "name": "Angry Spell",
+      "rule": "Redirect affected attackers to defenses without transferring any previous target-specific damage bonus.",
+      "source": "https://clashofclans.fandom.com/wiki/Angry_Spell?oldid=626757",
+      "stats": {
+        "anger_s": 12,
+        "duration_s": 5,
+        "radius_tiles": 6
+      }
+    },
+    "bat": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 9,
+      "name": "Bat Spell",
+      "rule": "Summon flying bats targeting defenses. Resource structures receive reduced damage.",
+      "source": "https://clashofclans.fandom.com/wiki/Bat_Spell?oldid=626888",
+      "stats": {
+        "radius_tiles": 3.5,
+        "summon_count": 29,
+        "summon_level": 2
+      }
+    },
+    "clone": {
+      "cc_donation": "listed",
+      "housing": 3,
+      "level": 9,
+      "name": "Clone Spell",
+      "rule": "Create full-health, short-lived copies up to a spell-specific housing limit. Heroes, pets and siege machines are ineligible.",
+      "source": "https://clashofclans.fandom.com/wiki/Clone_Spell?oldid=626423",
+      "stats": {
+        "clone_housing": 48,
+        "clone_lifetime_s": 30,
+        "duration_s": 18,
+        "radius_tiles": 3.5
+      }
+    },
+    "earthquake": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 8,
+      "name": "Earthquake Spell",
+      "rule": "Damage buildings and ground defenders by their maximum HP. Quakes diminish per target. A fourth quake opens walls. Resource storages are immune.",
+      "source": "https://clashofclans.fandom.com/wiki/Earthquake_Spell?oldid=626760",
+      "stats": {
+        "building_max_hp_pct": 29,
+        "defender_max_hp_pct": 14.5,
+        "radius_tiles": 4.7
+      }
+    },
+    "freeze": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 8,
+      "name": "Freeze Spell",
+      "rule": "Stop defenses and defending troops in range. The Spiky Tower is immune.",
+      "source": "https://clashofclans.fandom.com/wiki/Freeze_Spell?oldid=626422",
+      "stats": {
+        "duration_s": 6,
+        "radius_tiles": 3.5
+      }
+    },
+    "haste": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 8,
+      "name": "Haste Spell",
+      "rule": "Increase ground and air troop movement. Heroes and troops preferring a building type receive half the speed increase.",
+      "source": "https://clashofclans.fandom.com/wiki/Haste_Spell?oldid=626761",
+      "stats": {
+        "duration_s": 30,
+        "radius_tiles": 5,
+        "speed_bonus_units": 60
+      }
+    },
+    "healing": {
+      "cc_donation": "listed",
+      "housing": 2,
+      "level": 13,
+      "name": "Healing Spell",
+      "rule": "Restore HP to friendly units over timed pulses. Siege machines are immune. Hero healing is reduced.",
+      "source": "https://clashofclans.fandom.com/wiki/Healing_Spell?oldid=588153",
+      "stats": {
+        "healing_per_pulse": 85,
+        "pulse_interval_s": 0.3,
+        "pulses": 41,
+        "radius_tiles": 5,
+        "total_healing": 3485,
+        "total_hero_healing": 1916.75
+      }
+    },
+    "heroic": {
+      "cc_donation": "unverified",
+      "housing": 2,
+      "level": 4,
+      "name": "Heroic Spell",
+      "rule": "Reduce incoming damage, increase movement and allow wall crossing. Other boosts of the same kind do not stack.",
+      "source": "https://clashofclans.fandom.com/wiki/Heroic_Spell?oldid=626882",
+      "stats": {
+        "damage_reduction_pct": 40,
+        "duration_s": 12.75,
+        "radius_tiles": 5,
+        "speed_bonus_units": 8
+      }
+    },
+    "ice_block": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 6,
+      "name": "Ice Block Spell",
+      "rule": "Immobilize friendly units in range at cast and reduce incoming damage. They cannot attack while frozen.",
+      "source": "https://clashofclans.fandom.com/wiki/Ice_Block_Spell?oldid=626763",
+      "stats": {
+        "damage_reduction_pct": 96,
+        "duration_s": 7,
+        "radius_tiles": 5
+      }
+    },
+    "invisibility": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 4,
+      "name": "Invisibility Spell",
+      "rule": "Units and buildings in the area cannot be targeted. Walls and siege are exempt. Already-fired attacks and area damage can still land.",
+      "source": "https://clashofclans.fandom.com/wiki/Invisibility_Spell?oldid=626507",
+      "stats": {
+        "duration_s": 4.25,
+        "radius_tiles": 4
+      }
+    },
+    "jump": {
+      "cc_donation": "listed",
+      "housing": 2,
+      "level": 5,
+      "name": "Jump Spell",
+      "rule": "Let ground attackers cross walls in the spell area. It does not damage or remove walls.",
+      "source": "https://clashofclans.fandom.com/wiki/Jump_Spell?oldid=588156",
+      "stats": {
+        "duration_s": 100,
+        "linger_s": 1,
+        "radius_tiles": 3.5
+      }
+    },
+    "lightning": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 14,
+      "name": "Lightning Spell",
+      "rule": "Strike a small area once, including walls and defending troops. Storages, Town Hall and Clan Castle are immune.",
+      "source": "https://clashofclans.fandom.com/wiki/Lightning_Spell?oldid=588160",
+      "stats": {
+        "damage_per_cast": 760,
+        "radius_tiles": 2,
+        "stun_s": 0.1
+      }
+    },
+    "overgrowth": {
+      "cc_donation": "listed",
+      "housing": 2,
+      "level": 5,
+      "name": "Overgrowth Spell",
+      "rule": "Make affected buildings inactive, untargetable and invulnerable. Does not affect walls or defending units.",
+      "source": "https://clashofclans.fandom.com/wiki/Overgrowth_Spell?oldid=626765",
+      "stats": {
+        "duration_s": 26,
+        "radius_tiles": 6
+      }
+    },
+    "poison": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 13,
+      "name": "Poison Spell",
+      "rule": "Damage and slow defending units. Damage builds toward the maximum DPS, and can linger after exit. No building damage.",
+      "source": "https://clashofclans.fandom.com/wiki/Poison_Spell?oldid=626766",
+      "stats": {
+        "attack_rate_reduction_pct": 75,
+        "duration_s": 16,
+        "max_dps": 400,
+        "radius_tiles": 4,
+        "speed_reduction_pct": 53
+      }
+    },
+    "rage": {
+      "cc_donation": "listed",
+      "housing": 2,
+      "level": 7,
+      "name": "Rage Spell",
+      "rule": "Increase per-hit damage and movement, without accelerating attack cadence. Healing output also increases.",
+      "source": "https://clashofclans.fandom.com/wiki/Rage_Spell?oldid=587899",
+      "stats": {
+        "bonus_damage_pct": 190,
+        "linger_s": 1,
+        "pulse_interval_s": 0.3,
+        "pulses": 60,
+        "radius_tiles": 5,
+        "speed_bonus_units": 32
+      }
+    },
+    "recall": {
+      "cc_donation": "listed",
+      "housing": 2,
+      "level": 7,
+      "name": "Recall Spell",
+      "rule": "Return units to a redeployable group with existing HP. Hero priority, then largest housing and earliest deployment.",
+      "source": "https://clashofclans.fandom.com/wiki/Recall_Spell?oldid=626424",
+      "stats": {
+        "radius_tiles": 5,
+        "recall_housing": 120
+      }
+    },
+    "revive": {
+      "cc_donation": "listed",
+      "housing": 2,
+      "level": 5,
+      "name": "Revive Spell",
+      "rule": "Restore the nearest fallen hero within range. It has no target in hero-free raids.",
+      "source": "https://clashofclans.fandom.com/wiki/Revive_Spell?oldid=626425",
+      "stats": {
+        "radius_tiles": 8,
+        "revive_hp_pct": 80
+      }
+    },
+    "skeleton": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 8,
+      "name": "Skeleton Spell",
+      "rule": "Summon armored ground skeletons. The shield can absorb the excess damage of one hit.",
+      "source": "https://clashofclans.fandom.com/wiki/Skeleton_Spell?oldid=626767",
+      "stats": {
+        "radius_tiles": 3.5,
+        "summon_count": 19
+      }
+    },
+    "totem": {
+      "cc_donation": "listed",
+      "housing": 1,
+      "level": 5,
+      "name": "Totem Spell",
+      "rule": "Deploy a stationary decoy for ground and air defenses. Nearby defenses retarget; the Totem decays over time.",
+      "source": "https://clashofclans.fandom.com/wiki/Totem_Spell?oldid=626323",
+      "stats": {
+        "health_decay_dps": 334,
+        "radius_tiles": 5,
+        "summon_hp": 14000
+      }
+    }
+  },
+  "hall": 19,
+  "sources": {
+    "Bat Spell/Bat": "https://clashofclans.fandom.com/wiki/Bat_Spell/Bat?oldid=626890",
+    "Clan Castle": "https://clashofclans.fandom.com/wiki/Clan_Castle?oldid=626623",
+    "Dark Spell Factory": "https://clashofclans.fandom.com/wiki/Dark_Spell_Factory?oldid=626593",
+    "Skeleton Spell/Skeleton": "https://clashofclans.fandom.com/wiki/Skeleton_Spell/Skeleton?oldid=626887",
+    "Spell Factory": "https://clashofclans.fandom.com/wiki/Spell_Factory?oldid=626592"
+  }
+}

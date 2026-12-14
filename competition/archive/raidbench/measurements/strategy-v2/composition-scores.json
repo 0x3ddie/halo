@@ -1,0 +1,746 @@
+[
+  {
+    "split": "train",
+    "family": "paired_rooms",
+    "seed": 0,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 78.022,
+        "destroyed": 71,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 48.352,
+        "destroyed": 44,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 17.582,
+        "destroyed": 16,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "paired_rooms",
+    "seed": 1,
+    "results": {
+      "air": {
+        "stars": 1,
+        "destruction_pct": 59.341,
+        "destroyed": 54,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 0,
+        "destruction_pct": 36.264,
+        "destroyed": 33,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 10.989,
+        "destroyed": 10,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "paired_rooms",
+    "seed": 2,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 54.945,
+        "destroyed": 50,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 41.758,
+        "destroyed": 38,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 26.374,
+        "destroyed": 24,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "paired_rooms",
+    "seed": 3,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 52.747,
+        "destroyed": 48,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 27.473,
+        "destroyed": 25,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 19.78,
+        "destroyed": 18,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "central_keep",
+    "seed": 0,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 72.527,
+        "destroyed": 66,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 0,
+        "destruction_pct": 42.857,
+        "destroyed": 39,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 29.67,
+        "destroyed": 27,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "central_keep",
+    "seed": 1,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 59.341,
+        "destroyed": 54,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 41.758,
+        "destroyed": 38,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 20.879,
+        "destroyed": 19,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "central_keep",
+    "seed": 2,
+    "results": {
+      "air": {
+        "stars": 1,
+        "destruction_pct": 51.648,
+        "destroyed": 47,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 2,
+        "destruction_pct": 78.022,
+        "destroyed": 71,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 39.56,
+        "destroyed": 36,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "central_keep",
+    "seed": 3,
+    "results": {
+      "air": {
+        "stars": 1,
+        "destruction_pct": 49.451,
+        "destroyed": 45,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 40.659,
+        "destroyed": 37,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 35.165,
+        "destroyed": 32,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "broken_lanes",
+    "seed": 0,
+    "results": {
+      "air": {
+        "stars": 1,
+        "destruction_pct": 50.549,
+        "destroyed": 46,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 2,
+        "destruction_pct": 51.648,
+        "destroyed": 47,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 34.066,
+        "destroyed": 31,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "broken_lanes",
+    "seed": 1,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 70.33,
+        "destroyed": 64,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 2,
+        "destruction_pct": 68.132,
+        "destroyed": 62,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 18.681,
+        "destroyed": 17,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "broken_lanes",
+    "seed": 2,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 56.044,
+        "destroyed": 51,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 54.945,
+        "destroyed": 50,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 16.484,
+        "destroyed": 15,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "train",
+    "family": "broken_lanes",
+    "seed": 3,
+    "results": {
+      "air": {
+        "stars": 1,
+        "destruction_pct": 41.758,
+        "destroyed": 38,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 0,
+        "destruction_pct": 38.462,
+        "destroyed": 35,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 16.484,
+        "destroyed": 15,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "family": "split_keep",
+    "seed": 0,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 65.934,
+        "destroyed": 60,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 2,
+        "destruction_pct": 51.648,
+        "destroyed": 47,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 14.286,
+        "destroyed": 13,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "family": "split_keep",
+    "seed": 1,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 82.418,
+        "destroyed": 75,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 2,
+        "destruction_pct": 63.736,
+        "destroyed": 58,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 17.582,
+        "destroyed": 16,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "family": "split_keep",
+    "seed": 2,
+    "results": {
+      "air": {
+        "stars": 0,
+        "destruction_pct": 43.956,
+        "destroyed": 40,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 0,
+        "destruction_pct": 30.769,
+        "destroyed": 28,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 24.176,
+        "destroyed": 22,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "dev",
+    "family": "split_keep",
+    "seed": 3,
+    "results": {
+      "air": {
+        "stars": 1,
+        "destruction_pct": 71.429,
+        "destroyed": 65,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 0,
+        "destruction_pct": 37.363,
+        "destroyed": 34,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 9.89,
+        "destroyed": 9,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "test",
+    "family": "staggered_courts",
+    "seed": 0,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 67.033,
+        "destroyed": 61,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 2,
+        "destruction_pct": 70.33,
+        "destroyed": 64,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 15.385,
+        "destroyed": 14,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "test",
+    "family": "staggered_courts",
+    "seed": 1,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 63.736,
+        "destroyed": 58,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 39.56,
+        "destroyed": 36,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 28.571,
+        "destroyed": 26,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "test",
+    "family": "staggered_courts",
+    "seed": 2,
+    "results": {
+      "air": {
+        "stars": 1,
+        "destruction_pct": 43.956,
+        "destroyed": 40,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 0,
+        "destruction_pct": 47.253,
+        "destroyed": 43,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 28.571,
+        "destroyed": 26,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "test",
+    "family": "staggered_courts",
+    "seed": 3,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 67.033,
+        "destroyed": 61,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 32.967,
+        "destroyed": 30,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 18.681,
+        "destroyed": 17,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "test",
+    "family": "crossroads",
+    "seed": 0,
+    "results": {
+      "air": {
+        "stars": 1,
+        "destruction_pct": 48.352,
+        "destroyed": 44,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 0,
+        "destruction_pct": 42.857,
+        "destroyed": 39,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 13.187,
+        "destroyed": 12,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "test",
+    "family": "crossroads",
+    "seed": 1,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 69.231,
+        "destroyed": 63,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 28.571,
+        "destroyed": 26,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 15.385,
+        "destroyed": 14,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "test",
+    "family": "crossroads",
+    "seed": 2,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 53.846,
+        "destroyed": 49,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 32.967,
+        "destroyed": 30,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 28.571,
+        "destroyed": 26,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  },
+  {
+    "split": "test",
+    "family": "crossroads",
+    "seed": 3,
+    "results": {
+      "air": {
+        "stars": 2,
+        "destruction_pct": 53.846,
+        "destroyed": 49,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "witch_yeti": {
+        "stars": 1,
+        "destruction_pct": 48.352,
+        "destroyed": 44,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      },
+      "hogs": {
+        "stars": 0,
+        "destruction_pct": 28.571,
+        "destroyed": 26,
+        "total_buildings": 91,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  }
+]

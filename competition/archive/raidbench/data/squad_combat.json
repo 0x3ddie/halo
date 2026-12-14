@@ -1,0 +1,212 @@
+{
+  "barch_squad": {
+    "name": "Barch Squad",
+    "housing": 15,
+    "troops": {
+      "barbarian": 15,
+      "archer": 15
+    },
+    "ability": "splash_resistance",
+    "value": 5,
+    "level": 3,
+    "unlock_th": 8,
+    "squad_barracks_level": 1,
+    "donatable": false,
+    "description": "Limits the number of members of this deployed squad hit by the same area strike.",
+    "revision": 626857,
+    "source_url": "https://clashofclans.fandom.com/wiki/Barch_Squad?oldid=626857",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "giant_wizard_squad": {
+    "name": "Giant Wizard Squad",
+    "housing": 25,
+    "troops": {
+      "giant": 3,
+      "wizard": 5
+    },
+    "ability": "splash_resistance",
+    "value": 4,
+    "level": 3,
+    "unlock_th": 9,
+    "squad_barracks_level": 2,
+    "donatable": false,
+    "description": "Limits the number of members of this deployed squad hit by the same area strike.",
+    "revision": 626861,
+    "source_url": "https://clashofclans.fandom.com/wiki/Giant_Wizard_Squad?oldid=626861",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "wall_breaker_squad": {
+    "name": "Wall Breaker Squad",
+    "housing": 8,
+    "troops": {
+      "wall_breaker": 5
+    },
+    "ability": "stealthy_start",
+    "value": 4,
+    "level": 3,
+    "unlock_th": 10,
+    "squad_barracks_level": 3,
+    "donatable": false,
+    "description": "Members start invisible to direct targeting. Nearby area hits may still damage them.",
+    "revision": 626860,
+    "source_url": "https://clashofclans.fandom.com/wiki/Wall_Breaker_Squad?oldid=626860",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "minion_squad": {
+    "name": "Minion Squad",
+    "housing": 12,
+    "troops": {
+      "minion": 8
+    },
+    "ability": "splash_resistance",
+    "value": 2,
+    "level": 3,
+    "unlock_th": 11,
+    "squad_barracks_level": 4,
+    "donatable": false,
+    "description": "Limits the number of members of this deployed squad hit by the same area strike.",
+    "revision": 626862,
+    "source_url": "https://clashofclans.fandom.com/wiki/Minion_Squad?oldid=626862",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "balloon_squad": {
+    "name": "Balloon Squad",
+    "housing": 16,
+    "troops": {
+      "balloon": 4
+    },
+    "ability": "trap_sense",
+    "value": 20,
+    "level": 3,
+    "unlock_th": 12,
+    "squad_barracks_level": 5,
+    "donatable": false,
+    "description": "Reduces damage only from damaging traps. It does not reduce ordinary defense damage.",
+    "revision": 626863,
+    "source_url": "https://clashofclans.fandom.com/wiki/Balloon_Squad?oldid=626863",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "golem_witch_squad": {
+    "name": "Golem Witch Squad",
+    "housing": 55,
+    "troops": {
+      "golem": 1,
+      "witch": 4
+    },
+    "ability": "splash_resistance",
+    "value": 2,
+    "level": 3,
+    "unlock_th": 13,
+    "squad_barracks_level": 6,
+    "donatable": false,
+    "description": "Limits the number of members of this deployed squad hit by the same area strike.",
+    "revision": 626864,
+    "source_url": "https://clashofclans.fandom.com/wiki/Golem_Witch_Squad?oldid=626864",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "hog_rider_squad": {
+    "name": "Hog Rider Squad",
+    "housing": 48,
+    "troops": {
+      "hog_rider": 12
+    },
+    "ability": "trap_sense",
+    "value": 40,
+    "level": 3,
+    "unlock_th": 14,
+    "squad_barracks_level": 7,
+    "donatable": false,
+    "description": "Reduces damage only from damaging traps. It does not reduce ordinary defense damage.",
+    "revision": 626865,
+    "source_url": "https://clashofclans.fandom.com/wiki/Hog_Rider_Squad?oldid=626865",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "miner_squad": {
+    "name": "Miner Squad",
+    "housing": 48,
+    "troops": {
+      "miner": 10
+    },
+    "ability": "trap_sense",
+    "value": 40,
+    "level": 3,
+    "unlock_th": 15,
+    "squad_barracks_level": 8,
+    "donatable": false,
+    "description": "Reduces damage only from damaging traps. It does not reduce ordinary defense damage.",
+    "revision": 626866,
+    "source_url": "https://clashofclans.fandom.com/wiki/Miner_Squad?oldid=626866",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "healer_squad": {
+    "name": "Healer Squad",
+    "housing": 70,
+    "troops": {
+      "balloon": 1,
+      "healer": 5
+    },
+    "ability": "shielded_start",
+    "value": 3,
+    "level": 3,
+    "unlock_th": 16,
+    "squad_barracks_level": 9,
+    "donatable": false,
+    "description": "Members cannot take damage for the opening seconds after deployment.",
+    "revision": 626867,
+    "source_url": "https://clashofclans.fandom.com/wiki/Healer_Squad?oldid=626867",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "pekka_titan_squad": {
+    "name": "P.E.K.K.A Titan Squad",
+    "housing": 44,
+    "troops": {
+      "pekka": 1,
+      "electro_titan": 1
+    },
+    "ability": "focus_attack",
+    "value": null,
+    "level": 3,
+    "unlock_th": 17,
+    "squad_barracks_level": 10,
+    "donatable": false,
+    "description": "Members share a target when both could attack it.",
+    "revision": 626868,
+    "source_url": "https://clashofclans.fandom.com/wiki/P.E.K.K.A_Titan_Squad?oldid=626868",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "dragon_squad": {
+    "name": "Dragons Squad",
+    "housing": 85,
+    "troops": {
+      "dragon": 2,
+      "dragon_rider": 2
+    },
+    "ability": "shielded_start",
+    "value": 3,
+    "level": 3,
+    "unlock_th": 18,
+    "squad_barracks_level": 11,
+    "donatable": false,
+    "description": "Members cannot take damage for the opening seconds after deployment.",
+    "revision": 626869,
+    "source_url": "https://clashofclans.fandom.com/wiki/Dragons_Squad?oldid=626869",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  },
+  "baby_dragon_squad": {
+    "name": "Baby Dragon Squad",
+    "housing": 24,
+    "troops": {
+      "baby_dragon": 3
+    },
+    "ability": "tantrum",
+    "value": null,
+    "level": 3,
+    "unlock_th": 19,
+    "squad_barracks_level": 12,
+    "donatable": false,
+    "description": "Other members of this same squad do not suppress the Baby Dragon's isolation bonus.",
+    "revision": 626870,
+    "source_url": "https://clashofclans.fandom.com/wiki/Baby_Dragon_Squad?oldid=626870",
+    "official_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
+  }
+}

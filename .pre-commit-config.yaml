@@ -15,8 +15,12 @@ repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v5.0.0
     hooks:
+      # cocsim's data, layouts, fixtures and teacher records are pinned by sha256, and lib/ ships its build: all
+      # stay byte-exact.
       - id: end-of-file-fixer
+        exclude: &cocsim_pinned ^competition/cocsim/(data|layouts|fixtures|lib|teacher)/
       - id: trailing-whitespace
       - id: check-merge-conflict
       - id: check-added-large-files
         args: ["--maxkb=1024"]
+        exclude: *cocsim_pinned

@@ -1,0 +1,37 @@
+.control-report h1{max-width:18ch}
+.control-report .stats-intro{padding-block:46px 32px}
+.control-report p{max-width:62ch;line-height:1.55}
+.control-report .cb-lead{max-width:58ch}
+.control-report h2{margin-bottom:14px}
+.control-report .stats-scroll{margin:24px 0;border-radius:16px}
+.control-report .stats-scroll table{table-layout:fixed;background:white}
+.control-report .stats-scroll th:first-child{width:29%}
+.control-report td strong,.control-report td span{display:block}
+.control-report td span{color:var(--cb-muted);margin-top:4px;font-size:.9em}
+.control-report .board-band{padding-block:40px}
+.control-report .choices{display:flex;flex-wrap:wrap;gap:12px 18px;margin:24px 0 14px}
+.choices label{display:grid;gap:7px;font-weight:600;font-size:14px}
+.choices select{font:inherit;font-size:16px;background:var(--cb-surface);padding:13px;border:0;border-radius:12px;min-width:118px}
+.scout-pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px}
+.scout-pair article{min-width:0}
+.scout-pair svg{display:block;width:100%;background:conic-gradient(#86ba52 25%,#81b54d 0 50%,#86ba52 0 75%,#81b54d 0) 0 0/9.09% 9.09%;border:12px solid #86ba52;border-radius:20px;margin:14px 0}
+.scout-pair h3{font-size:clamp(21px,2.4vw,29px);letter-spacing:-.035em}
+.scout-pair strong{font-size:clamp(16px,1.7vw,22px);font-variant-numeric:tabular-nums}
+.scout-pair p{margin-top:8px}
+.control-report .game-roster[hidden]{display:none}
+.control-report #target,.control-report #pairs{max-width:80ch}
+.control-report .method-nav{gap:12px 22px}
+.control-report .board-band .stats-link{display:inline}
+@media(max-width:700px){
+ .control-report .stats-scroll :is(td,th){padding:13px 4px;overflow-wrap:anywhere;font-size:clamp(12px,3.4vw,16px)}
+ .control-report .stats-scroll th:first-child{width:27%}
+ .control-report .stats-scroll :is(td,th):last-child{width:26%}
+ .control-report .stats-scroll td span{font-size:.94em}
+ .scout-pair{grid-template-columns:1fr}
+ .control-report .choices label:first-child{flex-basis:100%}
+ .control-report .choices label:not(:first-child){flex:1}
+}
+.scout-pair details{margin-top:16px}
+.scout-pair summary{cursor:pointer;font-weight:600;padding:10px 0}
+.scout-pair pre{max-width:100%;overflow:auto;padding:16px;background:var(--cb-surface);font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.control-report #training p+p,.control-report .board-band p+p{margin-top:14px}

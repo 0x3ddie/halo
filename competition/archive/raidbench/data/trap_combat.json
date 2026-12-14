@@ -1,0 +1,228 @@
+{
+  "bomb": {
+    "level": 14,
+    "domain": "ground",
+    "effect": "splash",
+    "trigger_radius": 1.5,
+    "damage_radius": 3,
+    "damage": 200,
+    "delay_seconds": 1.5,
+    "visible_on_scout": false,
+    "stats": {
+      "Level": "14",
+      "Damage": "200",
+      "Cost": "9,000,000",
+      "Build Time": "5d",
+      "Experience Gained": "657",
+      "Town Hall Level Required": "18"
+    },
+    "constants": {
+      "Trigger Radius": "1.5 tiles",
+      "Damage Radius": "3 tiles",
+      "Damage Type": "Area Splash",
+      "Unit Type Targeted": "Ground",
+      "Favorite Target": "None"
+    },
+    "model_note": "The table gives a 1.5-tile trigger, while the summary gives 1 tile. The table is used. Slight knockback omitted.",
+    "source_url": "https://clashofclans.fandom.com/wiki/Bomb?oldid=626615"
+  },
+  "giant_bomb": {
+    "level": 12,
+    "domain": "ground",
+    "effect": "splash",
+    "trigger_radius": 2,
+    "damage_radius": 4.2,
+    "damage": 490,
+    "delay_seconds": 0,
+    "visible_on_scout": false,
+    "stats": {
+      "Level": "12",
+      "Damage": "490",
+      "Damage Radius": "4.2 tiles",
+      "Cost": "9,000,000",
+      "Build Time": "5d",
+      "Experience Gained": "657",
+      "Town Hall Level Required": "18"
+    },
+    "constants": {
+      "Trigger Radius": "2 tiles",
+      "Damage Type": "Area Splash",
+      "Unit Type Targeted": "Ground",
+      "Favorite Target": "None"
+    },
+    "model_note": "Timing approximated at the end of the movement tick. Slight knockback omitted.",
+    "source_url": "https://clashofclans.fandom.com/wiki/Giant_Bomb?oldid=626616"
+  },
+  "air_bomb": {
+    "level": 14,
+    "domain": "air",
+    "effect": "tracking_splash",
+    "trigger_radius": 4,
+    "damage_radius": 3,
+    "damage": 450,
+    "delay_seconds": 0,
+    "visible_on_scout": false,
+    "stats": {
+      "Level": "14",
+      "Damage": "450",
+      "Cost": "17,500,000",
+      "Build Time": "8d 12h",
+      "Experience Gained": "856",
+      "Town Hall Level Required": "19"
+    },
+    "constants": {
+      "Trigger Radius": "4 tiles",
+      "Damage Radius": "3 tiles",
+      "Damage Type": "Area Splash",
+      "Unit Type Targeted": "Air",
+      "Favorite Target": "None"
+    },
+    "model_note": "Hits at the target location in the trigger tick; projectile flight time omitted.",
+    "source_url": "https://clashofclans.fandom.com/wiki/Air_Bomb?oldid=626946"
+  },
+  "seeking_air_mine": {
+    "level": 8,
+    "domain": "air",
+    "effect": "single",
+    "trigger_radius": 4,
+    "damage_radius": 0,
+    "damage": 3350,
+    "delay_seconds": 0,
+    "visible_on_scout": false,
+    "stats": {
+      "Level": "8",
+      "Damage": "3,350",
+      "Cost": "11,500,000",
+      "Build Time": "7d",
+      "Experience Gained": "777",
+      "Town Hall Level Required": "18"
+    },
+    "constants": {
+      "Trigger Radius": "4 tiles",
+      "Damage Type": "Single Target",
+      "Unit Type Targeted": "Air",
+      "Favorite Target": "None"
+    },
+    "model_note": "Requires 5 housing or an airborne hero, pet or siege. Projectile flight time omitted.",
+    "source_url": "https://clashofclans.fandom.com/wiki/Seeking_Air_Mine?oldid=626618"
+  },
+  "giga_bomb": {
+    "level": 4,
+    "domain": "both",
+    "effect": "splash",
+    "trigger_radius": 3.5,
+    "damage_radius": 4.5,
+    "damage": 1400,
+    "delay_seconds": 1,
+    "visible_on_scout": true,
+    "stats": {
+      "Level": "4",
+      "Damage": "1,400",
+      "Cost": "14,000,000",
+      "Build Time": "7d 12h",
+      "Experience Gained": "804",
+      "Town Hall Level Required": "18"
+    },
+    "constants": {
+      "Trigger Housing Space": "18",
+      "Trigger Radius": "3.5 tiles",
+      "Damage Radius": "4.5 tiles",
+      "Damage Type": "Area Splash",
+      "Unit Type Targeted": "Ground & Air",
+      "Favorite Target": "None"
+    },
+    "model_note": "Visible while scouting; needs 18 housing in trigger radius. Knockback omitted.",
+    "source_url": "https://clashofclans.fandom.com/wiki/Giga_Bomb?oldid=626916"
+  },
+  "spring_trap": {
+    "level": 14,
+    "domain": "ground",
+    "effect": "spring",
+    "trigger_radius": 1,
+    "damage_radius": 0,
+    "damage": 1500,
+    "delay_seconds": 0,
+    "visible_on_scout": false,
+    "stats": {
+      "Level": "14",
+      "Spring Capacity": "18",
+      "Damage": "1,500",
+      "Cost": "17,000,000",
+      "Build Time": "8d",
+      "Experience Gained": "831",
+      "Town Hall Level Required": "19"
+    },
+    "constants": {
+      "Trigger Radius": "1 tile",
+      "Damage Type": "Single Target",
+      "Unit Type Targeted": "Ground",
+      "Favorite Target": "Highest housing space troop",
+      "Special Ability": "Powerful Push"
+    },
+    "model_note": "Prioritizes highest housing; ejects one non-hero/pet/siege of 18 spaces or less. Large regular troops take the full raw hit. Heroes, pets and siege take half. Stun and airborne displacement omitted.",
+    "source_url": "https://clashofclans.fandom.com/wiki/Spring_Trap?oldid=576349"
+  },
+  "tornado_trap": {
+    "level": 3,
+    "domain": "both",
+    "effect": "duration",
+    "trigger_radius": 3,
+    "damage_radius": 3,
+    "damage": 55,
+    "delay_seconds": 0,
+    "visible_on_scout": false,
+    "stats": {
+      "Level": "3",
+      "Duration": "7 seconds",
+      "Total Damage": "55",
+      "Cost": "2,500,000",
+      "Build Time": "2d",
+      "Experience Gained": "415",
+      "Town Hall Level Required": "12"
+    },
+    "constants": {
+      "Damage per Second": "8",
+      "Trigger Radius": "3 tiles",
+      "Damage Radius": "3 tiles",
+      "Damage Type": "Area Splash",
+      "Unit Type Targeted": "Ground & Air",
+      "Favorite Target": "None"
+    },
+    "model_note": "Seven seconds, 55 total (wiki DPS display rounds to 8/s). Damage pulses modeled; displacement and attack disruption omitted.",
+    "source_url": "https://clashofclans.fandom.com/wiki/Tornado_Trap?oldid=619079"
+  },
+  "skeleton_trap": {
+    "level": 6,
+    "domain": "configured",
+    "effect": "spawn",
+    "trigger_radius": 5,
+    "damage_radius": 0,
+    "damage": 0,
+    "delay_seconds": 0,
+    "visible_on_scout": false,
+    "stats": {
+      "Level": "6",
+      "Spawned Units": "6",
+      "Skeleton Level": "2",
+      "Cost": "18,000,000",
+      "Build Time": "9d",
+      "Experience Gained": "881",
+      "Town Hall Level Required": "19"
+    },
+    "constants": {
+      "Trigger Radius": "5 tiles",
+      "Unit Type Targeted": "Ground",
+      "Favorite Target": "None"
+    },
+    "model_note": "Spawns six defending level-2 skeletons in the configured ground or air mode. Default ground if absent.",
+    "source_url": "https://clashofclans.fandom.com/wiki/Skeleton_Trap?oldid=626915",
+    "summon_stats": {
+      "hp": 45,
+      "damage_per_attack": 21,
+      "dps": 30,
+      "attack_interval_s": 0.7,
+      "range_tiles": 0.4,
+      "movement_speed": 24
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "all": {
+    "cases": 960,
+    "paired_alternatives": 3840,
+    "layouts": 80,
+    "unique_best": 362,
+    "improved_stars": 108,
+    "improved_layouts": 51,
+    "mean_star_gain": 0.13333333333333333,
+    "mean_destruction_gain": 3.0133124999999996
+  },
+  "original": {
+    "cases": 480,
+    "paired_alternatives": 1920,
+    "layouts": 80,
+    "unique_best": 162,
+    "improved_stars": 59,
+    "improved_layouts": 37,
+    "mean_star_gain": 0.15,
+    "mean_destruction_gain": 2.8823041666666662
+  },
+  "shifted": {
+    "cases": 480,
+    "paired_alternatives": 1920,
+    "layouts": 80,
+    "unique_best": 200,
+    "improved_stars": 49,
+    "improved_layouts": 32,
+    "mean_star_gain": 0.11666666666666667,
+    "mean_destruction_gain": 3.1443208333333335
+  },
+  "cast_1": {
+    "cases": 320,
+    "paired_alternatives": 1280,
+    "layouts": 80,
+    "unique_best": 120,
+    "improved_stars": 30,
+    "improved_layouts": 23,
+    "mean_star_gain": 0.1125,
+    "mean_destruction_gain": 2.7319468749999998
+  },
+  "cast_4": {
+    "cases": 320,
+    "paired_alternatives": 1280,
+    "layouts": 80,
+    "unique_best": 113,
+    "improved_stars": 41,
+    "improved_layouts": 34,
+    "mean_star_gain": 0.153125,
+    "mean_destruction_gain": 3.8208749999999996
+  },
+  "cast_7": {
+    "cases": 320,
+    "paired_alternatives": 1280,
+    "layouts": 80,
+    "unique_best": 129,
+    "improved_stars": 37,
+    "improved_layouts": 27,
+    "mean_star_gain": 0.134375,
+    "mean_destruction_gain": 2.487115625
+  }
+}

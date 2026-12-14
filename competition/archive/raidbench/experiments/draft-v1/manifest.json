@@ -1,0 +1,285 @@
+{
+  "experiment": "draft-v1",
+  "frozen_on": "2026-12-07",
+  "ruleset": "home-village-strategy-v2",
+  "split": "test",
+  "task": "draft_only",
+  "sampling": {
+    "seeds": [
+      17,
+      29,
+      53
+    ],
+    "temperature": 0.2,
+    "top_p": 1.0,
+    "max_completion_tokens": 4096,
+    "max_inspections": 6,
+    "max_validation_corrections": 2
+  },
+  "fixed_air_loadout": {
+    "army": {
+      "dragon": 17,
+      "minion": 6
+    },
+    "squads": {},
+    "cc_troops": {
+      "dragon": 3
+    },
+    "siege": "stone_slammer",
+    "spells": {
+      "rage": 4,
+      "freeze": 3
+    },
+    "cc_spells": {
+      "rage": 2
+    },
+    "heroes": {
+      "archer_queen": "electro_owl",
+      "barbarian_king": "lassi",
+      "dragon_duke": "phoenix",
+      "royal_champion": "mighty_yak"
+    }
+  },
+  "assignments": [
+    {
+      "id": "draft-01",
+      "family": "staggered_courts",
+      "map_seed": 2026120700,
+      "battle_seed": 2026120700
+    },
+    {
+      "id": "draft-02",
+      "family": "crossroads",
+      "map_seed": 2026120701,
+      "battle_seed": 2026120701
+    },
+    {
+      "id": "draft-03",
+      "family": "staggered_courts",
+      "map_seed": 2026120702,
+      "battle_seed": 2026120702
+    },
+    {
+      "id": "draft-04",
+      "family": "crossroads",
+      "map_seed": 2026120703,
+      "battle_seed": 2026120703
+    },
+    {
+      "id": "draft-05",
+      "family": "staggered_courts",
+      "map_seed": 2026120704,
+      "battle_seed": 2026120704
+    },
+    {
+      "id": "draft-06",
+      "family": "crossroads",
+      "map_seed": 2026120705,
+      "battle_seed": 2026120705
+    },
+    {
+      "id": "draft-07",
+      "family": "staggered_courts",
+      "map_seed": 2026120706,
+      "battle_seed": 2026120706
+    },
+    {
+      "id": "draft-08",
+      "family": "crossroads",
+      "map_seed": 2026120707,
+      "battle_seed": 2026120707
+    },
+    {
+      "id": "draft-09",
+      "family": "staggered_courts",
+      "map_seed": 2026120708,
+      "battle_seed": 2026120708
+    },
+    {
+      "id": "draft-10",
+      "family": "crossroads",
+      "map_seed": 2026120709,
+      "battle_seed": 2026120709
+    },
+    {
+      "id": "draft-11",
+      "family": "staggered_courts",
+      "map_seed": 2026120710,
+      "battle_seed": 2026120710
+    },
+    {
+      "id": "draft-12",
+      "family": "crossroads",
+      "map_seed": 2026120711,
+      "battle_seed": 2026120711
+    },
+    {
+      "id": "draft-13",
+      "family": "staggered_courts",
+      "map_seed": 2026120712,
+      "battle_seed": 2026120712
+    },
+    {
+      "id": "draft-14",
+      "family": "crossroads",
+      "map_seed": 2026120713,
+      "battle_seed": 2026120713
+    },
+    {
+      "id": "draft-15",
+      "family": "staggered_courts",
+      "map_seed": 2026120714,
+      "battle_seed": 2026120714
+    },
+    {
+      "id": "draft-16",
+      "family": "crossroads",
+      "map_seed": 2026120715,
+      "battle_seed": 2026120715
+    },
+    {
+      "id": "draft-17",
+      "family": "staggered_courts",
+      "map_seed": 2026120716,
+      "battle_seed": 2026120716
+    },
+    {
+      "id": "draft-18",
+      "family": "crossroads",
+      "map_seed": 2026120717,
+      "battle_seed": 2026120717
+    },
+    {
+      "id": "draft-19",
+      "family": "staggered_courts",
+      "map_seed": 2026120718,
+      "battle_seed": 2026120718
+    },
+    {
+      "id": "draft-20",
+      "family": "crossroads",
+      "map_seed": 2026120719,
+      "battle_seed": 2026120719
+    },
+    {
+      "id": "draft-21",
+      "family": "staggered_courts",
+      "map_seed": 2026120720,
+      "battle_seed": 2026120720
+    },
+    {
+      "id": "draft-22",
+      "family": "crossroads",
+      "map_seed": 2026120721,
+      "battle_seed": 2026120721
+    },
+    {
+      "id": "draft-23",
+      "family": "staggered_courts",
+      "map_seed": 2026120722,
+      "battle_seed": 2026120722
+    },
+    {
+      "id": "draft-24",
+      "family": "crossroads",
+      "map_seed": 2026120723,
+      "battle_seed": 2026120723
+    },
+    {
+      "id": "draft-25",
+      "family": "staggered_courts",
+      "map_seed": 2026120724,
+      "battle_seed": 2026120724
+    },
+    {
+      "id": "draft-26",
+      "family": "crossroads",
+      "map_seed": 2026120725,
+      "battle_seed": 2026120725
+    },
+    {
+      "id": "draft-27",
+      "family": "staggered_courts",
+      "map_seed": 2026120726,
+      "battle_seed": 2026120726
+    },
+    {
+      "id": "draft-28",
+      "family": "crossroads",
+      "map_seed": 2026120727,
+      "battle_seed": 2026120727
+    },
+    {
+      "id": "draft-29",
+      "family": "staggered_courts",
+      "map_seed": 2026120728,
+      "battle_seed": 2026120728
+    },
+    {
+      "id": "draft-30",
+      "family": "crossroads",
+      "map_seed": 2026120729,
+      "battle_seed": 2026120729
+    },
+    {
+      "id": "draft-31",
+      "family": "staggered_courts",
+      "map_seed": 2026120730,
+      "battle_seed": 2026120730
+    },
+    {
+      "id": "draft-32",
+      "family": "crossroads",
+      "map_seed": 2026120731,
+      "battle_seed": 2026120731
+    },
+    {
+      "id": "draft-33",
+      "family": "staggered_courts",
+      "map_seed": 2026120732,
+      "battle_seed": 2026120732
+    },
+    {
+      "id": "draft-34",
+      "family": "crossroads",
+      "map_seed": 2026120733,
+      "battle_seed": 2026120733
+    },
+    {
+      "id": "draft-35",
+      "family": "staggered_courts",
+      "map_seed": 2026120734,
+      "battle_seed": 2026120734
+    },
+    {
+      "id": "draft-36",
+      "family": "crossroads",
+      "map_seed": 2026120735,
+      "battle_seed": 2026120735
+    },
+    {
+      "id": "draft-37",
+      "family": "staggered_courts",
+      "map_seed": 2026120736,
+      "battle_seed": 2026120736
+    },
+    {
+      "id": "draft-38",
+      "family": "crossroads",
+      "map_seed": 2026120737,
+      "battle_seed": 2026120737
+    },
+    {
+      "id": "draft-39",
+      "family": "staggered_courts",
+      "map_seed": 2026120738,
+      "battle_seed": 2026120738
+    },
+    {
+      "id": "draft-40",
+      "family": "crossroads",
+      "map_seed": 2026120739,
+      "battle_seed": 2026120739
+    }
+  ]
+}

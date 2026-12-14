@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raid replay</title><style>__STYLE__</style></head><body><main>
+<header><h1 id="raidTitle">Raid replay</h1><p id="meta"></p></header>
+<div class="layout"><section class="stage" aria-label="Battlefield and playback">
+<div class="controls"><button type="button" id="play">Play</button><div class="step"><button type="button" id="prev" aria-label="Previous frame">−1s</button><button type="button" id="next" aria-label="Next frame">+1s</button></div>
+<label class="speed"><span>Speed</span><select id="speed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+<button type="button" id="zoom" aria-pressed="false">Zoom in</button><span id="clock"></span></div>
+<input id="progress" type="range" min="0" max="0" step="1" value="0" aria-label="Replay frame">
+<p id="strategyDecision" hidden></p>
+<div class="map"><canvas id="board" width="900" height="900" tabindex="0" aria-label="Battlefield. Green arrows mark legal troop entry tiles. Click a tile or use arrow keys to inspect its health.">Canvas support is required for the battlefield.</canvas><canvas id="bars" width="900" height="900" aria-hidden="true"></canvas></div>
+<div class="key"><span><i class="key-entry">▸</i> Troop entry</span><span><i class="key-hp"></i> Health remaining</span><span><i class="key-loss"></i> HP lost this second</span><span id="strategyLegend" hidden><i class="defender-key">◆</i> Defender</span></div>
+<div id="strategyEffects" hidden aria-label="Spell areas"></div>
+</section>
+<aside>
+<section class="scorebox"><h2>Destruction</h2><div class="score"><strong id="percent"></strong><span id="stars"></span></div><p id="destroyed"></p><button type="button" id="nextStar">Next star</button></section>
+<section class="healthbox"><div class="subhead"><h2>Health changes</h2><button type="button" id="hit">Show a hit</button></div><div id="changes" aria-label="Health changes at this second"></div></section>
+<section class="section"><h2>Army</h2><div class="armyhead" id="armyHint">On board / in reserve</div><div id="army"></div><p id="action"></p><p id="active" class="small"></p></section>
+<section class="section inspector"><h2>Tile inspector</h2><strong id="cellTitle"></strong><div id="cellInfo" class="small" aria-live="polite"></div></section>
+</aside></div>
+<details id="artCredits" hidden><summary>Artwork sources</summary><p>Game artwork © Supercell. This unofficial replay is not endorsed by Supercell. Depicted upgrade levels can differ from the recorded base.</p><ul id="artList"></ul></details>
+</main><script id="replay" type="application/json">__REPLAY_PAYLOAD__</script><script id="player">__PLAYER__</script></body></html>

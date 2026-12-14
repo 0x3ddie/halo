@@ -1,0 +1,980 @@
+{
+  "air_defense": {
+    "level": 17,
+    "hp": 2150.0,
+    "dps": 790.0,
+    "hit": 790.0,
+    "interval": 1.0,
+    "range": 10.0,
+    "min_range": 0,
+    "targets": "air",
+    "splash": 0,
+    "counts": {
+      "Damage per Second": "790",
+      "Damage per Attack": "790",
+      "Hitpoints": "2,150"
+    },
+    "attack": {
+      "Range": "10",
+      "Attack Speed": "1s",
+      "Damage Type": "Single Target",
+      "Unit Type Targeted": "Air"
+    },
+    "revision": 603809,
+    "page": "https://clashofclans.fandom.com/wiki/Air_Defense"
+  },
+  "air_sweeper": {
+    "level": 7,
+    "hp": 1050.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 5.0,
+    "range": 15.0,
+    "min_range": 1.0,
+    "targets": "air",
+    "splash": 0,
+    "counts": {
+      "Push Strength": "4.0 tiles",
+      "Hitpoints": "1,050"
+    },
+    "attack": {
+      "Range": "1-15",
+      "Attack Speed": "5s",
+      "Damage Type": "None (Knockback Only)",
+      "Unit Type Targeted": "Air"
+    },
+    "revision": 626043,
+    "page": "https://clashofclans.fandom.com/wiki/Air_Sweeper"
+  },
+  "archer_tower": {
+    "level": 21,
+    "hp": 1800.0,
+    "dps": 145.0,
+    "hit": 72.5,
+    "interval": 0.5,
+    "range": 10.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Damage per Second": "145",
+      "Damage per Shot": "72.5",
+      "Hitpoints": "1,800"
+    },
+    "attack": {
+      "Range": "10",
+      "Attack Speed": "0.5s",
+      "Damage Type": "Single Target",
+      "Unit Type Targeted": "Ground & Air"
+    },
+    "revision": 626096,
+    "page": "https://clashofclans.fandom.com/wiki/Archer_Tower/Home_Village"
+  },
+  "army_camp": {
+    "level": 14,
+    "hp": 950.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Troop Capacity": "88",
+      "Hitpoints": "950"
+    },
+    "attack": {},
+    "revision": 626619,
+    "page": "https://clashofclans.fandom.com/wiki/Army_Camp/Home_Village"
+  },
+  "b_o_b_s_hut": {
+    "level": 1,
+    "hp": 250.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "250"
+    },
+    "attack": {},
+    "revision": 624826,
+    "page": "https://clashofclans.fandom.com/wiki/B.O.B%27s_Hut"
+  },
+  "barracks": {
+    "level": 19,
+    "hp": 1520.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "1,520"
+    },
+    "attack": {},
+    "revision": 626620,
+    "page": "https://clashofclans.fandom.com/wiki/Barracks"
+  },
+  "blacksmith": {
+    "level": 10,
+    "hp": 1600.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "1,600",
+      "Ore Capacity": "50,000"
+    },
+    "attack": {},
+    "revision": 626621,
+    "page": "https://clashofclans.fandom.com/wiki/Blacksmith"
+  },
+  "bomb_tower": {
+    "level": 13,
+    "hp": 3050.0,
+    "dps": 122.0,
+    "hit": 134.2,
+    "interval": 1.1,
+    "range": 6.0,
+    "min_range": 0,
+    "targets": "ground",
+    "splash": 1.5,
+    "counts": {
+      "Damage per Second": "122",
+      "Damage per Shot": "134.2",
+      "Damage when destroyed": "700",
+      "Hitpoints": "3,050"
+    },
+    "attack": {
+      "Range": "6 tiles",
+      "Attack Speed": "1.1s",
+      "Damage Type": "Splash - 1.5 tiles",
+      "Unit Type Targeted": "Ground"
+    },
+    "revision": 592098,
+    "page": "https://clashofclans.fandom.com/wiki/Bomb_Tower"
+  },
+  "builder_s_hut": {
+    "level": 9,
+    "hp": 2200.0,
+    "dps": 195.0,
+    "hit": 78.0,
+    "interval": 0.4,
+    "range": 7,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Damage per Second": "195",
+      "Damage per Shot": "78",
+      "Repair per Second": "100",
+      "Repair per Hit": "75",
+      "Hitpoints": "2,200"
+    },
+    "attack": {},
+    "revision": 626797,
+    "page": "https://clashofclans.fandom.com/wiki/Builder%27s_Hut"
+  },
+  "cannon": {
+    "level": 21,
+    "hp": 2250.0,
+    "dps": 160.0,
+    "hit": 128.0,
+    "interval": 0.8,
+    "range": 9.0,
+    "min_range": 0,
+    "targets": "ground",
+    "splash": 0,
+    "counts": {
+      "Damage per Second": "160",
+      "Damage per Shot": "128",
+      "Hitpoints": "2,250"
+    },
+    "attack": {
+      "Range": "9",
+      "Attack Speed": "0.8s",
+      "Damage Type": "Single Target",
+      "Unit Type Targeted": "Ground"
+    },
+    "revision": 626093,
+    "page": "https://clashofclans.fandom.com/wiki/Cannon/Home_Village"
+  },
+  "clan_castle": {
+    "level": 15,
+    "hp": 6200.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 13,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "6,200",
+      "Troop Capacity": "60",
+      "Spell Capacity": "4",
+      "Siege Machine Capacity": "2"
+    },
+    "attack": {},
+    "revision": 626623,
+    "page": "https://clashofclans.fandom.com/wiki/Clan_Castle"
+  },
+  "crafting_station": {
+    "level": 10,
+    "hp": 5800.0,
+    "dps": 125.0,
+    "hit": 375.0,
+    "interval": 3.0,
+    "range": 12.0,
+    "min_range": 3.0,
+    "targets": "both",
+    "splash": 2.5,
+    "counts": {
+      "Hitpoints": "5,800",
+      "hit": "375",
+      "explosion_damage": "950"
+    },
+    "attack": {
+      "Range": "3-12 Tiles",
+      "Attack Speed": "3s",
+      "Damage Type": "Area Splash - 2.5 Tiles",
+      "Unit Type Targeted": "Ground & Air",
+      "Bomb Explosion Radius": "2.5 Tiles",
+      "Bomb Detonation Delay": "3s"
+    },
+    "revision": 626357,
+    "page": "https://clashofclans.fandom.com/wiki/Cake-A-Pult"
+  },
+  "dark_barracks": {
+    "level": 13,
+    "hp": 1100.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "1,100"
+    },
+    "attack": {},
+    "revision": 626754,
+    "page": "https://clashofclans.fandom.com/wiki/Dark_Barracks"
+  },
+  "dark_elixir_drill": {
+    "level": 12,
+    "hp": 1650.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Capacity": "5,060",
+      "Hitpoints": "1,650"
+    },
+    "attack": {},
+    "revision": 626785,
+    "page": "https://clashofclans.fandom.com/wiki/Dark_Elixir_Drill"
+  },
+  "dark_elixir_storage": {
+    "level": 14,
+    "hp": 4900.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "4,900"
+    },
+    "attack": {},
+    "revision": 626678,
+    "page": "https://clashofclans.fandom.com/wiki/Dark_Elixir_Storage"
+  },
+  "dark_spell_factory": {
+    "level": 8,
+    "hp": 1070.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "1,070"
+    },
+    "attack": {},
+    "revision": 626593,
+    "page": "https://clashofclans.fandom.com/wiki/Dark_Spell_Factory"
+  },
+  "elixir_collector": {
+    "level": 18,
+    "hp": 1450.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Capacity": "455,000",
+      "Hitpoints": "1,450"
+    },
+    "attack": {},
+    "revision": 626637,
+    "page": "https://clashofclans.fandom.com/wiki/Elixir_Collector/Home_Village"
+  },
+  "elixir_storage": {
+    "level": 20,
+    "hp": 4400.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "4,400"
+    },
+    "attack": {},
+    "revision": 626675,
+    "page": "https://clashofclans.fandom.com/wiki/Elixir_Storage/Home_Village"
+  },
+  "firecracker_tower": {
+    "level": 2,
+    "hp": 6700.0,
+    "dps": 280.0,
+    "hit": 385.0,
+    "interval": 1.792,
+    "range": 10.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Damage per Second": "280",
+      "Damage per Shot*": "385-501.76",
+      "Splash Damage**": "200-385",
+      "Hitpoints": "6,700"
+    },
+    "attack": {
+      "Range": "10 tiles",
+      "Attack Speed": "1.792s",
+      "Damage Type": "Area Splash",
+      "Unit Type Targeted": "Ground & Air"
+    },
+    "revision": 626944,
+    "page": "https://clashofclans.fandom.com/wiki/Firecracker_Tower"
+  },
+  "firespitter": {
+    "level": 3,
+    "hp": 5300.0,
+    "dps": 455.0,
+    "hit": 51.07,
+    "interval": 0.064,
+    "range": 16.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Damage per Second*": "455",
+      "Damage per Hit**": "51.07",
+      "Hitpoints": "5,300"
+    },
+    "attack": {
+      "Range": "16 tiles",
+      "Attack Speed": "0.064s",
+      "Time Between Bursts": "1.0167s",
+      "Shots Per Burst": "20 shots",
+      "Damage Type": "Multiple Targets",
+      "Unit Type Targeted": "Ground & Air",
+      "Favorite Target": "Any"
+    },
+    "revision": 626611,
+    "page": "https://clashofclans.fandom.com/wiki/Firespitter"
+  },
+  "gold_mine": {
+    "level": 18,
+    "hp": 1450.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Capacity": "455,000",
+      "Hitpoints": "1,450"
+    },
+    "attack": {},
+    "revision": 626636,
+    "page": "https://clashofclans.fandom.com/wiki/Gold_Mine/Home_Village"
+  },
+  "gold_storage": {
+    "level": 20,
+    "hp": 4400.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "4,400"
+    },
+    "attack": {},
+    "revision": 626625,
+    "page": "https://clashofclans.fandom.com/wiki/Gold_Storage/Home_Village"
+  },
+  "guardian_shrine": {
+    "level": 1,
+    "hp": 2000.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "2,000"
+    },
+    "attack": {},
+    "revision": 626872,
+    "page": "https://clashofclans.fandom.com/wiki/Guardian_Shrine"
+  },
+  "guardian_shrine_longshot": {
+    "level": 5,
+    "hp": 11000.0,
+    "dps": 450.0,
+    "hit": 810.0,
+    "interval": 1.8,
+    "range": 11.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 1.0,
+    "counts": {
+      "Damage per Second": "450",
+      "Damage per Hit": "810",
+      "Hitpoints": "11,000",
+      "Damage Upon Death": "1,000"
+    },
+    "attack": {
+      "Targets": "Ground & Air",
+      "Attack Type": "Splash Damage",
+      "Movement Speed": "12",
+      "Attack Speed": "1.8s",
+      "Range": "11 tiles",
+      "Patrol Radius": "17 tiles",
+      "Trigger Radius": "19 tiles",
+      "Damage Radius": "1 tiles",
+      "Death Damage Radius": "3.5 tiles",
+      "Special Ability": "Final Blow"
+    },
+    "revision": 626895,
+    "page": "https://clashofclans.fandom.com/wiki/Longshot"
+  },
+  "helper_hut": {
+    "level": 1,
+    "hp": 500.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "500"
+    },
+    "attack": {},
+    "revision": 626123,
+    "page": "https://clashofclans.fandom.com/wiki/Helper_Hut"
+  },
+  "hero_hall": {
+    "level": 13,
+    "hp": 6200.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "6,200"
+    },
+    "attack": {},
+    "revision": 626892,
+    "page": "https://clashofclans.fandom.com/wiki/Hero_Hall"
+  },
+  "hidden_tesla": {
+    "level": 18,
+    "hp": 1950.0,
+    "dps": 210.0,
+    "hit": 126.0,
+    "interval": 0.6,
+    "range": 7.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Damage per Second": "210",
+      "Damage per Shot": "126",
+      "Hitpoints": "1,950"
+    },
+    "attack": {
+      "Range": "7",
+      "Trigger Range": "6",
+      "Attack Speed": "0.6s",
+      "Damage Type": "Single Target",
+      "Unit Type Targeted": "Ground & Air"
+    },
+    "revision": 592092,
+    "page": "https://clashofclans.fandom.com/wiki/Hidden_Tesla"
+  },
+  "inferno_tower": {
+    "level": 12,
+    "hp": 5100.0,
+    "dps": 155.0,
+    "hit": 19.84,
+    "interval": 0.128,
+    "range": 10.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Damage per Second per Target": "155",
+      "Damage per Hit": "19.84",
+      "Number of Targets": "6"
+    },
+    "attack": {
+      "Range": "10",
+      "Attack Speed": "0.128s",
+      "Damage Type": "Multiple Targets",
+      "Unit Type Targeted": "Ground & Air",
+      "Number of Rounds": "1,000"
+    },
+    "revision": 626612,
+    "page": "https://clashofclans.fandom.com/wiki/Inferno_Tower/Home_Village"
+  },
+  "laboratory": {
+    "level": 17,
+    "hp": 1550.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "1,550"
+    },
+    "attack": {},
+    "revision": 626315,
+    "page": "https://clashofclans.fandom.com/wiki/Laboratory"
+  },
+  "monolith": {
+    "level": 5,
+    "hp": 5959.0,
+    "dps": 225.0,
+    "hit": 337.5,
+    "interval": 1.5,
+    "range": 11.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Base Damage per Second": "225",
+      "Base Damage per Shot": "337.5",
+      "Bonus Damage per Shot": "15%",
+      "Hitpoints": "5,959"
+    },
+    "attack": {
+      "Range": "11",
+      "Attack Speed": "1.5s",
+      "Damage Type": "Single Target",
+      "Unit Type Targeted": "Ground & Air"
+    },
+    "revision": 626321,
+    "page": "https://clashofclans.fandom.com/wiki/Monolith"
+  },
+  "mortar": {
+    "level": 18,
+    "hp": 2550.0,
+    "dps": 72.0,
+    "hit": 360.0,
+    "interval": 5.0,
+    "range": 11.0,
+    "min_range": 4.0,
+    "targets": "ground",
+    "splash": 1.5,
+    "counts": {
+      "Damage per Second": "72",
+      "Damage per Hit": "360",
+      "Hitpoints": "2,550"
+    },
+    "attack": {
+      "Range": "4-11",
+      "Attack Speed": "5s",
+      "Damage Type": "Splash (1.5 tiles)",
+      "Unit Type Targeted": "Ground"
+    },
+    "revision": 626607,
+    "page": "https://clashofclans.fandom.com/wiki/Mortar"
+  },
+  "multi_archer_tower": {
+    "level": 5,
+    "hp": 5900.0,
+    "dps": 136.0,
+    "hit": 82.0,
+    "interval": 0.6,
+    "range": 10.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Damage per Second per Archer": "136",
+      "Damage per Hit": "82",
+      "Hitpoints": "5,900"
+    },
+    "attack": {
+      "Number of Targets": "3",
+      "Range": "10",
+      "Attack Speed": "0.6s",
+      "Damage Type": "Multiple Targets",
+      "Unit Type Targeted": "Ground & Air"
+    },
+    "revision": 626590,
+    "page": "https://clashofclans.fandom.com/wiki/Multi-Archer_Tower"
+  },
+  "multi_gear_tower": {
+    "level": 4,
+    "hp": 4700.0,
+    "dps": 770.0,
+    "hit": 184.0,
+    "interval": 0.192,
+    "range": 8.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Damage per Second*": "770",
+      "Damage per Hit**": "184",
+      "Hitpoints": "4,700"
+    },
+    "attack": {
+      "Range": "8",
+      "Attack Speed": "0.192s",
+      "Time Between Bursts": "0.383s",
+      "Shots Per Burst": "4 shots",
+      "Damage Type": "Single Target",
+      "Unit Type Targeted": "Ground & Air"
+    },
+    "revision": 626707,
+    "page": "https://clashofclans.fandom.com/wiki/Multi-Gear_Tower"
+  },
+  "pet_house": {
+    "level": 12,
+    "hp": 1400.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "1,400"
+    },
+    "attack": {},
+    "revision": 626628,
+    "page": "https://clashofclans.fandom.com/wiki/Pet_House"
+  },
+  "revenge_tower": {
+    "level": 2,
+    "hp": 6200.0,
+    "dps": 416.0,
+    "hit": 500.0,
+    "interval": 1.2,
+    "range": 11.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "6,200",
+      "stage_1_2_3": [
+        {
+          "Level": "2",
+          "Damage per Second": "416",
+          "Damage per Shot": "500"
+        },
+        {
+          "Level": "2",
+          "Maximum Damage per Second": "416",
+          "Damage per Shot (Primary)": "250",
+          "Damage per Shot (Secondary)": "150"
+        },
+        {
+          "Level": "2",
+          "Maximum Damage per Second": "714",
+          "Damage per Shot (Primary)": "250",
+          "Damage per Shot (Secondary)": "150",
+          "Damage per Shot (Tertiary)": "90"
+        }
+      ]
+    },
+    "attack": {
+      "Range": "11",
+      "Attack Speed": "1.2s",
+      "Damage Type": "Single Target",
+      "Unit Type Targeted": "Ground & Air",
+      "Special Ability": "Tower Tantrum"
+    },
+    "revision": 626613,
+    "page": "https://clashofclans.fandom.com/wiki/Revenge_Tower"
+  },
+  "ricochet_cannon": {
+    "level": 5,
+    "hp": 6500.0,
+    "dps": 440.0,
+    "hit": 352.0,
+    "interval": 0.8,
+    "range": 9.0,
+    "min_range": 0,
+    "targets": "ground",
+    "splash": 0,
+    "counts": {
+      "Damage per Second": "440",
+      "Damage per Shot (Primary Target)": "352",
+      "Secondary Chain Damage": "246.4",
+      "Hitpoints": "6,500"
+    },
+    "attack": {
+      "Range": "9",
+      "Attack Speed": "0.8s",
+      "Damage Type": "Ricochet Shot",
+      "Unit Type Targeted": "Ground"
+    },
+    "revision": 626589,
+    "page": "https://clashofclans.fandom.com/wiki/Ricochet_Cannon"
+  },
+  "spell_factory": {
+    "level": 10,
+    "hp": 1220.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "1,220"
+    },
+    "attack": {},
+    "revision": 626592,
+    "page": "https://clashofclans.fandom.com/wiki/Spell_Factory"
+  },
+  "spell_tower": {
+    "level": 4,
+    "hp": 3200.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "3,200"
+    },
+    "attack": {},
+    "revision": 626656,
+    "page": "https://clashofclans.fandom.com/wiki/Spell_Tower"
+  },
+  "spiky_tower": {
+    "level": 2,
+    "hp": 6363.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 11,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Passive Damage": "9%",
+      "Hitpoints": "6,363"
+    },
+    "attack": {},
+    "revision": 626878,
+    "page": "https://clashofclans.fandom.com/wiki/Spiky_Tower"
+  },
+  "squad_barracks": {
+    "level": 12,
+    "hp": 1160.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "1,160"
+    },
+    "attack": {},
+    "revision": 626880,
+    "page": "https://clashofclans.fandom.com/wiki/Squad_Barracks"
+  },
+  "super_wizard_tower": {
+    "level": 2,
+    "hp": 6300.0,
+    "dps": 320.0,
+    "hit": 416.0,
+    "interval": 1.3,
+    "range": 8.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 0,
+    "counts": {
+      "Damage per Second": "320",
+      "Damage per Hit (Primary)": "416",
+      "Damage per Hit (Secondary)": "166.4",
+      "Hitpoints": "6,300"
+    },
+    "attack": {
+      "Range": "8 tiles",
+      "Attack Speed": "1.3s",
+      "Damage Type": "Single Target (Chain Lightning; up to 15 other targets)",
+      "Chain Damage Decay": "60%",
+      "Chain Distance": "4 tiles",
+      "Unit Type Targeted": "Ground & Air"
+    },
+    "revision": 618175,
+    "page": "https://clashofclans.fandom.com/wiki/Super_Wizard_Tower"
+  },
+  "town_hall": {
+    "level": 19,
+    "hp": 11200.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "11,200"
+    },
+    "attack": {},
+    "revision": 626898,
+    "page": "https://clashofclans.fandom.com/wiki/Town_Hall"
+  },
+  "wall": {
+    "level": 20,
+    "hp": 15000.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Hitpoints": "15,000"
+    },
+    "attack": {},
+    "revision": 626630,
+    "page": "https://clashofclans.fandom.com/wiki/Wall/Home_Village"
+  },
+  "wizard_tower": {
+    "level": 17,
+    "hp": 3300.0,
+    "dps": 110.0,
+    "hit": 143.0,
+    "interval": 1.3,
+    "range": 7.0,
+    "min_range": 0,
+    "targets": "both",
+    "splash": 1.0,
+    "counts": {
+      "Damage per Second": "110",
+      "Damage per Shot": "143",
+      "Hitpoints": "3,300"
+    },
+    "attack": {
+      "Range": "7",
+      "Attack Speed": "1.3s",
+      "Damage Type": "Splash - 1 tile",
+      "Unit Type Targeted": "Ground\u00a0&\u00a0Air"
+    },
+    "revision": 626701,
+    "page": "https://clashofclans.fandom.com/wiki/Wizard_Tower"
+  },
+  "workshop": {
+    "level": 9,
+    "hp": 1800.0,
+    "dps": 0,
+    "hit": 0,
+    "interval": 0,
+    "range": 0.0,
+    "min_range": 0,
+    "targets": "none",
+    "splash": 0,
+    "counts": {
+      "Siege Machine Capacity": "3",
+      "Hitpoints": "1,800"
+    },
+    "attack": {},
+    "revision": 626632,
+    "page": "https://clashofclans.fandom.com/wiki/Workshop"
+  },
+  "x_bow": {
+    "level": 14,
+    "hp": 5450.0,
+    "dps": 270.0,
+    "hit": 34.56,
+    "interval": 0.128,
+    "range": 14.0,
+    "min_range": 0,
+    "targets": "ground",
+    "splash": 0,
+    "counts": {
+      "Damage per Second": "270",
+      "Damage per Shot": "34.56",
+      "Hitpoints": "5,450"
+    },
+    "attack": {
+      "Range": "14",
+      "Attack Speed": "0.128s",
+      "Damage Type": "Single Target",
+      "Number of Rounds": "1,500"
+    },
+    "revision": 626604,
+    "page": "https://clashofclans.fandom.com/wiki/X-Bow/Home_Village"
+  }
+}

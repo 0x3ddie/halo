@@ -1,0 +1,245 @@
+{
+  "train": {
+    "search": {
+      "12": {
+        "n": 80,
+        "stars": 2.0625,
+        "destruction": 79.1881375,
+        "triples": 8,
+        "zero": 0
+      },
+      "64": {
+        "n": 80,
+        "stars": 2.45,
+        "destruction": 92.886625,
+        "triples": 36,
+        "zero": 0
+      },
+      "128": {
+        "n": 80,
+        "stars": 2.775,
+        "destruction": 97.82215,
+        "triples": 62,
+        "zero": 0
+      },
+      "192": {
+        "n": 80,
+        "stars": 2.925,
+        "destruction": 99.63915,
+        "triples": 74,
+        "zero": 0
+      },
+      "256": {
+        "n": 80,
+        "stars": 2.975,
+        "destruction": 99.9097875,
+        "triples": 78,
+        "zero": 0
+      }
+    },
+    "fresh": {
+      "expert": {
+        "n": 240,
+        "stars": 2.4208333333333334,
+        "destruction": 91.58074583333334,
+        "triples": 119,
+        "zero": 0
+      },
+      "static": {
+        "n": 240,
+        "stars": 2.2916666666666665,
+        "destruction": 89.53609166666666,
+        "triples": 98,
+        "zero": 0
+      }
+    },
+    "paired_star_gain": {
+      "static": [
+        0.12916666666666662,
+        0.02916666666666664,
+        0.2291666666666666
+      ]
+    },
+    "triples_per_layout": {
+      "0": 17,
+      "2": 20,
+      "1": 25,
+      "3": 18
+    },
+    "armies": {
+      "electro_dragon": 80
+    },
+    "by_seed": [
+      {
+        "n": 80,
+        "stars": 2.4,
+        "destruction": 89.394325,
+        "triples": 37,
+        "zero": 0
+      },
+      {
+        "n": 80,
+        "stars": 2.425,
+        "destruction": 92.53865,
+        "triples": 42,
+        "zero": 0
+      },
+      {
+        "n": 80,
+        "stars": 2.4375,
+        "destruction": 92.8092625,
+        "triples": 40,
+        "zero": 0
+      }
+    ]
+  },
+  "dev": {
+    "search": {
+      "12": {
+        "n": 12,
+        "stars": 2.1666666666666665,
+        "destruction": 82.04483333333333,
+        "triples": 2,
+        "zero": 0
+      },
+      "64": {
+        "n": 12,
+        "stars": 2.5,
+        "destruction": 96.39183333333334,
+        "triples": 6,
+        "zero": 0
+      },
+      "128": {
+        "n": 12,
+        "stars": 2.75,
+        "destruction": 98.71133333333333,
+        "triples": 9,
+        "zero": 0
+      },
+      "192": {
+        "n": 12,
+        "stars": 3,
+        "destruction": 100.0,
+        "triples": 12,
+        "zero": 0
+      },
+      "256": {
+        "n": 12,
+        "stars": 3,
+        "destruction": 100.0,
+        "triples": 12,
+        "zero": 0
+      },
+      "random256": {
+        "n": 12,
+        "stars": 2.8333333333333335,
+        "destruction": 98.45358333333333,
+        "triples": 10,
+        "zero": 0
+      }
+    },
+    "fresh": {
+      "expert": {
+        "n": 36,
+        "stars": 2.5555555555555554,
+        "destruction": 95.36080555555556,
+        "triples": 22,
+        "zero": 0
+      },
+      "static": {
+        "n": 36,
+        "stars": 2.388888888888889,
+        "destruction": 92.7835,
+        "triples": 17,
+        "zero": 0
+      },
+      "fixed": {
+        "n": 36,
+        "stars": 1.6111111111111112,
+        "destruction": 70.99083333333333,
+        "triples": 2,
+        "zero": 2
+      },
+      "legacy": {
+        "n": 36,
+        "stars": 1.9444444444444444,
+        "destruction": 72.05044444444445,
+        "triples": 3,
+        "zero": 0
+      },
+      "random": {
+        "n": 36,
+        "stars": 2.0833333333333335,
+        "destruction": 88.54525,
+        "triples": 11,
+        "zero": 0
+      },
+      "apprentice": {
+        "n": 36,
+        "stars": 2.1944444444444446,
+        "destruction": 86.45472222222222,
+        "triples": 17,
+        "zero": 0
+      }
+    },
+    "paired_star_gain": {
+      "static": [
+        0.16666666666666669,
+        -0.02777777777777779,
+        0.3611111111111111
+      ],
+      "fixed": [
+        0.9444444444444445,
+        0.6388888888888891,
+        1.25
+      ],
+      "legacy": [
+        0.6111111111111112,
+        0.36111111111111116,
+        0.9166666666666666
+      ],
+      "random": [
+        0.47222222222222227,
+        0.19444444444444445,
+        0.8055555555555556
+      ],
+      "apprentice": [
+        0.36111111111111116,
+        -0.027777777777777717,
+        0.7777777777777779
+      ]
+    },
+    "triples_per_layout": {
+      "2": 3,
+      "1": 4,
+      "0": 1,
+      "3": 4
+    },
+    "armies": {
+      "electro_dragon": 12
+    },
+    "by_seed": [
+      {
+        "n": 12,
+        "stars": 2.75,
+        "destruction": 96.73541666666667,
+        "triples": 9,
+        "zero": 0
+      },
+      {
+        "n": 12,
+        "stars": 2.5,
+        "destruction": 95.27483333333333,
+        "triples": 7,
+        "zero": 0
+      },
+      {
+        "n": 12,
+        "stars": 2.4166666666666665,
+        "destruction": 94.07216666666666,
+        "triples": 6,
+        "zero": 0
+      }
+    ]
+  }
+}

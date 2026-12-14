@@ -114,3 +114,8 @@ keys/
 
 # Halo Competition: raw agent sessions stay out of git; the manifest says where the redacted archive goes
 /trajectories/
+# cocsim: the training pool coceval trainpool builds, and cargo's build folder for the simulator source
+/competition/cocsim/pools/
+/competition/cocsim/sim/target/
+# cocsim's checked-in Linux build, which the *.so rule above would hide
+!/competition/cocsim/lib/libcocsim.so

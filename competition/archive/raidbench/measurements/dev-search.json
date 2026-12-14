@@ -1,0 +1,135 @@
+{
+  "split": "dev",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "policy": "search",
+  "model": null,
+  "temperature": null,
+  "army_mode": "fixed",
+  "summary": {
+    "episodes": 3,
+    "mean_stars": 1.6667,
+    "mean_destruction_pct": 80.0,
+    "star_histogram": {
+      "1": 1,
+      "2": 2
+    },
+    "invalid_responses": 0,
+    "by_family": {
+      "split_keep": {
+        "episodes": 3,
+        "mean_stars": 1.6667,
+        "mean_destruction_pct": 80.0,
+        "star_histogram": {
+          "1": 1,
+          "2": 2
+        },
+        "invalid_responses": 0
+      }
+    }
+  },
+  "episodes": [
+    {
+      "version": "0.1.0",
+      "family": "split_keep",
+      "seed": 0,
+      "policy": "search",
+      "army": {
+        "golem": 2,
+        "healer": 3,
+        "hog_rider": 8,
+        "balloon": 6,
+        "dragon": 3,
+        "wall_breaker": 2,
+        "wizard": 5,
+        "archer": 8,
+        "giant": 4,
+        "witch": 3,
+        "thrower": 2
+      },
+      "draft": false,
+      "draft_error": null,
+      "planning_rollouts": 20,
+      "decisions": 11,
+      "invalid_responses": 0,
+      "automatic_waits": 169,
+      "result": {
+        "stars": 1,
+        "destruction_pct": 66.667,
+        "destroyed": 20,
+        "total_buildings": 30,
+        "done": true,
+        "ticks": 180
+      }
+    },
+    {
+      "version": "0.1.0",
+      "family": "split_keep",
+      "seed": 1,
+      "policy": "search",
+      "army": {
+        "golem": 2,
+        "healer": 3,
+        "hog_rider": 8,
+        "balloon": 6,
+        "dragon": 3,
+        "wall_breaker": 2,
+        "wizard": 5,
+        "archer": 8,
+        "giant": 4,
+        "witch": 3,
+        "thrower": 2
+      },
+      "draft": false,
+      "draft_error": null,
+      "planning_rollouts": 20,
+      "decisions": 11,
+      "invalid_responses": 0,
+      "automatic_waits": 169,
+      "result": {
+        "stars": 2,
+        "destruction_pct": 86.667,
+        "destroyed": 26,
+        "total_buildings": 30,
+        "done": true,
+        "ticks": 180
+      }
+    },
+    {
+      "version": "0.1.0",
+      "family": "split_keep",
+      "seed": 2,
+      "policy": "search",
+      "army": {
+        "golem": 2,
+        "healer": 3,
+        "hog_rider": 8,
+        "balloon": 6,
+        "dragon": 3,
+        "wall_breaker": 2,
+        "wizard": 5,
+        "archer": 8,
+        "giant": 4,
+        "witch": 3,
+        "thrower": 2
+      },
+      "draft": false,
+      "draft_error": null,
+      "planning_rollouts": 20,
+      "decisions": 11,
+      "invalid_responses": 0,
+      "automatic_waits": 169,
+      "result": {
+        "stars": 2,
+        "destruction_pct": 86.667,
+        "destroyed": 26,
+        "total_buildings": 30,
+        "done": true,
+        "ticks": 180
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "openings-sft": 160,
+    "plans": 80,
+    "search": 20480,
+    "counterfactuals": 960,
+    "branches": 3840,
+    "spells-sft": 356
+  },
+  "labels": {
+    "better_stars": 108,
+    "improves": 367,
+    "shifted": 480,
+    "retarget": 230,
+    "keep": 126
+  },
+  "sha256": {
+    "counterfactuals.jsonl": "5ec6312be82ceec39ef8dd0da76ad4809518130ed299e78d362676627428b134",
+    "openings-sft.jsonl": "4ef887c9c0dd5cf47365b5856837364be30ae65908da73d1e9910b6a4e7f2118",
+    "plans.jsonl": "4b9c9c48e87f2e51fde3ea196564c0ac976b4d5042ffad3a110f2b9000e1d73b",
+    "search.jsonl": "e21107c47b113db2152bd5a9da8275f4520125ffe955d86c3e0dfee3702f5d2f",
+    "spells-sft.jsonl": "88577694b5078fc3705414094a7bb136058ac0d3c18613862792f162673de1c6"
+  }
+}

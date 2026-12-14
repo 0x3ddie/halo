@@ -1,0 +1,8 @@
+{
+  "dev-maps.json": "4b986cc46844449099074c5dcb2e2cee822e24cb18d83353afdc11c4d34f396c",
+  "eval-maps.json": "ef90ff75ad50877b12690894de91a543be07ec3adde4970ad66836a2f2679121",
+  "tables.jsonl": "d86bb9d84164a3db771ca7aa9785967a4dadabc67ea191bc0f000c7eecd9d59c",
+  "train-142.jsonl": "9259c5bf92582fe5f38438a7d271f65fc1ddbbb4bc792704d31978138a1cc96f",
+  "train-maps.json": "bde885a5a3ac6ff283eebdeacc4c9bccde6c5e4e313534beabd47592f74e5828",
+  "train-scores.json": "66a617f33a8d576fe998f1c40c68cb977ffb52be2f5f7a9535f24234a9f38b31"
+}

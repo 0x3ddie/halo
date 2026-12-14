@@ -1,0 +1,102 @@
+{
+  "contract": "raidbench-draft-dict-v1",
+  "controller": "CurriculumController",
+  "dataset_files": {
+    "dev-sft.jsonl": "4c1cb1eadf18cfc26f68e5f7307cbea62db660414bf809b1ce518d73df99168d",
+    "generation.json": "30a5d182fdfb842fa3186e62227731b2b4e949ce30bb17dcbf715be8c164e69a",
+    "origins.jsonl": "50b70c18179988e5c07373b3142685829bc57a6b50c3834be3dba2ad42c6f050",
+    "scores.jsonl": "78dccb272247a7c07226f8bde59bfa649f360cf5373e4b2b2bb63641f6cb82c4",
+    "train-sft.jsonl": "226c82ace8d3b782f5cf6d7a2aac091899387e5861686e5594970998bb64ebc1"
+  },
+  "frozen_test": {
+    "family_overlap": 0,
+    "manifest_sha256": "488060a8e499cddc192c51d065d8c9dd38a0c88113dd51bebfdc48dd08028a7a",
+    "reserved_assignments": 40,
+    "seed_overlap": 0,
+    "test_geometry_similarity": "Not measured. Only the frozen manifest identifiers were read, so near duplicates with unopened test layouts cannot be ruled out geometrically.",
+    "test_layouts_opened_by_audit": 0
+  },
+  "generator_signature": "c7f34afee583aed46182d1463a8717a2122839d10592478d131cef63edf1684e",
+  "launch": {
+    "gpu": "H200",
+    "gpus": 1,
+    "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+    "preflight": "Local dry run only. No GPU job or evaluation on frozen boards.",
+    "training_started": false
+  },
+  "loss_mask": {
+    "dataset_sha256": "226c82ace8d3b782f5cf6d7a2aac091899387e5861686e5594970998bb64ebc1",
+    "gpu_jobs_launched": 0,
+    "halo_completion_source_sha256": "08a199f0ab9be7abc9530735d880cfa6b40fd1d9dcff4ac98d7360361c859b29",
+    "halo_packing_source_sha256": "01d28425d25a66307a36418c58cc7a3f3d927e36b23a383ae9cca635f824e6a6",
+    "method": "Hugging Face JSON builder and the unmodified Halo packed collator torch mask and span methods, run on CPU on pinned-tokenizer IDs. Does not exercise trainer initialization, batch padding/packing, CUDA or allocation.",
+    "model_revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+    "output_tokens_truncated": 0,
+    "prompt_tokens_ignored": 1672739,
+    "supervised_tokens_including_turn_markers": 36526,
+    "training_rows": 229
+  },
+  "near_duplicate_threshold": 0.9,
+  "reproducibility": {
+    "boards_each_run": 252,
+    "cpu_generations": 2,
+    "first_generation_signature": "c4a618e35a04f6a9be37791b58629cd032a48746e944097dcea98cfef6d9b724",
+    "identical_files_sha256": {
+      "dev-sft.jsonl": "4c1cb1eadf18cfc26f68e5f7307cbea62db660414bf809b1ce518d73df99168d",
+      "origins.jsonl": "50b70c18179988e5c07373b3142685829bc57a6b50c3834be3dba2ad42c6f050",
+      "scores.jsonl": "78dccb272247a7c07226f8bde59bfa649f360cf5373e4b2b2bb63641f6cb82c4",
+      "train-sft.jsonl": "226c82ace8d3b782f5cf6d7a2aac091899387e5861686e5594970998bb64ebc1"
+    },
+    "scored_raids_each_run": 1260,
+    "second_generation_signature": "c7f34afee583aed46182d1463a8717a2122839d10592478d131cef63edf1684e",
+    "second_python_hash_seed": 271828,
+    "source_commit_for_launch": "db6c9d6dde9dd6714d096b3ec16f9611b3ece3f1"
+  },
+  "splits": {
+    "dev": {
+      "most_frequent_full_answer": 7,
+      "scored_maps": 12,
+      "scored_raids": 60,
+      "supervised_rows": 12,
+      "tied_maps_omitted": 0,
+      "unique_camp_compositions": 3,
+      "unique_drafts": 3,
+      "unique_support_compositions": 1,
+      "winners_by_candidate": {
+        "electro_air": 2,
+        "fixed_air": 7,
+        "riders": 3
+      }
+    },
+    "train": {
+      "most_frequent_full_answer": 119,
+      "scored_maps": 240,
+      "scored_raids": 1200,
+      "supervised_rows": 229,
+      "tied_maps_omitted": 11,
+      "unique_camp_compositions": 13,
+      "unique_drafts": 13,
+      "unique_support_compositions": 9,
+      "winners_by_candidate": {
+        "electro_air": 42,
+        "fixed_air": 119,
+        "full_roster": 7,
+        "hybrid": 2,
+        "ranged_ground": 23,
+        "riders": 5,
+        "witch_titan": 31
+      }
+    }
+  },
+  "tokens": {
+    "ceiling": 8192,
+    "config_max_length": 7680,
+    "dataset_sha256": "226c82ace8d3b782f5cf6d7a2aac091899387e5861686e5594970998bb64ebc1",
+    "exact_inference_prefixes": 229,
+    "max_total_tokens": 7553,
+    "model": "thinkingmachines/Inkling-2-Mini",
+    "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+    "rows_fitting": 229
+  },
+  "worst_train_dev_similarity": 0.20879
+}

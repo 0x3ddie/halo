@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play a raid | ClashBench</title>
+  <meta name="description" content="Choose your entry, watch the battlefield change, then decide where to cast Freeze on two ClashBench development bases.">
+  <link rel="icon" href="kit/assets/logo-mark.svg">
+  <link rel="stylesheet" href="kit/tokens/tokens.css">
+  <link rel="stylesheet" href="kit/components/components.css">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="scout.css">
+  <link rel="stylesheet" href="tactics.css">
+  <script src="art/game/catalog.js" defer></script><script src="artwork.js" defer></script><script defer src="site.js"></script>
+  <script defer src="data/scouts.js"></script>
+  <script defer src="data/tactics.js"></script>
+  <script defer src="tactics.js"></script>
+</head>
+<body class="cb-root" data-page="tactics">
+<header data-header></header>
+<main id="main" class="cb-container scout tactics">
+  <div class="scout-top">
+    <h1 class="cb-h2">Play a raid</h1>
+    <div class="tk-bases" role="group" aria-label="Select a development base">
+      <button class="cb-pill" data-seed="900001" type="button">Base 02</button>
+      <button class="cb-pill" data-seed="900002" type="button">Base 03</button>
+    </div>
+  </div>
+  <div class="scout-grid">
+    <section class="map-area" aria-label="Visible battlefield">
+      <div class="map-frame">
+        <div class="map-canvas">
+          <svg id="village" viewBox="0 0 440 440" role="img" aria-label="Village map"></svg>
+          <div id="map-sides">
+            <button type="button" id="map-E" aria-label="Choose east">E</button>
+            <button type="button" id="map-S" aria-label="Choose south">S</button>
+          </div>
+        </div>
+        <div class="map-legend" id="legend"></div>
+      </div>
+      <div id="building-info">
+        <label class="building-select"><select id="building" aria-label="Inspect building"></select></label>
+        <p id="stats" aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="scout-action" aria-label="Raid decisions">
+      <div id="tk-decision"></div>
+      <p class="rules" id="tk-note"></p>
+    </section>
+  </div>
+  <noscript>Enable JavaScript to try the raid and compare spell choices.</noscript>
+</main>
+<footer data-footer></footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where should the dragons enter? | ClashBench</title>
+<link rel="icon" href="kit/assets/logo-mark.svg">
+<link rel="stylesheet" href="kit/tokens/tokens.css">
+<link rel="stylesheet" href="kit/components/components.css">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="home.css"><link rel="stylesheet" href="pairs.css">
+<script defer src="site.js"></script><script defer src="art/game/catalog.js"></script>
+<script defer src="artwork.js"></script><script defer src="data/scouts.js"></script>
+<script defer src="village.js"></script><script defer src="data/pairs.js"></script><script defer src="data/grpo-pairs.js"></script><script defer src="pairs.js"></script>
+</head>
+<body class="cb-root"><header data-header></header>
+<main id="main" class="cb-container pairs">
+<h1 class="cb-display">Where should the dragons enter?</h1>
+<p>We moved a building or opened a wall. Would Inkling pick a better side to attack from? All four versions of Inkling saw the same layouts and used the same dragon army.</p>
+<div id="models">
+<p id="answer">SFT + GRPO switched sides 36 times. It earned more stars on 19 switches, fewer on four and the same on 13.</p>
+<table><thead><tr><th>Model</th><th>Switched</th><th>Helped</th><th>Hurt</th><th>Star gain</th></tr></thead><tbody id="overall"></tbody></table>
+<p class="note">Each model faced 48 edits with five sampling seeds. Star gain compares the new choice with keeping the original side on the edited base. We average over all 240 comparisons, including unchanged choices.</p>
+<p>On five Town Hall swaps, we checked the same choices on ten fresh simulator seeds. SFT + GRPO gained 0.100 stars per edit. GRPO alone gained 0.032, and both earlier models gained 0.004.</p>
+<details><summary>How we measured adaptation</summary>
+<p>Each model saw the original and edited villages separately. It reported the Town Hall location, estimated defensive coverage and chose north, east, south or west. We included the walls and army in both prompts. Only the chosen side affects the raid.</p>
+<p>For each decision we averaged the recorded scores from five simulator seeds. A switch helped if it earned more stars on average and hurt if it earned fewer. Equal stars count as a tie. Each original decision is shared across four edits. All 12 bases are development layouts.</p>
+<p id="subset">These five swaps were selected because scripted attacks favored different entry sides across two rounds. They are a small exploratory subset. Across all 12 synthetic development bases, SFT + GRPO gained 0.009 more stars per edit than SFT. A 95% bootstrap interval resampling whole bases spans −0.020 to +0.038.</p><a href="downloads/grpo-pairs.json" download>Download model decisions and scores</a>
+</details></div>
+<h2>Compare one edit</h2>
+<div class="filters">
+<label>Base<select id="board"></select></label>
+<label>Change<select id="edit"></select></label>
+<label>Scores<select id="seed"></select></label>
+</div>
+<div class="experiment">
+<div>
+<figure class="village-panel"><svg class="village-art"></svg><figcaption class="figure-name"></figcaption></figure>
+<div class="map-switch" role="group" aria-label="Base version"><button data-version="before" aria-pressed="true">Before</button><button data-version="after" aria-pressed="false">After</button></div>
+</div>
+<div aria-live="polite">
+<h2 id="verdict"></h2><p id="detail"></p>
+<table><thead><tr><th>Entry</th><th>Before</th><th>After</th></tr></thead><tbody></tbody></table>
+<p class="note">Bold scores lead in this view. We rank stars first, then destruction.</p>
+</div></div>
+<div id="choices"><h2>What Inkling chose</h2>
+<p class="note">Each row shows the entry before and after the edit. Gains use the same five simulated raids per side, regardless of the map score view above.</p>
+<div class="filters"><label>Training stage<select id="stage"><option value="pre">Before GRPO</option><option value="post" selected>After GRPO</option></select></label></div>
+<table><thead><tr><th>Model seed</th><th id="cold">GRPO</th><th id="warm">SFT + GRPO</th></tr></thead><tbody id="picks"></tbody></table></div>
+<section><h2>Which changes mattered?</h2><p id="finding"></p><p id="replication"></p>
+<table><thead><tr><th>Change</th><th>Switch</th><th>Stay</th><th>Mixed</th></tr></thead><tbody id="counts"></tbody></table>
+<p>Each row covers 12 development bases. In the first round we ran 1,200 raids, reusing the original scores for all four comparisons on each base. These scores cover all four scripted entry sides.</p>
+<details><summary>How we decide</summary>
+<p>An entry qualifies if it ties the leading star count and finishes less than five percentage points behind on destruction. We use five seeds to vary how the simulator breaks ties.</p>
+<p><strong>Switch</strong> means each layout has a side that qualifies on all five seeds, and no side ever qualifies on both layouts, even on different seeds. <strong>Stay</strong> means one side qualifies in all ten runs across both layouts. Everything else is <strong>mixed</strong>.</p>
+<p>We swap the farthest matching pair of buildings of equal size, or remove one wall tile near the center. The army, deployment rules and hidden traps stay fixed. The controller can react during combat. Other armies or entry points may give different results.</p>
+<p>In a separate exploratory check, we looked for edits where no entry tied for the most average stars on both maps. We reran those cases on ten fresh seeds. A repeat requires separate winners again, with at least one original winning side retained for each layout. This check ignores destruction and uses the same development bases.</p></details>
+<a href="downloads/pairs.json" download>Download original scores</a> &nbsp; <a href="downloads/confirm.json" download>Download follow-up scores</a>
+</section></main><footer data-footer></footer></body></html>

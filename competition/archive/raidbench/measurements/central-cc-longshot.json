@@ -1,0 +1,111 @@
+{
+  "base": "Central CC & Longshot",
+  "source": "https://goofygoblins.gg/base/KCbDwM5Yc8",
+  "placement_sha256": "678e56748f97bdaee240386973b6ea23f26d152801f2064a66cd54df83276ddb",
+  "dimensions": [
+    44,
+    44
+  ],
+  "placements": {
+    "target": 97,
+    "hero_banner": 4,
+    "trap": 49,
+    "wall": 350
+  },
+  "occupied_cells": 1274,
+  "episodes": [
+    {
+      "family": "central_cc_longshot",
+      "seed": 0,
+      "policy": "west",
+      "army": {
+        "golem": 2,
+        "healer": 3,
+        "hog_rider": 8,
+        "balloon": 6,
+        "dragon": 3,
+        "wall_breaker": 2,
+        "wizard": 5,
+        "archer": 8,
+        "giant": 4,
+        "witch": 3,
+        "thrower": 2
+      },
+      "planning_rollouts": 0,
+      "invalid_responses": 0,
+      "result": {
+        "stars": 0,
+        "destruction_pct": 12.371,
+        "destroyed": 12,
+        "total_buildings": 97,
+        "done": true,
+        "ticks": 42
+      },
+      "housing": 352,
+      "entry": {
+        "side": "W",
+        "slot": 2
+      },
+      "verified_frames": 43
+    },
+    {
+      "family": "central_cc_longshot",
+      "seed": 0,
+      "policy": "search",
+      "army": {
+        "golem": 2,
+        "healer": 3,
+        "hog_rider": 8,
+        "balloon": 6,
+        "dragon": 3,
+        "wall_breaker": 2,
+        "wizard": 5,
+        "archer": 8,
+        "giant": 4,
+        "witch": 3,
+        "thrower": 2
+      },
+      "planning_rollouts": 20,
+      "invalid_responses": 0,
+      "result": {
+        "stars": 0,
+        "destruction_pct": 11.34,
+        "destroyed": 11,
+        "total_buildings": 97,
+        "done": true,
+        "ticks": 54
+      },
+      "housing": 352,
+      "entry": {
+        "side": "S",
+        "slot": 0
+      },
+      "verified_frames": 55
+    },
+    {
+      "family": "central_cc_longshot",
+      "seed": 0,
+      "policy": "west",
+      "army": {
+        "dragon": 17,
+        "minion": 6
+      },
+      "planning_rollouts": 0,
+      "invalid_responses": 0,
+      "result": {
+        "stars": 0,
+        "destruction_pct": 9.278,
+        "destroyed": 9,
+        "total_buildings": 97,
+        "done": true,
+        "ticks": 37
+      },
+      "housing": 352,
+      "entry": {
+        "side": "W",
+        "slot": 2
+      },
+      "verified_frames": 38
+    }
+  ]
+}

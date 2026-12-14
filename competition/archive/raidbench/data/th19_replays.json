@@ -1,0 +1,20 @@
+{
+  "source": "https://www.youtube.com/watch?v=5_Sb-dipFnc",
+  "creator": "APK Series Pro",
+  "annotation": "Human reading of replay HUD and visible effects at 1x. Times in seconds of video, rounded to milliseconds. Each event pair is [last absent, first visible] for the transition. Damage rows are [video second, replay seconds remaining, overall damage percent, stars].",
+  "raids": [
+    {"raid":1,"split":"fit","warden_level":86,"location":"lower left",
+     "gold_on":[55.410,55.824],"gold_off":[62.853,63.680],
+     "right_flank":{"dragon_appears":[32.254,32.667],"mine_falls":[35.148,35.562],"collector_falls":[40.110,40.524]},
+     "hud":[[14.763,119,2,0],[20.262,114,9,0],[23.570,111,9,0],[50.862,83,46,0],[59.959,74,53,1],[68.229,66,58,1],[86.423,48,75,2],[106.685,28,89,2],[130.255,4,99,2]]},
+    {"raid":2,"split":"fit","warden_level":86,"location":"top",
+     "gold_on":[170.812,171.226],"gold_off":[178.678,179.091],
+     "hud":[[150.943,135,10,0],[165.845,120,27,0],[169.985,116,28,0],[174.124,112,34,0],[178.264,107,39,0],[181.161,104,41,0],[191.510,94,53,1],[211.794,74,71,1],[242.426,43,82,2],[285.063,1,99,2]]},
+    {"raid":3,"split":"validation","warden_level":85,"location":"lower right",
+     "gold_on":[320.273,321.099],"gold_off":[327.291,328.530],
+     "hud":[[302.108,91,13,0],[310.365,83,20,0],[318.209,75,30,0],[320.273,73,30,0],[328.530,65,45,0],[337.612,56,52,1],[350.823,42,63,1],[368.988,24,83,1],[381.374,12,94,2],[391.282,2,99,2]]},
+    {"raid":4,"split":"validation","warden_level":85,"location":"upper right",
+     "gold_on":[411.523,411.936],"gold_off":[419.374,420.200],
+     "hud":[[404.085,89,5,0],[406.151,86,12,0],[408.217,84,14,0],[409.870,83,14,0],[411.936,81,16,0],[415.242,77,28,0],[420.200,72,36,0],[424.333,68,38,0],[431.357,61,43,0],[450.778,42,68,1],[459.869,33,75,2],[471.026,22,84,2]]}
+  ]
+}

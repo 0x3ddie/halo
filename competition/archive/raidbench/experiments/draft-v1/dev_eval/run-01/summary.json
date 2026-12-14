@@ -1,0 +1,102 @@
+{
+  "family": "split_keep",
+  "fixed_air_cross_checked_boards": 12,
+  "invalid_drafts": 36,
+  "metrics": {
+    "base": {
+      "destruction_pct": 0.0,
+      "families": {
+        "split_keep": {
+          "destruction_pct": 0.0,
+          "invalid_draft_rate": 1,
+          "stars": 0
+        }
+      },
+      "invalid_draft_rate": 1,
+      "stars": 0
+    },
+    "fixed_air": {
+      "destruction_pct": 77.83875,
+      "families": {
+        "split_keep": {
+          "destruction_pct": 77.83875,
+          "invalid_draft_rate": 0,
+          "stars": 2.0833333333333335
+        }
+      },
+      "invalid_draft_rate": 0,
+      "stars": 2.0833333333333335
+    },
+    "tuned": {
+      "destruction_pct": 77.83875,
+      "families": {
+        "split_keep": {
+          "destruction_pct": 77.83875,
+          "invalid_draft_rate": 0,
+          "stars": 2.0833333333333335
+        }
+      },
+      "invalid_draft_rate": 0,
+      "stars": 2.0833333333333335
+    },
+    "tuned_minus_base": {
+      "destruction_pct": {
+        "interval_95": [
+          73.44308333333333,
+          82.96691666666666
+        ],
+        "paired_mean": 77.83875
+      },
+      "stars": {
+        "interval_95": [
+          2,
+          2.25
+        ],
+        "paired_mean": 2.0833333333333335
+      }
+    },
+    "tuned_minus_fixed_air": {
+      "destruction_pct": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "paired_mean": 0.0
+      },
+      "stars": {
+        "interval_95": [
+          0,
+          0
+        ],
+        "paired_mean": 0
+      }
+    }
+  },
+  "model_draft_seeds": [
+    17,
+    29,
+    53
+  ],
+  "n_boards": 12,
+  "paired_boards": {
+    "tuned_vs_base": {
+      "losses": 0,
+      "star_losses": 0,
+      "star_ties": 0,
+      "star_wins": 12,
+      "ties": 0,
+      "wins": 12
+    },
+    "tuned_vs_fixed_air": {
+      "losses": 0,
+      "star_losses": 0,
+      "star_ties": 12,
+      "star_wins": 0,
+      "ties": 12,
+      "wins": 0
+    }
+  },
+  "simulated_or_equivalent": 48,
+  "split": "dev",
+  "unique_verified_replays": 12
+}

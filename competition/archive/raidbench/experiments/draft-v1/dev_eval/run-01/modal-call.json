@@ -1,0 +1,11 @@
+{
+  "run": "inkling-draft-dev-2f469fc5a892d169",
+  "volume": "halo-inkling-raid-drafts",
+  "call_id": "fc-01M9857TB0PCCW5P1YEK0J2YR7",
+  "gpu": "H200",
+  "backend_code_sha256": {
+    "backend.py": "cff4842eda24fd172626ffb4e0366693a122ee42161e968a74afbc0275863f5e",
+    "json_protocol.py": "edcc54dcf2d0886b8040251904186bcce7d4340cb6b0d9335488792ca5ad86c2",
+    "modal_dev.py": "2fdcbf4c907bd4ac57a31aa233a3f6e7bdd287d4a84aa2f8b508257b930334c3"
+  }
+}

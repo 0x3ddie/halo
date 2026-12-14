@@ -1,0 +1,4584 @@
+{
+  "fallback": "For isolated missing fields identified by data_sources, Goblins Farm game build 19.32.5, revision 25ebfb777bf7aab497fc23873bc3fc2298f4cc39.",
+  "primary": "English Clash of Clans Wiki, Fandom. Each row pins its own revision.",
+  "profiles": {
+    "angry_jelly": {
+      "additional_stats": {},
+      "attack_interval_s": 0.75,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 178.5,
+      "data_sources": {
+        "domain": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 238,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 2500,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Brainwash",
+      "movement_speed": 16,
+      "preferred_target": "Hero's Target",
+      "range_tiles": 1.5,
+      "reference_slug": "angry-jelly",
+      "revision": 626907,
+      "source_title": "Angry Jelly",
+      "source_url": "https://clashofclans.fandom.com/wiki/Angry_Jelly?oldid=626907",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.75s",
+        "Attack Type": "Single Target",
+        "Movement Speed": 16,
+        "Preferred Target": "Hero's Target",
+        "Range": "1.5 tiles",
+        "Special Ability": "Brainwash",
+        "Targets": "Ground & Air"
+      },
+      "wiki_level_stats": {
+        "Brainwash Duration": "40s",
+        "Damage per Hit": 178.5,
+        "Damage per Second": 238,
+        "Hitpoints": 2500,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Angry_Jelly"
+    },
+    "apprentice_warden": {
+      "additional_stats": {},
+      "attack_interval_s": 0.9,
+      "attack_type": "Single Target (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 193.5,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 215,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 20,
+      "hp": 1950,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 4,
+      "mechanics": "",
+      "movement_speed": 20,
+      "preferred_target": "Any",
+      "range_tiles": 5,
+      "reference_slug": "apprentice-warden",
+      "revision": 626782,
+      "source_title": "Apprentice Warden",
+      "source_url": "https://clashofclans.fandom.com/wiki/Apprentice_Warden?oldid=626782",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.9s",
+        "Attack Type": "Single Target (Ground & Air)",
+        "Aura Range": "7 tiles",
+        "Housing Space": 20,
+        "Movement Speed": 20,
+        "Preferred Target": "Any",
+        "Range": "5 tiles"
+      },
+      "wiki_level_stats": {
+        "Aura HP Increase": "26%",
+        "Damage per Hit": 193.5,
+        "Damage per Second": 215,
+        "Hitpoints": 1950,
+        "Level": 4
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Apprentice_Warden"
+    },
+    "archer": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Ranged (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 49,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 49,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 80,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "None",
+      "range_tiles": 3.5,
+      "reference_slug": "archer",
+      "revision": 626270,
+      "source_title": "Archer",
+      "source_url": "https://clashofclans.fandom.com/wiki/Archer?oldid=626270",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Ranged (Ground & Air)",
+        "Housing Space": 1,
+        "Movement Speed": 24,
+        "Preferred Target": "None",
+        "Range": "3.5 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 49,
+        "Damage per Second": 49,
+        "Hitpoints": 80,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Archer"
+    },
+    "archer_queen": {
+      "additional_stats": {},
+      "attack_interval_s": 0.75,
+      "attack_type": "Ranged (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 618.75,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 825,
+      "group": "heroes",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 3696,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 115,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "None",
+      "range_tiles": 5,
+      "reference_slug": "archer-queen",
+      "revision": 626966,
+      "source_title": "Archer Queen",
+      "source_url": "https://clashofclans.fandom.com/wiki/Archer_Queen?oldid=626966",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.75s",
+        "Attack Type": "Ranged (Ground & Air)",
+        "Movement Speed": 24,
+        "Preferred Target": "None",
+        "Range": "5 tiles",
+        "Search Radius": "10 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 618.75,
+        "Damage per Second": 825,
+        "Hitpoints": 3696,
+        "Level": 115
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Archer_Queen"
+    },
+    "baby_dragon": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Area Splash - 0.3 Tiles Radius (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 195,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 195,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 10,
+      "hp": 2500,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 13,
+      "mechanics": "",
+      "movement_speed": 20,
+      "preferred_target": "None",
+      "range_tiles": 2.75,
+      "reference_slug": "baby-dragon",
+      "revision": 626292,
+      "source_title": "Baby Dragon/Home Village",
+      "source_url": "https://clashofclans.fandom.com/wiki/Baby_Dragon/Home_Village?oldid=626292",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Ability Attack Speed Increase": "50%",
+        "Ability Damage Increase": "100%",
+        "Attack Speed": "1s",
+        "Attack Type": "Area Splash - 0.3 Tiles Radius (Ground & Air)",
+        "Housing Space": 10,
+        "Movement Speed": 20,
+        "Preferred Target": "None",
+        "Range": "2.75 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 195,
+        "Damage per Second": 195,
+        "Enraged Damage per Hit": 390,
+        "Enraged Damage per Second": 585,
+        "Hitpoints": 2500,
+        "Level": 13
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Baby_Dragon/Home_Village"
+    },
+    "balloon": {
+      "additional_stats": {},
+      "attack_interval_s": 3,
+      "attack_type": "Area Splash 1.2 Tile Radius (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 1050,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 350,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 5,
+      "hp": 1600,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 14,
+      "mechanics": "",
+      "movement_speed": 10,
+      "preferred_target": "Defenses",
+      "range_tiles": 0.5,
+      "reference_slug": "balloon",
+      "revision": 626276,
+      "source_title": "Balloon",
+      "source_url": "https://clashofclans.fandom.com/wiki/Balloon?oldid=626276",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "3s",
+        "Attack Type": "Area Splash 1.2 Tile Radius (Ground Only)",
+        "Death Damage Radius": "1.2 tiles",
+        "Housing Space": 5,
+        "Movement Speed": 10,
+        "Preferred Target": "Defenses",
+        "Range": "0.5 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage Upon Death": 450,
+        "Damage per Attack": 1050,
+        "Damage per Second": 350,
+        "Hitpoints": 1600,
+        "Level": 14
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Balloon"
+    },
+    "barbarian": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 54,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 54,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 330,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 14,
+      "mechanics": "",
+      "movement_speed": 18,
+      "preferred_target": "None",
+      "range_tiles": 0.4,
+      "reference_slug": "barbarian",
+      "revision": 626269,
+      "source_title": "Barbarian/Home Village",
+      "source_url": "https://clashofclans.fandom.com/wiki/Barbarian/Home_Village?oldid=626269",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 1,
+        "Movement Speed": 18,
+        "Preferred Target": "None",
+        "Range": "0.4 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 54,
+        "Damage per Second": 54,
+        "Hitpoints": 330,
+        "Level": 14
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Barbarian/Home_Village"
+    },
+    "barbarian_king": {
+      "additional_stats": {},
+      "attack_interval_s": 1.2,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 897.6,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 748,
+      "group": "heroes",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 13975,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 115,
+      "mechanics": "",
+      "movement_speed": 16,
+      "preferred_target": "None",
+      "range_tiles": 1,
+      "reference_slug": "barbarian-king",
+      "revision": 626965,
+      "source_title": "Barbarian King",
+      "source_url": "https://clashofclans.fandom.com/wiki/Barbarian_King?oldid=626965",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.2s",
+        "Attack Type": "Melee (Ground Only)",
+        "Movement Speed": 16,
+        "Preferred Target": "None",
+        "Range": "1 tile",
+        "Search Radius": "9 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 897.6,
+        "Damage per Second": 748,
+        "Hitpoints": 13975,
+        "Level": 115
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Barbarian_King"
+    },
+    "battle_blimp": {
+      "additional_stats": {},
+      "attack_interval_s": 1.5,
+      "attack_type": "Area Splash",
+      "damage_mode": "direct",
+      "damage_per_attack": 450,
+      "data_sources": {
+        "domain": "movement_classification",
+        "housing": "pinned_game_data",
+        "range_tiles": "pinned_game_data",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 300,
+      "group": "sieges",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 5500,
+      "hps": null,
+      "immune_to_spells": true,
+      "level": 6,
+      "mechanics": "",
+      "movement_speed": 18,
+      "preferred_target": "None",
+      "range_tiles": 1.5,
+      "reference_slug": "battle-blimp",
+      "revision": 626725,
+      "source_title": "Battle Blimp",
+      "source_url": "https://clashofclans.fandom.com/wiki/Battle_Blimp?oldid=626725",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.5s",
+        "Attack Type": "Area Splash",
+        "Movement Speed": 18,
+        "Preferred Target": "None"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 450,
+        "Damage per Second": 300,
+        "Damage when Destroyed": 1200,
+        "Hitpoints": 5500,
+        "Level": 6
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Battle_Blimp"
+    },
+    "battle_drill": {
+      "additional_stats": {},
+      "attack_interval_s": 1.7,
+      "attack_type": "Single Target (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 1088,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 640,
+      "group": "sieges",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 6900,
+      "hps": null,
+      "immune_to_spells": true,
+      "level": 6,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "Defenses",
+      "range_tiles": 1,
+      "reference_slug": "battle-drill",
+      "revision": 626726,
+      "source_title": "Battle Drill",
+      "source_url": "https://clashofclans.fandom.com/wiki/Battle_Drill?oldid=626726",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.7s",
+        "Attack Type": "Single Target (Ground Only)",
+        "Housing Space": 1,
+        "Movement Speed": 24,
+        "Preferred Target": "Defenses",
+        "Range": "1 tile"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 1088,
+        "Damage per Second": 640,
+        "Hitpoints": 6900,
+        "Level": 6
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Battle_Drill"
+    },
+    "bear": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 245,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 245,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": 10,
+      "hp": 3000,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 7,
+      "mechanics": "",
+      "movement_speed": 20,
+      "preferred_target": "Defenses",
+      "range_tiles": 0.2,
+      "reference_slug": null,
+      "revision": 626999,
+      "source_title": "Druid/Bear",
+      "source_url": "https://clashofclans.fandom.com/wiki/Druid/Bear?oldid=626999",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 10,
+        "Movement Speed": 20,
+        "Preferred Target": "Defenses",
+        "Range": "0.2 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 245,
+        "Damage per Second": 245,
+        "Hitpoints": 3000,
+        "Level": 7
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Druid/Bear"
+    },
+    "big_boy": {
+      "additional_stats": {},
+      "attack_interval_s": 2,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 700,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "wiki_description"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 350,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 4100,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": null,
+      "mechanics": "",
+      "movement_speed": 12,
+      "preferred_target": "None",
+      "range_tiles": 1,
+      "reference_slug": null,
+      "revision": 624186,
+      "source_title": "Super Witch/Big Boy",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Witch/Big_Boy?oldid=624186",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2s",
+        "Attack Type": "Single Target",
+        "Movement Speed": 12,
+        "Preferred Target": "None",
+        "Range": "1 tile"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 700,
+        "Damage per Second": 350,
+        "Hitpoints": 4100
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Witch/Big_Boy"
+    },
+    "bowler": {
+      "additional_stats": {},
+      "attack_interval_s": 2.2,
+      "attack_type": "Area Splash",
+      "damage_mode": "direct",
+      "damage_per_attack": 396,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 180,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 6,
+      "hp": 1050,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 11,
+      "mechanics": "",
+      "movement_speed": 14,
+      "preferred_target": "None",
+      "range_tiles": 3,
+      "reference_slug": "bowler",
+      "revision": 627015,
+      "source_title": "Bowler",
+      "source_url": "https://clashofclans.fandom.com/wiki/Bowler?oldid=627015",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2.2s",
+        "Attack Type": "Area Splash",
+        "Housing Space": 6,
+        "Movement Speed": 14,
+        "Preferred Target": "None",
+        "Range": "3 tiles from first target - can hit more"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 396,
+        "Damage per Second": 180,
+        "Hitpoints": 1050,
+        "Level": 11
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Bowler"
+    },
+    "diggy": {
+      "additional_stats": {},
+      "attack_interval_s": 1.1,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 192.5,
+      "data_sources": {
+        "domain": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 175,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 5750,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Stunning Surprise",
+      "movement_speed": 32,
+      "preferred_target": "Hero's Target",
+      "range_tiles": 0.8,
+      "reference_slug": "diggy",
+      "revision": 625907,
+      "source_title": "Diggy",
+      "source_url": "https://clashofclans.fandom.com/wiki/Diggy?oldid=625907",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.1s",
+        "Attack Type": "Single Target",
+        "Movement Speed": 32,
+        "Preferred Target": "Hero's Target",
+        "Range": "0.8 tiles",
+        "Special Ability": "Stunning Surprise",
+        "Targets": "Ground"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 192.5,
+        "Damage per Second": 175,
+        "Hitpoints": 5750,
+        "Level": 15,
+        "Stun Duration": "3.5s"
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Diggy"
+    },
+    "dragon": {
+      "additional_stats": {},
+      "attack_interval_s": 1.25,
+      "attack_type": "Area Splash 0.3 Tile Radius (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 562.5,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 450,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 20,
+      "hp": 6300,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 14,
+      "mechanics": "",
+      "movement_speed": 16,
+      "preferred_target": "None",
+      "range_tiles": 3,
+      "reference_slug": "dragon",
+      "revision": 626977,
+      "source_title": "Dragon",
+      "source_url": "https://clashofclans.fandom.com/wiki/Dragon?oldid=626977",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1.25s",
+        "Attack Type": "Area Splash 0.3 Tile Radius (Ground & Air)",
+        "Housing Space": 20,
+        "Movement Speed": 16,
+        "Preferred Target": "None",
+        "Range": "3 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 562.5,
+        "Damage per Second": 450,
+        "Hitpoints": 6300,
+        "Level": 14
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Dragon"
+    },
+    "dragon_duke": {
+      "additional_stats": {},
+      "attack_interval_s": 1.2,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 504,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 420,
+      "group": "heroes",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 11275,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 30,
+      "mechanics": "",
+      "movement_speed": 20,
+      "preferred_target": "None",
+      "range_tiles": 0.3,
+      "reference_slug": "dragon-duke",
+      "revision": 626495,
+      "source_title": "Dragon Duke",
+      "source_url": "https://clashofclans.fandom.com/wiki/Dragon_Duke?oldid=626495",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Ability Attack Speed Increase": "50%",
+        "Ability Damage Increase": "100%",
+        "Attack Speed": "1.2s",
+        "Attack Type": "Single Target",
+        "Movement Speed": 20,
+        "Passive Ability": "Royal Rampage",
+        "Preferred Target": "None",
+        "Range": "0.3 tiles",
+        "Search Radius": "10 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 504,
+        "Damage per Second": 420,
+        "Hitpoints": 11275,
+        "Level": 30
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Dragon_Duke"
+    },
+    "dragon_rider": {
+      "additional_stats": {},
+      "attack_interval_s": 1.2,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 612,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 510,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 25,
+      "hp": 6200,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 7,
+      "mechanics": "",
+      "movement_speed": 20,
+      "preferred_target": "Defenses",
+      "range_tiles": 4,
+      "reference_slug": "dragon-rider",
+      "revision": 626301,
+      "source_title": "Dragon Rider",
+      "source_url": "https://clashofclans.fandom.com/wiki/Dragon_Rider?oldid=626301",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1.2s",
+        "Attack Type": "Single Target",
+        "Death Damage Radius": "2 tiles",
+        "Housing Space": 25,
+        "Movement Speed": 20,
+        "Preferred Target": "Defenses",
+        "Range": "4 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage Upon Death": 1300,
+        "Damage per Attack": 612,
+        "Damage per Second": 510,
+        "Hitpoints": 6200,
+        "Level": 7
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Dragon_Rider"
+    },
+    "druid": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Ranged (Ground & Air) Chain Healing",
+      "damage_mode": "heal_then_transform",
+      "damage_per_attack": null,
+      "data_sources": {
+        "domain": "movement_classification",
+        "dps": "non_attacking_role"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 0,
+      "group": "troops",
+      "heal_per_attack": 125,
+      "housing": 16,
+      "hp": 2000,
+      "hps": 125,
+      "immune_to_spells": false,
+      "level": 7,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "None",
+      "range_tiles": 5,
+      "reference_slug": "druid",
+      "revision": 627016,
+      "source_title": "Druid",
+      "source_url": "https://clashofclans.fandom.com/wiki/Druid?oldid=627016",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Effect Type": "Ranged (Ground & Air) Chain Healing",
+        "Evolve Time": "30s",
+        "Heal Speed": "1s",
+        "Housing Space": 16,
+        "Movement Speed": 24,
+        "Number of Targets": 4,
+        "Preferred Target": "None",
+        "Range": "5 tiles"
+      },
+      "wiki_level_stats": {
+        "Healing per Hit": 125,
+        "Healing per Second": 125,
+        "Hero Healing": 150,
+        "Hitpoints": 2000,
+        "Level": 7
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Druid"
+    },
+    "electro_dragon": {
+      "additional_stats": {},
+      "attack_interval_s": 3.5,
+      "attack_type": "Ranged (Ground and Air) Chain Lightning",
+      "damage_mode": "chain",
+      "damage_per_attack": 1907.5,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 545,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 30,
+      "hp": 8000,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 10,
+      "mechanics": "",
+      "movement_speed": 13,
+      "preferred_target": "None",
+      "range_tiles": 3,
+      "reference_slug": "electro-dragon",
+      "revision": 626672,
+      "source_title": "Electro Dragon",
+      "source_url": "https://clashofclans.fandom.com/wiki/Electro_Dragon?oldid=626672",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "3.5s",
+        "Attack Type": "Ranged (Ground and Air) Chain Lightning",
+        "Chain Damage Decay": "-20%",
+        "Chain Distance": "3 tiles",
+        "Housing Space": 30,
+        "Movement Speed": 13,
+        "Number of Targets": 5,
+        "Preferred Target": "None",
+        "Range": "3 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit (Primary Target)": 1907.5,
+        "Damage per Second (Primary Target)": 545,
+        "Damage when destroyed": "155 x6",
+        "Hitpoints": 8000,
+        "Level": 10
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Electro_Dragon"
+    },
+    "electro_owl": {
+      "additional_stats": {},
+      "attack_interval_s": 1.4,
+      "attack_type": "Ranged (Ground and Air) Chain Lightning",
+      "damage_mode": "direct",
+      "damage_per_attack": 238,
+      "data_sources": {
+        "domain": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 170,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 3000,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "High Voltage",
+      "movement_speed": 20,
+      "preferred_target": "Hero's Target",
+      "range_tiles": 6,
+      "reference_slug": "electro-owl",
+      "revision": 626768,
+      "source_title": "Electro Owl",
+      "source_url": "https://clashofclans.fandom.com/wiki/Electro_Owl?oldid=626768",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1.4s",
+        "Attack Type": "Ranged (Ground and Air) Chain Lightning",
+        "Chain Damage Decay": "-20%",
+        "Movement Speed": 20,
+        "Number of Targets": 2,
+        "Preferred Target": "Hero's Target",
+        "Range": "6 tiles",
+        "Special Ability": "High Voltage"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit (Primary Target)": 238,
+        "Damage per Second (Primary Target)": 170,
+        "Hitpoints": 3000,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Electro_Owl"
+    },
+    "electro_titan": {
+      "additional_stats": {},
+      "attack_interval_s": 1.5,
+      "attack_type": "Ranged (Ground & Air)",
+      "damage_mode": "direct_plus_aura",
+      "damage_per_attack": 450,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 300,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 32,
+      "hp": 10000,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 6,
+      "mechanics": "",
+      "movement_speed": 16,
+      "preferred_target": "None",
+      "range_tiles": 1.25,
+      "reference_slug": "electro-titan",
+      "revision": 626673,
+      "source_title": "Electro Titan",
+      "source_url": "https://clashofclans.fandom.com/wiki/Electro_Titan?oldid=626673",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1.5s",
+        "Attack Type": "Ranged (Ground & Air)",
+        "Aura Attack Speed": "0.4s",
+        "Aura Radius": "3.5 tiles",
+        "Housing Space": 32,
+        "Movement Speed": 16,
+        "Preferred Target": "None",
+        "Range": "1.25 tiles"
+      },
+      "wiki_level_stats": {
+        "Aura Damage per Hit": 65,
+        "Aura Damage per Second": 162.5,
+        "Damage per Hit": 450,
+        "Damage per Second": 300,
+        "Hitpoints": 10000,
+        "Level": 6
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Electro_Titan"
+    },
+    "electromite": {
+      "additional_stats": {},
+      "attack_interval_s": null,
+      "attack_type": "Ranged (Air & Ground) Chain Lightning",
+      "damage_mode": "suicide_and_chain",
+      "damage_per_attack": 94,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": null,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": 3,
+      "hp": 600,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 9,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "Buildings (Damage x4)",
+      "range_tiles": 2,
+      "reference_slug": null,
+      "revision": 626723,
+      "source_title": "Super Yeti/Electromite",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Yeti/Electromite?oldid=626723",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Type": "Ranged (Air & Ground) Chain Lightning",
+        "Chain Damage Decay": "-20%",
+        "Chain Distance": "3 tiles",
+        "Housing Space": 3,
+        "Movement Speed": 24,
+        "Number of Targets": 3,
+        "Preferred Target": "Buildings (Damage x4)",
+        "Range": "2 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage": 94,
+        "Damage vs. Buildings": 376,
+        "Hitpoints": 600,
+        "Level": 9
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Yeti/Electromite"
+    },
+    "firemite": {
+      "additional_stats": {},
+      "attack_interval_s": null,
+      "attack_type": "Area Splash (0.8 Tile Radius; Ground & Air)",
+      "damage_mode": "suicide_and_fire",
+      "damage_per_attack": 80,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": null,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 325,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 4,
+      "mechanics": "",
+      "movement_speed": 32,
+      "preferred_target": "None",
+      "range_tiles": 2.5,
+      "reference_slug": null,
+      "revision": 625356,
+      "source_title": "Furnace/Firemite",
+      "source_url": "https://clashofclans.fandom.com/wiki/Furnace/Firemite?oldid=625356",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Type": "Area Splash (0.8 Tile Radius; Ground & Air)",
+        "Flame Duration": "10s",
+        "Movement Speed": 32,
+        "Preferred Target": "None",
+        "Range": "2.5 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage": 80,
+        "Flame Maximum DPS / On Defense": 145,
+        "Flame Maximum DPS / On Offense": 150,
+        "Hitpoints": 325,
+        "Level": 4
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Furnace/Firemite"
+    },
+    "flame_flinger": {
+      "additional_stats": {},
+      "attack_interval_s": null,
+      "attack_type": "Area Splash (Ground Only)",
+      "damage_mode": "burst_and_fire",
+      "damage_per_attack": 375,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 210,
+      "group": "sieges",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 2200,
+      "hps": null,
+      "immune_to_spells": true,
+      "level": 6,
+      "mechanics": "Individual shots form a burst and leave damaging fire. Direct hit and fire damage are separate.",
+      "movement_speed": 6,
+      "preferred_target": "Defenses",
+      "range_tiles": 11,
+      "reference_slug": "flame-flinger",
+      "revision": 626727,
+      "source_title": "Flame Flinger",
+      "source_url": "https://clashofclans.fandom.com/wiki/Flame_Flinger?oldid=626727",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Type": "Area Splash (Ground Only)",
+        "HP Decay per Second": 17,
+        "Housing Space": 1,
+        "Movement Speed": 6,
+        "Preferred Target": "Defenses",
+        "Range": "11 tiles",
+        "Shots per Burst": "3 shots",
+        "Time between Bursts": "5s"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 375,
+        "Damage per Second": 210,
+        "Flame Maximum DPS": 145,
+        "Hitpoints": 2200,
+        "Level": 6,
+        "Lifetime": "129.41s"
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Flame_Flinger"
+    },
+    "frosty": {
+      "additional_stats": {},
+      "attack_interval_s": 1.2,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 180,
+      "data_sources": {
+        "domain": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 150,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 3800,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Freezy Friends",
+      "movement_speed": 24,
+      "preferred_target": "Within 4.5 tiles of Hero",
+      "range_tiles": 3.5,
+      "reference_slug": "frosty",
+      "revision": 626769,
+      "source_title": "Frosty",
+      "source_url": "https://clashofclans.fandom.com/wiki/Frosty?oldid=626769",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1.2s",
+        "Attack Type": "Single Target",
+        "Movement Speed": 24,
+        "Preferred Target": "Within 4.5 tiles of Hero",
+        "Range": "3.5 tiles",
+        "Special Ability": "Freezy Friends",
+        "Summon Cooldown": "8s",
+        "Targets": "Ground & Air"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 180,
+        "Damage per Second": 150,
+        "Frostmites per Summon": 3,
+        "Hitpoints": 3800,
+        "Level": 15,
+        "Maximum Frostmites Summoned": 12
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Frosty"
+    },
+    "furnace": {
+      "additional_stats": {},
+      "attack_interval_s": null,
+      "attack_type": null,
+      "damage_mode": "stationary_summoner",
+      "damage_per_attack": null,
+      "data_sources": {
+        "domain": "movement_classification",
+        "dps": "non_attacking_role",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 0,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 18,
+      "hp": 1800,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 4,
+      "mechanics": "Stationary producer of Firemites; has no direct attack.",
+      "movement_speed": 0,
+      "preferred_target": null,
+      "range_tiles": null,
+      "reference_slug": "furnace",
+      "revision": 626674,
+      "source_title": "Furnace",
+      "source_url": "https://clashofclans.fandom.com/wiki/Furnace?oldid=626674",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Housing Space": 18,
+        "Lifetime": "60s",
+        "Movement Speed": "0 (Cannot move)"
+      },
+      "wiki_level_stats": {
+        "Firemites Spawned": 22,
+        "Hitpoints": 1800,
+        "Level": 4
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Furnace"
+    },
+    "giant": {
+      "additional_stats": {},
+      "attack_interval_s": 2,
+      "attack_type": "Melee (Ground only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 248,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 124,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 5,
+      "hp": 3600,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "",
+      "movement_speed": 12,
+      "preferred_target": "Defenses",
+      "range_tiles": 1,
+      "reference_slug": "giant",
+      "revision": 626271,
+      "source_title": "Giant",
+      "source_url": "https://clashofclans.fandom.com/wiki/Giant?oldid=626271",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2s",
+        "Attack Type": "Melee (Ground only)",
+        "Housing Space": 5,
+        "Movement Speed": 12,
+        "Preferred Target": "Defenses",
+        "Range": "1 tile"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 248,
+        "Damage per Second": 124,
+        "Hitpoints": 3600,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Giant"
+    },
+    "goblin": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 92,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 92,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 186,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 11,
+      "mechanics": "",
+      "movement_speed": 32,
+      "preferred_target": "Resources (Damage x2)",
+      "range_tiles": 0.4,
+      "reference_slug": "goblin",
+      "revision": 626272,
+      "source_title": "Goblin",
+      "source_url": "https://clashofclans.fandom.com/wiki/Goblin?oldid=626272",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 1,
+        "Movement Speed": 32,
+        "Preferred Target": "Resources (Damage x2)",
+        "Range": "0.4 tiles"
+      },
+      "wiki_level_stats": {
+        "DPS on Resource Buildings": 184,
+        "Damage per Attack": 92,
+        "Damage per Second": 92,
+        "Hitpoints": 186,
+        "Level": 11
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Goblin"
+    },
+    "golem": {
+      "additional_stats": {},
+      "attack_interval_s": 2.4,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 336,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 140,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 30,
+      "hp": 11800,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 16,
+      "mechanics": "",
+      "movement_speed": 12,
+      "preferred_target": "Defenses",
+      "range_tiles": 1,
+      "reference_slug": "golem",
+      "revision": 626676,
+      "source_title": "Golem",
+      "source_url": "https://clashofclans.fandom.com/wiki/Golem?oldid=626676",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2.4s",
+        "Attack Type": "Melee (Ground Only)",
+        "Death Damage Radius": "1.5 tiles",
+        "Housing Space": 30,
+        "Movement Speed": 12,
+        "Preferred Target": "Defenses",
+        "Range": "1 tile"
+      },
+      "wiki_level_stats": {
+        "Damage Upon Death": 1100,
+        "Damage per Hit": 336,
+        "Damage per Second": 140,
+        "Golemites spawned Upon Death": 4,
+        "Hitpoints": 11800,
+        "Level": 16
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Golem"
+    },
+    "golemite": {
+      "additional_stats": {},
+      "attack_interval_s": 3,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 84,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 28,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": 6,
+      "hp": 2360,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 16,
+      "mechanics": "",
+      "movement_speed": 12,
+      "preferred_target": "Defenses",
+      "range_tiles": 0.5,
+      "reference_slug": null,
+      "revision": 626677,
+      "source_title": "Golem/Golemite",
+      "source_url": "https://clashofclans.fandom.com/wiki/Golem/Golemite?oldid=626677",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "3s",
+        "Attack Type": "Melee (Ground Only)",
+        "Death Damage Radius": "1.2 tiles",
+        "Housing Space": 6,
+        "Movement Speed": 12,
+        "Preferred Target": "Defenses",
+        "Range": "0.5 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage Upon Death": 220,
+        "Damage per Hit": 84,
+        "Damage per Second": 28,
+        "Hitpoints": 2360,
+        "Level": 16
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Golem/Golemite"
+    },
+    "grand_warden": {
+      "additional_stats": {},
+      "attack_interval_s": 1.8,
+      "attack_type": "Ranged Single Target (Any target)",
+      "damage_mode": "direct",
+      "damage_per_attack": 664.2,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground",
+        "air"
+      ],
+      "dps": 369,
+      "group": "heroes",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 2754,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 90,
+      "mechanics": "",
+      "movement_speed": 16,
+      "preferred_target": "Any",
+      "range_tiles": 7,
+      "reference_slug": "grand-warden",
+      "revision": 626948,
+      "source_title": "Grand Warden",
+      "source_url": "https://clashofclans.fandom.com/wiki/Grand_Warden?oldid=626948",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1.8s",
+        "Attack Type": "Ranged Single Target (Any target)",
+        "Movement Speed": 16,
+        "Preferred Target": "Any",
+        "Range": 7,
+        "Search Radius": 10
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 664.2,
+        "Damage per Second": 369,
+        "Hitpoints": 2754,
+        "Level": 90
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Grand_Warden"
+    },
+    "greedy_raven": {
+      "additional_stats": {},
+      "attack_interval_s": 0.42,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 65.1,
+      "data_sources": {
+        "domain": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 155,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 3500,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 10,
+      "mechanics": "Shine Sweep",
+      "movement_speed": 28,
+      "preferred_target": "Resources (Damage x5)",
+      "range_tiles": 8,
+      "reference_slug": "greedy-raven",
+      "revision": 624123,
+      "source_title": "Greedy Raven",
+      "source_url": "https://clashofclans.fandom.com/wiki/Greedy_Raven?oldid=624123",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.42s",
+        "Attack Type": "Single Target",
+        "Movement Speed": 28,
+        "Preferred Target": "Resources (Damage x5)",
+        "Range": "8 tiles",
+        "Special Ability": "Shine Sweep",
+        "Targets": "Ground & Air"
+      },
+      "wiki_level_stats": {
+        "DPS on Resource Buildings": 775,
+        "Damage per Hit": 65.1,
+        "Damage per Second": 155,
+        "Hitpoints": 3500,
+        "Level": 10
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Greedy_Raven"
+    },
+    "headhunter": {
+      "additional_stats": {},
+      "attack_interval_s": 0.6,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 87,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 145,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 6,
+      "hp": 560,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 5,
+      "mechanics": "",
+      "movement_speed": 32,
+      "preferred_target": "Heroes (x4 Damage)",
+      "range_tiles": 3,
+      "reference_slug": "headhunter",
+      "revision": 626959,
+      "source_title": "Headhunter",
+      "source_url": "https://clashofclans.fandom.com/wiki/Headhunter?oldid=626959",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.6s",
+        "Attack Type": "Single Target",
+        "Housing Space": 6,
+        "Movement Speed": 32,
+        "Preferred Target": "Heroes (x4 Damage)",
+        "Range": "3 tiles"
+      },
+      "wiki_level_stats": {
+        "Attack Rate Decrease": "70%",
+        "DPS on Heroes": 580,
+        "Damage per Hit": 87,
+        "Damage per Second": 145,
+        "Hitpoints": 560,
+        "Level": 5,
+        "Poison Max DPS": 320,
+        "Speed Decrease": "48%"
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Headhunter"
+    },
+    "healer": {
+      "additional_stats": {},
+      "attack_interval_s": 0.7,
+      "attack_type": "Heal Splash; 1.5 Tiles (Ground Only)",
+      "damage_mode": "heal",
+      "damage_per_attack": null,
+      "data_sources": {
+        "domain": "movement_classification",
+        "dps": "non_attacking_role"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 0,
+      "group": "troops",
+      "heal_per_attack": 58.8,
+      "housing": 14,
+      "hp": 2200,
+      "hps": 84,
+      "immune_to_spells": false,
+      "level": 12,
+      "mechanics": "",
+      "movement_speed": 16,
+      "preferred_target": "None",
+      "range_tiles": 5,
+      "reference_slug": "healer",
+      "revision": 626694,
+      "source_title": "Healer",
+      "source_url": "https://clashofclans.fandom.com/wiki/Healer?oldid=626694",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Effect Type": "Heal Splash; 1.5 Tiles (Ground Only)",
+        "Heal Speed": "0.7s",
+        "Housing Space": 14,
+        "Movement Speed": 16,
+        "Preferred Target": "None",
+        "Range": "5 tiles"
+      },
+      "wiki_level_stats": {
+        "HPP on Heroes": 69.3,
+        "HPS on Heroes": 99,
+        "Healing per Pulse": 58.8,
+        "Healing per Second": 84,
+        "Hitpoints": 2200,
+        "Level": 12
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Healer"
+    },
+    "hog_rider": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 275,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 275,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 5,
+      "hp": 2150,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 16,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "Defenses",
+      "range_tiles": 0.6,
+      "reference_slug": "hog-rider",
+      "revision": 627011,
+      "source_title": "Hog Rider",
+      "source_url": "https://clashofclans.fandom.com/wiki/Hog_Rider?oldid=627011",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 5,
+        "Movement Speed": 24,
+        "Preferred Target": "Defenses",
+        "Range": "0.6 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 275,
+        "Damage per Second": 275,
+        "Hitpoints": 2150,
+        "Level": 16
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Hog_Rider"
+    },
+    "ice_golem": {
+      "additional_stats": {},
+      "attack_interval_s": 2,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 112,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 56,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 15,
+      "hp": 4350,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 9,
+      "mechanics": "",
+      "movement_speed": 12,
+      "preferred_target": "Defenses",
+      "range_tiles": 1,
+      "reference_slug": "ice-golem",
+      "revision": 626687,
+      "source_title": "Ice Golem",
+      "source_url": "https://clashofclans.fandom.com/wiki/Ice_Golem?oldid=626687",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2s",
+        "Attack Type": "Melee (Ground Only)",
+        "Freeze Radius / On Defense": "5.5 tiles",
+        "Freeze Radius / On Offense": "7.5 tiles",
+        "Housing Space": 15,
+        "Movement Speed": 12,
+        "Preferred Target": "Defenses",
+        "Range": "1 tile"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 112,
+        "Damage per Second": 56,
+        "Freeze Time After Death / On Defense": "3.5s",
+        "Freeze Time After Death / On Offense": "9s",
+        "Hitpoints": 4350,
+        "Level": 9
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Ice_Golem"
+    },
+    "ice_hound": {
+      "additional_stats": {},
+      "attack_interval_s": 2,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 60,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 30,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 40,
+      "hp": 12500,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 9,
+      "mechanics": "Dish Served Cold",
+      "movement_speed": 20,
+      "preferred_target": "Air Defense",
+      "range_tiles": 0.75,
+      "reference_slug": "ice-hound",
+      "revision": 626689,
+      "source_title": "Ice Hound",
+      "source_url": "https://clashofclans.fandom.com/wiki/Ice_Hound?oldid=626689",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 40,
+        "Movement Speed": 20,
+        "Preferred Target": "Air Defense",
+        "Range": "0.75 tiles",
+        "Special Ability": "Dish Served Cold"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 60,
+        "Damage per Second": 30,
+        "Freeze Time when Destroyed": "5.75s",
+        "Hitpoints": 12500,
+        "Ice Pups Spawned / On Defense": 14,
+        "Ice Pups Spawned / On Offense": 18,
+        "Level": 9
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Ice_Hound"
+    },
+    "ice_pup": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Ranged (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 35,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 35,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 50,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": null,
+      "mechanics": "",
+      "movement_speed": 32,
+      "preferred_target": "None",
+      "range_tiles": 2.75,
+      "reference_slug": null,
+      "revision": 619675,
+      "source_title": "Ice Hound/Ice Pup",
+      "source_url": "https://clashofclans.fandom.com/wiki/Ice_Hound/Ice_Pup?oldid=619675",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Ranged (Ground & Air)",
+        "Housing Space": 1,
+        "Movement Speed": 32,
+        "Preferred Target": "None",
+        "Range": "2.75 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 35,
+        "Damage per Second": 35,
+        "Hitpoints": 50
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Ice_Hound/Ice_Pup"
+    },
+    "inferno_dragon": {
+      "additional_stats": {},
+      "attack_interval_s": 0.128,
+      "attack_type": "Single Target",
+      "damage_mode": "ramp",
+      "damage_per_attack": 11.776,
+      "data_sources": {
+        "damage_per_attack": "derived_from_rounded_initial_dps",
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 92,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 15,
+      "hp": 2900,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 13,
+      "mechanics": "Remaining on one target increases beam damage in stages.",
+      "movement_speed": 18,
+      "preferred_target": "None",
+      "range_tiles": 4,
+      "reference_slug": "inferno-dragon",
+      "revision": 626659,
+      "source_title": "Inferno Dragon/Home Village",
+      "source_url": "https://clashofclans.fandom.com/wiki/Inferno_Dragon/Home_Village?oldid=626659",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.128s",
+        "Attack Type": "Single Target",
+        "Housing Space": 15,
+        "Movement Speed": 18,
+        "Preferred Target": "None",
+        "Range": "4 tiles",
+        "Special Ability": "Inferno Beam"
+      },
+      "wiki_level_stats": {
+        "Damage per Second / After 1.7s": 186,
+        "Damage per Second / After 3.2s": 1860,
+        "Damage per Second / Initial": 92,
+        "Hitpoints": 2900,
+        "Level": 13
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Inferno_Dragon/Home_Village"
+    },
+    "lassi": {
+      "additional_stats": {},
+      "attack_interval_s": 0.9,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 360,
+      "data_sources": {
+        "domain": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 400,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 4500,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "High Jumper",
+      "movement_speed": 32,
+      "preferred_target": "Within 2.5 tiles of Hero",
+      "range_tiles": 0.6,
+      "reference_slug": "lassi",
+      "revision": 622251,
+      "source_title": "L.A.S.S.I",
+      "source_url": "https://clashofclans.fandom.com/wiki/L.A.S.S.I?oldid=622251",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "0.9s",
+        "Attack Type": "Single Target",
+        "Movement Speed": 32,
+        "Preferred Target": "Within 2.5 tiles of Hero",
+        "Range": "0.6 tiles",
+        "Special Ability": "High Jumper",
+        "Targets": "Ground"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 360,
+        "Damage per Second": 400,
+        "Hitpoints": 4500,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/L.A.S.S.I"
+    },
+    "lava_hound": {
+      "additional_stats": {},
+      "attack_interval_s": 2,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 52,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 26,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 30,
+      "hp": 11000,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 9,
+      "mechanics": "",
+      "movement_speed": 20,
+      "preferred_target": "Air Defense",
+      "range_tiles": 1,
+      "reference_slug": "lava-hound",
+      "revision": 626688,
+      "source_title": "Lava Hound",
+      "source_url": "https://clashofclans.fandom.com/wiki/Lava_Hound?oldid=626688",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 30,
+        "Movement Speed": 20,
+        "Preferred Target": "Air Defense",
+        "Range": "1 tile"
+      },
+      "wiki_level_stats": {
+        "Damage Upon Death": 500,
+        "Damage per Hit": 52,
+        "Damage per Second": 26,
+        "Hitpoints": 11000,
+        "Lava Pups Spawned (After Death) / On Defense": 16,
+        "Lava Pups Spawned (After Death) / On Offense": 24,
+        "Level": 9
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Lava_Hound"
+    },
+    "lava_pup": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Ranged (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 35,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 35,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 50,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": null,
+      "mechanics": "",
+      "movement_speed": 32,
+      "preferred_target": "None",
+      "range_tiles": 2,
+      "reference_slug": null,
+      "revision": 625525,
+      "source_title": "Lava Hound/Lava Pup",
+      "source_url": "https://clashofclans.fandom.com/wiki/Lava_Hound/Lava_Pup?oldid=625525",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Ranged (Ground & Air)",
+        "Housing Space": 1,
+        "Movement Speed": 32,
+        "Preferred Target": "None",
+        "Range": "2 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 35,
+        "Damage per Second": 35,
+        "Hitpoints": 50
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Lava_Hound/Lava_Pup"
+    },
+    "log_launcher": {
+      "additional_stats": {},
+      "attack_interval_s": 3,
+      "attack_type": "Area Splash (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 690,
+      "data_sources": {
+        "domain": "movement_classification",
+        "range_tiles": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 230,
+      "group": "sieges",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 5800,
+      "hps": null,
+      "immune_to_spells": true,
+      "level": 6,
+      "mechanics": "",
+      "movement_speed": 5,
+      "preferred_target": "Walls (Damage x4)",
+      "range_tiles": 1,
+      "reference_slug": "log-launcher",
+      "revision": 626729,
+      "source_title": "Log Launcher",
+      "source_url": "https://clashofclans.fandom.com/wiki/Log_Launcher?oldid=626729",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "3s",
+        "Attack Type": "Area Splash (Ground Only)",
+        "HP Decay per Second": 156,
+        "Housing Space": 1,
+        "Movement Speed": 5,
+        "Preferred Target": "Walls (Damage x4)"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 690,
+        "Damage per Hit vs. Walls": 2760,
+        "Damage per Second": 230,
+        "Hitpoints": 5800,
+        "Level": 6,
+        "Lifetime": "37.17s",
+        "Point-Blank Damage": 3600
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Log_Launcher"
+    },
+    "meteor_golem": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Area Splash (Ground & Air)",
+      "damage_mode": "split_and_merge",
+      "damage_per_attack": 630,
+      "data_sources": {
+        "domain": "movement_classification",
+        "dps": "derived_hit_divided_by_interval"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 630.0,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 40,
+      "hp": 20000,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 4,
+      "mechanics": "Splits into two Meteormites that can rejoin; the health of the original determines their starting health.",
+      "movement_speed": 12,
+      "preferred_target": "None",
+      "range_tiles": 5,
+      "reference_slug": "meteor-golem",
+      "revision": 626831,
+      "source_title": "Meteor Golem",
+      "source_url": "https://clashofclans.fandom.com/wiki/Meteor_Golem?oldid=626831",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Area Splash (Ground & Air)",
+        "Housing Space": 40,
+        "Movement Speed": 12,
+        "Preferred Target": "None",
+        "Range": "5 tiles",
+        "Target Multiplier": "Walls (5x Damage)"
+      },
+      "wiki_level_stats": {
+        "Damage": 630,
+        "Hitpoints": 20000,
+        "Level": 4
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Meteor_Golem"
+    },
+    "meteormite": {
+      "additional_stats": {},
+      "attack_interval_s": 1.5,
+      "attack_type": "Single Target (Ground only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 375,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 250,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": 20,
+      "hp": 10000,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 4,
+      "mechanics": "",
+      "movement_speed": 16,
+      "preferred_target": "None",
+      "range_tiles": 0.8,
+      "reference_slug": null,
+      "revision": 626830,
+      "source_title": "Meteor Golem/Meteormite",
+      "source_url": "https://clashofclans.fandom.com/wiki/Meteor_Golem/Meteormite?oldid=626830",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.5s",
+        "Attack Type": "Single Target (Ground only)",
+        "Housing Space": 20,
+        "Movement Speed": 16,
+        "Preferred Target": "None",
+        "Range": "0.8 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 375,
+        "Damage per Second": 250,
+        "Hitpoints": 10000,
+        "Level": 4
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Meteor_Golem/Meteormite"
+    },
+    "mighty_yak": {
+      "additional_stats": {},
+      "attack_interval_s": 2.1,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 243.6,
+      "data_sources": {
+        "attack_interval_s": "derived_effective_from_hit_and_dps",
+        "domain": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 116,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 6300,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Wall Buster",
+      "movement_speed": 20,
+      "preferred_target": "Within 7 tiles of Hero",
+      "range_tiles": 1.2,
+      "reference_slug": "mighty-yak",
+      "revision": 625910,
+      "source_title": "Mighty Yak",
+      "source_url": "https://clashofclans.fandom.com/wiki/Mighty_Yak?oldid=625910",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Range": "1.2 tiles",
+        "Attack Speed": "Varies*",
+        "Attack Type": "Single Target",
+        "Movement Speed": 20,
+        "Preferred Target": "Within 7 tiles of Hero",
+        "Rage Damage Increase": "70%",
+        "Rage Duration": "8s",
+        "Rage Speed Increase": 16,
+        "Special Ability": "Wall Buster",
+        "Targets": "Ground"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 243.6,
+        "Damage per Second": 116,
+        "Damage vs. Walls": 4872,
+        "Hitpoints": 6300,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Mighty_Yak"
+    },
+    "miner": {
+      "additional_stats": {},
+      "attack_interval_s": 1.7,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 365.5,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 215,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 6,
+      "hp": 2350,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 13,
+      "mechanics": "",
+      "movement_speed": 32,
+      "preferred_target": "None",
+      "range_tiles": 0.5,
+      "reference_slug": "miner",
+      "revision": 626293,
+      "source_title": "Miner",
+      "source_url": "https://clashofclans.fandom.com/wiki/Miner?oldid=626293",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.7s",
+        "Attack Type": "Single Target",
+        "Housing Space": 6,
+        "Movement Speed": 32,
+        "Preferred Target": "None",
+        "Range": "0.5 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 365.5,
+        "Damage per Second": 215,
+        "Hitpoints": 2350,
+        "Level": 13
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Miner"
+    },
+    "minion": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Ranged (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 100,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 100,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 2,
+      "hp": 150,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "",
+      "movement_speed": 32,
+      "preferred_target": "None",
+      "range_tiles": 2.75,
+      "reference_slug": "minion",
+      "revision": 626708,
+      "source_title": "Minion",
+      "source_url": "https://clashofclans.fandom.com/wiki/Minion?oldid=626708",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Ranged (Ground & Air)",
+        "Housing Space": 2,
+        "Movement Speed": 32,
+        "Preferred Target": "None",
+        "Range": "2.75 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 100,
+        "Damage per Second": 100,
+        "Hitpoints": 150,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Minion"
+    },
+    "minion_prince": {
+      "additional_stats": {},
+      "attack_interval_s": 0.85,
+      "attack_type": "Ranged (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 663,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 780,
+      "group": "heroes",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 4660,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 100,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "Any",
+      "range_tiles": 3.5,
+      "reference_slug": "minion-prince",
+      "revision": 626492,
+      "source_title": "Minion Prince",
+      "source_url": "https://clashofclans.fandom.com/wiki/Minion_Prince?oldid=626492",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.85s",
+        "Attack Type": "Ranged (Ground & Air)",
+        "Movement Speed": 24,
+        "Preferred Target": "Any",
+        "Range": "3.5 tiles",
+        "Search Radius": "10 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 663,
+        "Damage per Second": 780,
+        "Hitpoints": 4660,
+        "Level": 100
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Minion_Prince"
+    },
+    "pekka": {
+      "additional_stats": {},
+      "attack_interval_s": 1.8,
+      "attack_type": "Melee Single Target (Ground)",
+      "damage_mode": "direct",
+      "damage_per_attack": 1980,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 1100,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 25,
+      "hp": 10000,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 14,
+      "mechanics": "",
+      "movement_speed": 16,
+      "preferred_target": "None",
+      "range_tiles": 0.8,
+      "reference_slug": "pekka",
+      "revision": 627020,
+      "source_title": "P.E.K.K.A",
+      "source_url": "https://clashofclans.fandom.com/wiki/P.E.K.K.A?oldid=627020",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.8s",
+        "Attack Type": "Melee Single Target (Ground)",
+        "Housing Space": 25,
+        "Movement Speed": 16,
+        "Preferred Target": "None",
+        "Range": "0.8 tiles",
+        "Transport": "Ground"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 1980,
+        "Damage per Second": 1100,
+        "Hitpoints": 10000,
+        "Level": 14
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/P.E.K.K.A"
+    },
+    "phoenix": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Area Splash",
+      "damage_mode": "direct",
+      "damage_per_attack": 250,
+      "data_sources": {
+        "domain": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 250,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 4200,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 10,
+      "mechanics": "Fiery Finale",
+      "movement_speed": 16,
+      "preferred_target": "Hero's Target",
+      "range_tiles": 2.5,
+      "reference_slug": "phoenix",
+      "revision": 626784,
+      "source_title": "Phoenix",
+      "source_url": "https://clashofclans.fandom.com/wiki/Phoenix?oldid=626784",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Area Splash",
+        "Movement Speed": 16,
+        "Preferred Target": "Hero's Target",
+        "Range": "2.5 tiles",
+        "Special Ability": "Fiery Finale",
+        "Targets": "Ground & Air"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 250,
+        "Damage per Second": 250,
+        "Hitpoints": 4200,
+        "Level": 10,
+        "Revive Duration": "8.5s"
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Phoenix"
+    },
+    "poison_lizard": {
+      "additional_stats": {},
+      "attack_interval_s": 0.35,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 117.25,
+      "data_sources": {
+        "domain": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 335,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 2300,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Bad Breath",
+      "movement_speed": 36,
+      "preferred_target": "Heroes and Troops",
+      "range_tiles": 4.5,
+      "reference_slug": "poison-lizard",
+      "revision": 626770,
+      "source_title": "Poison Lizard",
+      "source_url": "https://clashofclans.fandom.com/wiki/Poison_Lizard?oldid=626770",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.35s",
+        "Attack Type": "Single Target",
+        "Movement Speed": 36,
+        "Preferred Target": "Heroes and Troops",
+        "Range": "4.5 tiles",
+        "Special Ability": "Bad Breath",
+        "Targets": "Ground & Air"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 117.25,
+        "Damage per Second": 335,
+        "Hitpoints": 2300,
+        "Level": 15,
+        "Poison Attack Rate Decrease": "55%",
+        "Poison Max Damage per Second": 140,
+        "Poison Speed Decrease": "42%"
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Poison_Lizard"
+    },
+    "rocket_balloon": {
+      "additional_stats": {},
+      "attack_interval_s": 3,
+      "attack_type": "Area Splash",
+      "damage_mode": "direct",
+      "damage_per_attack": 1050,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 350,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 8,
+      "hp": 1500,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 14,
+      "mechanics": "Boosters",
+      "movement_speed": 12,
+      "preferred_target": "Defenses",
+      "range_tiles": 0.5,
+      "reference_slug": "rocket-balloon",
+      "revision": 626660,
+      "source_title": "Rocket Balloon/Home Village",
+      "source_url": "https://clashofclans.fandom.com/wiki/Rocket_Balloon/Home_Village?oldid=626660",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "3s",
+        "Attack Type": "Area Splash",
+        "Boosters Movement Speed Increase": 52,
+        "Death Damage Radius": "1.2 tiles",
+        "Housing Space": 8,
+        "Movement Speed": 12,
+        "Preferred Target": "Defenses",
+        "Range": "0.5 tiles",
+        "Special Ability": "Boosters"
+      },
+      "wiki_level_stats": {
+        "Damage Upon Death": 790,
+        "Damage per Attack": 1050,
+        "Damage per Second": 350,
+        "Hitpoints": 1500,
+        "Level": 14
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Rocket_Balloon/Home_Village"
+    },
+    "root_rider": {
+      "additional_stats": {},
+      "attack_interval_s": 2.2,
+      "attack_type": "Single Target (Ground only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 297,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 135,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 20,
+      "hp": 6900,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 5,
+      "mechanics": "",
+      "movement_speed": 12,
+      "preferred_target": "Defenses",
+      "range_tiles": 1,
+      "reference_slug": "root-rider",
+      "revision": 626327,
+      "source_title": "Root Rider",
+      "source_url": "https://clashofclans.fandom.com/wiki/Root_Rider?oldid=626327",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2.2s",
+        "Attack Speed vs. Walls": "0.4s",
+        "Attack Type": "Single Target (Ground only)",
+        "Housing Space": 20,
+        "Movement Speed": 12,
+        "Preferred Target": "Defenses",
+        "Range": "1 tile"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 297,
+        "Damage per Second": 135,
+        "Hitpoints": 6900,
+        "Level": 5,
+        "Wall Damage per Hit": 4000,
+        "Wall Damage per Second": 10000
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Root_Rider"
+    },
+    "royal_champion": {
+      "additional_stats": {},
+      "attack_interval_s": 1.2,
+      "attack_type": "Ranged (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 708,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 590,
+      "group": "heroes",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 4428,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 60,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "Defenses",
+      "range_tiles": 3,
+      "reference_slug": "royal-champion",
+      "revision": 626494,
+      "source_title": "Royal Champion",
+      "source_url": "https://clashofclans.fandom.com/wiki/Royal_Champion?oldid=626494",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1.2s",
+        "Attack Type": "Ranged (Ground & Air)",
+        "Movement Speed": 24,
+        "Preferred Target": "Defenses",
+        "Range": "3 tiles",
+        "Search Radius": "9 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 708,
+        "Damage per Second": 590,
+        "Hitpoints": 4428,
+        "Level": 60
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Royal_Champion"
+    },
+    "ruin_knight": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 360,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "wiki_description"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 360,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": 18,
+      "hp": 4100,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 5,
+      "mechanics": "",
+      "movement_speed": 14,
+      "preferred_target": "None",
+      "range_tiles": 0.6,
+      "reference_slug": null,
+      "revision": 626711,
+      "source_title": "Ruin Witch/Ruin Knight",
+      "source_url": "https://clashofclans.fandom.com/wiki/Ruin_Witch/Ruin_Knight?oldid=626711",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Single Target",
+        "Damage Multiplier": "Walls (Damage x3)",
+        "Housing Space": 18,
+        "Movement Speed": 14,
+        "Preferred Target": "None",
+        "Range": "0.6 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 360,
+        "Damage per Second": 360,
+        "Damage vs Walls": 1080,
+        "Hitpoints": 4100,
+        "Level": 5
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Ruin_Witch/Ruin_Knight"
+    },
+    "ruin_witch": {
+      "additional_stats": {},
+      "attack_interval_s": null,
+      "attack_type": null,
+      "damage_mode": "summoner_on_offense",
+      "damage_per_attack": null,
+      "data_sources": {
+        "domain": "movement_classification",
+        "dps": "wiki_offense_footnote",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 0,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 26,
+      "hp": 3300,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 5,
+      "mechanics": "No offensive vacuum attack; direct attack values in the table apply only while defending. Raises Ruin Knights from rubble.",
+      "movement_speed": 12,
+      "preferred_target": "Rubble",
+      "range_tiles": 0.8,
+      "reference_slug": "ruin-witch",
+      "revision": 626854,
+      "source_title": "Ruin Witch",
+      "source_url": "https://clashofclans.fandom.com/wiki/Ruin_Witch?oldid=626854",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Housing Space": 26,
+        "Movement Speed": 12,
+        "Preferred Target": "Rubble",
+        "Range": "0.8 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 58,
+        "Damage per Second": 29,
+        "Hitpoints": 3300,
+        "Level": 5,
+        "Maximum Ruin Knights Summoned": 10,
+        "Ruin Knight Level": 5
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Ruin_Witch"
+    },
+    "siege_barracks": {
+      "additional_stats": {},
+      "attack_interval_s": null,
+      "attack_type": null,
+      "damage_mode": "stationary_summoner",
+      "damage_per_attack": null,
+      "data_sources": {
+        "domain": "movement_classification",
+        "dps": "non_attacking_role",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 0,
+      "group": "sieges",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 5100,
+      "hps": null,
+      "immune_to_spells": true,
+      "level": 6,
+      "mechanics": "Spawns P.E.K.K.As and Wizards before releasing the Clan Castle payload.",
+      "movement_speed": 0,
+      "preferred_target": null,
+      "range_tiles": null,
+      "reference_slug": "siege-barracks",
+      "revision": 626728,
+      "source_title": "Siege Barracks",
+      "source_url": "https://clashofclans.fandom.com/wiki/Siege_Barracks?oldid=626728",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Housing Space": 1,
+        "Lifetime": "30s",
+        "Movement Speed": "0 (Cannot move)"
+      },
+      "wiki_level_stats": {
+        "Hitpoints": 5100,
+        "Level": 6,
+        "Troops Spawned / P.E.K.K.As": 2,
+        "Troops Spawned / Wizards": 12
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Siege_Barracks"
+    },
+    "skeleton": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 30,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 30,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 45,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 2,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "None",
+      "range_tiles": 0.4,
+      "reference_slug": null,
+      "revision": 624632,
+      "source_title": "Witch/Skeleton",
+      "source_url": "https://clashofclans.fandom.com/wiki/Witch/Skeleton?oldid=624632",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Melee (Ground Only)",
+        "Movement Speed": 24,
+        "Preferred Target": "None",
+        "Range": "0.4 tiles",
+        "Spring Weight": 1
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 30,
+        "Damage per Second": 30,
+        "Hitpoints": 45,
+        "Level": 2
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Witch/Skeleton"
+    },
+    "sky_wagon": {
+      "additional_stats": {
+        "barrel_payload": {
+          "Level": 4,
+          "Troop Levels / Baby Dragon": 11,
+          "Troop Levels / Balloon": 12,
+          "Troop Levels / Minions": 13,
+          "Troops Spawned / Baby Dragon": 1,
+          "Troops Spawned / Balloon": 1,
+          "Troops Spawned / Minions": 4
+        }
+      },
+      "attack_interval_s": 8,
+      "attack_type": null,
+      "damage_mode": "barrel_carrier",
+      "damage_per_attack": 32,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 4,
+      "group": "sieges",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 4200,
+      "hps": null,
+      "immune_to_spells": true,
+      "level": 4,
+      "mechanics": "Drops preset troop barrels and later releases the Clan Castle payload; small hidden damage is not the payload DPS.",
+      "movement_speed": 16,
+      "preferred_target": null,
+      "range_tiles": 5.5,
+      "reference_slug": "sky-wagon",
+      "revision": 626730,
+      "source_title": "Sky Wagon",
+      "source_url": "https://clashofclans.fandom.com/wiki/Sky_Wagon?oldid=626730",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "8s",
+        "Housing Space": 1,
+        "Movement Speed": 16,
+        "Range": "5.5 tiles"
+      },
+      "wiki_level_stats": {
+        "Barrel Count": 5,
+        "Damage per Hit": 32,
+        "Damage per Second": 4,
+        "Hitpoints": 4200,
+        "Level": 4
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Sky_Wagon"
+    },
+    "sneaky_goblin": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 200,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 200,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 3,
+      "hp": 410,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 11,
+      "mechanics": "Cloak",
+      "movement_speed": 32,
+      "preferred_target": "Resources (Damage x2)",
+      "range_tiles": 0.4,
+      "reference_slug": "sneaky-goblin",
+      "revision": 626274,
+      "source_title": "Sneaky Goblin",
+      "source_url": "https://clashofclans.fandom.com/wiki/Sneaky_Goblin?oldid=626274",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 3,
+        "Movement Speed": 32,
+        "Preferred Target": "Resources (Damage x2)",
+        "Range": "0.4 tiles",
+        "Special Ability": "Cloak"
+      },
+      "wiki_level_stats": {
+        "DPS on Resource Buildings": 400,
+        "Damage per Attack": 200,
+        "Damage per Second": 200,
+        "Hitpoints": 410,
+        "Level": 11
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Sneaky_Goblin"
+    },
+    "sneezy": {
+      "additional_stats": {},
+      "attack_interval_s": 0.8,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 360,
+      "data_sources": {
+        "domain": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 450,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 4650,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 10,
+      "mechanics": "ACHOO!",
+      "movement_speed": 24,
+      "preferred_target": "Defenses",
+      "range_tiles": 5.5,
+      "reference_slug": "sneezy",
+      "revision": 626771,
+      "source_title": "Sneezy",
+      "source_url": "https://clashofclans.fandom.com/wiki/Sneezy?oldid=626771",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.8s",
+        "Attack Type": "Single Target",
+        "Maximum Boogers Summoned": 2,
+        "Movement Speed": 24,
+        "Preferred Target": "Defenses",
+        "Rage Damage Increase": "1%",
+        "Rage Duration": "300s",
+        "Range": "5.5 or 1.5 tiles",
+        "Special Ability": "ACHOO!",
+        "Targets": "Ground & Air"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 360,
+        "Damage per Second": 450,
+        "Hitpoints": 4650,
+        "Level": 10
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Sneezy"
+    },
+    "spirit_fox": {
+      "additional_stats": {},
+      "attack_interval_s": 1.6,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 288,
+      "data_sources": {
+        "domain": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 180,
+      "group": "pets",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 2800,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 10,
+      "mechanics": "Spirit Walk",
+      "movement_speed": 24,
+      "preferred_target": "Within 4.5 tiles of Hero",
+      "range_tiles": 2.5,
+      "reference_slug": "spirit-fox",
+      "revision": 626772,
+      "source_title": "Spirit Fox",
+      "source_url": "https://clashofclans.fandom.com/wiki/Spirit_Fox?oldid=626772",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.6s",
+        "Attack Type": "Single Target",
+        "Movement Speed": 24,
+        "Preferred Target": "Within 4.5 tiles of Hero",
+        "Range": "2.5 tiles",
+        "Special Ability": "Spirit Walk",
+        "Targets": "Ground"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 288,
+        "Damage per Second": 180,
+        "Hitpoints": 2800,
+        "Invisibility Duration": "4s",
+        "Level": 10
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Spirit_Fox"
+    },
+    "stone_slammer": {
+      "additional_stats": {},
+      "attack_interval_s": 2.5,
+      "attack_type": "Area Splash 1 and 3 tile Radius (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 2050,
+      "data_sources": {
+        "domain": "movement_classification",
+        "housing": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 820,
+      "group": "sieges",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 7200,
+      "hps": null,
+      "immune_to_spells": true,
+      "level": 6,
+      "mechanics": "Primary and secondary hitboxes have different damage; the wiki marks the secondary values uncertain.",
+      "movement_speed": 16,
+      "preferred_target": "Defenses",
+      "range_tiles": null,
+      "reference_slug": "stone-slammer",
+      "revision": 626731,
+      "source_title": "Stone Slammer",
+      "source_url": "https://clashofclans.fandom.com/wiki/Stone_Slammer?oldid=626731",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2.5s",
+        "Attack Type": "Area Splash 1 and 3 tile Radius (Ground Only)",
+        "Movement Speed": 16,
+        "Preferred Target": "Defenses"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit / Hitbox 1": 2050,
+        "Damage per Hit / Hitbox 2": "350?-700?",
+        "Damage per Second": 820,
+        "Damage when Destroyed": 500,
+        "Hitpoints": 7200,
+        "Level": 6
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Stone_Slammer"
+    },
+    "super_archer": {
+      "additional_stats": {},
+      "attack_interval_s": 1.5,
+      "attack_type": "Ranged (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 261,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 174,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 12,
+      "hp": 765,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Sharp Shot",
+      "movement_speed": 24,
+      "preferred_target": "None",
+      "range_tiles": 6,
+      "reference_slug": "super-archer",
+      "revision": 626658,
+      "source_title": "Super Archer",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Archer?oldid=626658",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1.5s",
+        "Attack Type": "Ranged (Ground & Air)",
+        "Housing Space": 12,
+        "Movement Speed": 24,
+        "Preferred Target": "None",
+        "Range": "6 (Target) 12 (Projectile)",
+        "Special Ability": "Sharp Shot"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 261,
+        "Damage per Second": 174,
+        "Hitpoints": 765,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Archer"
+    },
+    "super_barbarian": {
+      "additional_stats": {},
+      "attack_interval_s": 0.8,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 232,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 290,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 5,
+      "hp": 1550,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 14,
+      "mechanics": "Rage",
+      "movement_speed": 20,
+      "preferred_target": "None",
+      "range_tiles": 0.6,
+      "reference_slug": "super-barbarian",
+      "revision": 626661,
+      "source_title": "Super Barbarian/Home Village",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Barbarian/Home_Village?oldid=626661",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "0.8s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 5,
+        "Movement Speed": 20,
+        "Preferred Target": "None",
+        "Rage Damage Increase": "70%",
+        "Rage Movement Speed Increase": 16,
+        "Range": "0.6 tiles",
+        "Special Ability": "Rage"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 232,
+        "Damage per Second": 290,
+        "Hitpoints": 1550,
+        "Level": 14
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Barbarian/Home_Village"
+    },
+    "super_bowler": {
+      "additional_stats": {},
+      "attack_interval_s": 2.2,
+      "attack_type": "Area Splash 0.6 Tile Radius (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 726,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 330,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 30,
+      "hp": 4000,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 11,
+      "mechanics": "Triple Strike",
+      "movement_speed": 14,
+      "preferred_target": "None",
+      "range_tiles": 3,
+      "reference_slug": "super-bowler",
+      "revision": 626663,
+      "source_title": "Super Bowler",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Bowler?oldid=626663",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2.2s",
+        "Attack Type": "Area Splash 0.6 Tile Radius (Ground Only)",
+        "Housing Space": 30,
+        "Movement Speed": 14,
+        "Preferred Target": "None",
+        "Range": "3 tiles from first target",
+        "Special Ability": "Triple Strike"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 726,
+        "Damage per Second": 330,
+        "Hitpoints": 4000,
+        "Level": 11
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Bowler"
+    },
+    "super_dragon": {
+      "additional_stats": {},
+      "attack_interval_s": null,
+      "attack_type": "Area Splash",
+      "damage_mode": "burst",
+      "damage_per_attack": 199.63,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 556,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 40,
+      "hp": 8800,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 14,
+      "mechanics": "Individual shots form a burst; time between bursts is not the per-shot interval.",
+      "movement_speed": 14,
+      "preferred_target": "Any",
+      "range_tiles": 3,
+      "reference_slug": "super-dragon",
+      "revision": 626665,
+      "source_title": "Super Dragon/Home Village",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Dragon/Home_Village?oldid=626665",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Type": "Area Splash",
+        "Housing Space": 40,
+        "Movement Speed": 14,
+        "Preferred Target": "Any",
+        "Range": "3 tiles",
+        "Shots per Burst": 10,
+        "Special Ability": "Roast",
+        "Time Between Bursts": "1.8s",
+        "Time Between Shots": "0.192s"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 199.63,
+        "Damage per Second": 556,
+        "Hitpoints": 8800,
+        "Level": 14
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Dragon/Home_Village"
+    },
+    "super_giant": {
+      "additional_stats": {},
+      "attack_interval_s": 2,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 470,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 235,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 10,
+      "hp": 6300,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Wall Buster",
+      "movement_speed": 12,
+      "preferred_target": "Defenses",
+      "range_tiles": 1,
+      "reference_slug": "super-giant",
+      "revision": 626273,
+      "source_title": "Super Giant/Home Village",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Giant/Home_Village?oldid=626273",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "2s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 10,
+        "Movement Speed": 12,
+        "Preferred Target": "Defenses",
+        "Range": "1 tile",
+        "Special Ability": "Wall Buster"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 470,
+        "Damage per Second": 235,
+        "Damage vs Walls": 2350,
+        "Hitpoints": 6300,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Giant/Home_Village"
+    },
+    "super_hog": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Single Target (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 90,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 90,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 1300,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 16,
+      "mechanics": "",
+      "movement_speed": 32,
+      "preferred_target": "Defenses",
+      "range_tiles": 0.6,
+      "reference_slug": null,
+      "revision": 626683,
+      "source_title": "Super Hog Rider/Super Hog",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Hog_Rider/Super_Hog?oldid=626683",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Single Target (Ground Only)",
+        "Movement Speed": 32,
+        "Preferred Target": "Defenses",
+        "Range": "0.6 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 90,
+        "Damage per Second": 90,
+        "Hitpoints": 1300,
+        "Level": 16
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Hog_Rider/Super_Hog"
+    },
+    "super_hog_rider": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Single Target (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 330,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 330,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 12,
+      "hp": 2750,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 16,
+      "mechanics": "On offense the rider and hog separate on death. Defending Super Hog Riders do not split.",
+      "movement_speed": 24,
+      "preferred_target": "Defenses",
+      "range_tiles": 0.6,
+      "reference_slug": "super-hog-rider",
+      "revision": 626682,
+      "source_title": "Super Hog Rider",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Hog_Rider?oldid=626682",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Single Target (Ground Only)",
+        "Housing Space": 12,
+        "Movement Speed": 24,
+        "Preferred Target": "Defenses",
+        "Range": "0.6 tiles",
+        "Special Ability": "Divide and Conquer"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 330,
+        "Damage per Second": 330,
+        "Hitpoints": 2750,
+        "Level": 16
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Hog_Rider"
+    },
+    "super_miner": {
+      "additional_stats": {},
+      "attack_interval_s": 0.25,
+      "attack_type": "Single Target",
+      "damage_mode": "ramp",
+      "damage_per_attack": 71.25,
+      "data_sources": {
+        "damage_per_attack": "derived_from_rounded_initial_dps",
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 285,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 24,
+      "hp": 5600,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 13,
+      "mechanics": "Remaining on one target increases damage in stages; bomb damage is separate.",
+      "movement_speed": 32,
+      "preferred_target": "None",
+      "range_tiles": 0.6,
+      "reference_slug": "super-miner",
+      "revision": 626706,
+      "source_title": "Super Miner/Home Village",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Miner/Home_Village?oldid=626706",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "0.25s",
+        "Attack Type": "Single Target",
+        "Housing Space": 24,
+        "Movement Speed": 32,
+        "Preferred Target": "None",
+        "Range": "0.6 tiles",
+        "Special Ability": "Last Blast"
+      },
+      "wiki_level_stats": {
+        "Damage per Second / After 1.5s": 545,
+        "Damage per Second / After 3s": 785,
+        "Damage per Second / Initial": 285,
+        "Damage when Destroyed": 2600,
+        "Hitpoints": 5600,
+        "Level": 13
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Miner/Home_Village"
+    },
+    "super_minion": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Single Target",
+      "damage_mode": "direct",
+      "damage_per_attack": 415,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "air",
+      "domain_options": [
+        "air"
+      ],
+      "dps": 415,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 12,
+      "hp": 2500,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Long Shot",
+      "movement_speed": 16,
+      "preferred_target": "None",
+      "range_tiles": 4,
+      "reference_slug": "super-minion",
+      "revision": 626709,
+      "source_title": "Super Minion",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Minion?oldid=626709",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Single Target",
+        "Housing Space": 12,
+        "Movement Speed": 16,
+        "Preferred Target": "None",
+        "Range": "4 tiles (Normal) 10.25 tiles (Long Shot)",
+        "Special Ability": "Long Shot"
+      },
+      "wiki_level_stats": {
+        "Damage per Second": 415,
+        "Damage per Shot": 415,
+        "Hitpoints": 2500,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Minion"
+    },
+    "super_rider": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Single Target (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 330,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 330,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": null,
+      "hp": 1000,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 16,
+      "mechanics": "",
+      "movement_speed": 16,
+      "preferred_target": "Any",
+      "range_tiles": 0.4,
+      "reference_slug": null,
+      "revision": 626685,
+      "source_title": "Super Hog Rider/Super Rider",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Hog_Rider/Super_Rider?oldid=626685",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Single Target (Ground Only)",
+        "Movement Speed": 16,
+        "Preferred Target": "Any",
+        "Range": "0.4 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 330,
+        "Damage per Second": 330,
+        "Damage vs. Walls": 660,
+        "Hitpoints": 1000,
+        "Level": 16
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Hog_Rider/Super_Rider"
+    },
+    "super_valkyrie": {
+      "additional_stats": {},
+      "attack_interval_s": 1.1,
+      "attack_type": "Area Splash (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 478.5,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 435,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 20,
+      "hp": 5100,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 13,
+      "mechanics": "Farewell Gift",
+      "movement_speed": 24,
+      "preferred_target": "None",
+      "range_tiles": 0.6,
+      "reference_slug": "super-valkyrie",
+      "revision": 626713,
+      "source_title": "Super Valkyrie",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Valkyrie?oldid=626713",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.1s",
+        "Attack Type": "Area Splash (Ground Only)",
+        "Housing Space": 20,
+        "Movement Speed": 24,
+        "Preferred Target": "None",
+        "Range": "0.6 tiles",
+        "Special Ability": "Farewell Gift"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 478.5,
+        "Damage per Second": 435,
+        "Hitpoints": 5100,
+        "Level": 13
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Valkyrie"
+    },
+    "super_wall_breaker": {
+      "additional_stats": {},
+      "attack_interval_s": null,
+      "attack_type": "Melee (Ground Only) Splash (1.6 tiles)",
+      "damage_mode": "suicide",
+      "damage_per_attack": 180,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": null,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 8,
+      "hp": 600,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Mega Bomb",
+      "movement_speed": 28,
+      "preferred_target": "Walls (Damage x40)",
+      "range_tiles": 0.6,
+      "reference_slug": "super-wall-breaker",
+      "revision": 626715,
+      "source_title": "Super Wall Breaker",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Wall_Breaker?oldid=626715",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Type": "Melee (Ground Only) Splash (1.6 tiles)",
+        "Housing Space": 8,
+        "Movement Speed": 28,
+        "Preferred Target": "Walls (Damage x40)",
+        "Range": "0.6 tiles",
+        "Special Ability": "Mega Bomb"
+      },
+      "wiki_level_stats": {
+        "Damage": 180,
+        "Damage to Walls": 7200,
+        "Damage when destroyed": 438,
+        "Damage when destroyed to Walls": 17520,
+        "Hitpoints": 600,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Wall_Breaker"
+    },
+    "super_witch": {
+      "additional_stats": {},
+      "attack_interval_s": 0.7,
+      "attack_type": "Area Splash",
+      "damage_mode": "direct",
+      "damage_per_attack": 357,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 510,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 40,
+      "hp": 4450,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 9,
+      "mechanics": "Summons Big Boy as a separate unit.",
+      "movement_speed": 12,
+      "preferred_target": "None",
+      "range_tiles": 4,
+      "reference_slug": "super-witch",
+      "revision": 626717,
+      "source_title": "Super Witch",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Witch?oldid=626717",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.7s",
+        "Attack Type": "Area Splash",
+        "Housing Space": 40,
+        "Movement Speed": 12,
+        "Preferred Target": "None",
+        "Range": "4 tiles",
+        "Special Ability": "Big Boy"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 357,
+        "Damage per Second": 510,
+        "Hitpoints": 4450,
+        "Level": 9
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Witch"
+    },
+    "super_wizard": {
+      "additional_stats": {},
+      "attack_interval_s": 2,
+      "attack_type": "Single Target",
+      "damage_mode": "chain",
+      "damage_per_attack": 730,
+      "data_sources": {
+        "domain": "movement_classification",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 365,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 10,
+      "hp": 980,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Chain Magic",
+      "movement_speed": 20,
+      "preferred_target": "None",
+      "range_tiles": 3,
+      "reference_slug": "super-wizard",
+      "revision": 626718,
+      "source_title": "Super Wizard/Home Village",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Wizard/Home_Village?oldid=626718",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "2s",
+        "Attack Type": "Single Target",
+        "Chain Damage Decay": "60%",
+        "Chain Distance": "3 tiles",
+        "Housing Space": 10,
+        "Movement Speed": 20,
+        "Preferred Target": "None",
+        "Range": "3 tiles",
+        "Special Ability": "Chain Magic"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit (Primary)": 730,
+        "Damage per Hit (Secondary)": 292,
+        "Damage per Second": 365,
+        "Hitpoints": 980,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Wizard/Home_Village"
+    },
+    "super_yeti": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 560,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 560,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 35,
+      "hp": 7600,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 9,
+      "mechanics": "Releases Electromites as it takes damage.",
+      "movement_speed": 12,
+      "preferred_target": "Any",
+      "range_tiles": 0.8,
+      "reference_slug": "super-yeti",
+      "revision": 626724,
+      "source_title": "Super Yeti",
+      "source_url": "https://clashofclans.fandom.com/wiki/Super_Yeti?oldid=626724",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 35,
+        "Movement Speed": 12,
+        "Preferred Target": "Any",
+        "Range": "0.8 tiles",
+        "Special Ability": "Shock and Awe"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 560,
+        "Damage per Second": 560,
+        "Electromites spawned": 14,
+        "Hitpoints": 7600,
+        "Level": 9
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Super_Yeti"
+    },
+    "thrower": {
+      "additional_stats": {},
+      "attack_interval_s": 2.5,
+      "attack_type": "Single Target (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 600,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 240,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 16,
+      "hp": 2800,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 5,
+      "mechanics": "",
+      "movement_speed": 16,
+      "preferred_target": "None",
+      "range_tiles": 6,
+      "reference_slug": "thrower",
+      "revision": 626417,
+      "source_title": "Thrower",
+      "source_url": "https://clashofclans.fandom.com/wiki/Thrower?oldid=626417",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "2.5s",
+        "Attack Type": "Single Target (Ground & Air)",
+        "Housing Space": 16,
+        "Movement Speed": 16,
+        "Preferred Target": "None",
+        "Range": "6 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 600,
+        "Damage per Second": 240,
+        "Hitpoints": 2800,
+        "Level": 5
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Thrower"
+    },
+    "troop_launcher": {
+      "additional_stats": {},
+      "attack_interval_s": 6,
+      "attack_type": "Heal Splash; 1 Tiles (Ground Only)",
+      "damage_mode": "stationary_troop_launcher",
+      "damage_per_attack": null,
+      "data_sources": {
+        "domain": "movement_classification",
+        "dps": "non_attacking_role"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 0,
+      "group": "sieges",
+      "heal_per_attack": 6,
+      "housing": 1,
+      "hp": 2600,
+      "hps": 1,
+      "immune_to_spells": true,
+      "level": 4,
+      "mechanics": "Fires barrels containing troops. Its hidden healing stat is separate from troop damage.",
+      "movement_speed": 0,
+      "preferred_target": null,
+      "range_tiles": null,
+      "reference_slug": "troop-launcher",
+      "revision": 626020,
+      "source_title": "Troop Launcher",
+      "source_url": "https://clashofclans.fandom.com/wiki/Troop_Launcher?oldid=626020",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "6s",
+        "Attack Type": "Heal Splash; 1 Tiles (Ground Only)",
+        "Healing per Hit": 6,
+        "Healing per Second": 1,
+        "Housing Space": 1,
+        "Movement Speed": "0 (Cannot move)"
+      },
+      "wiki_level_stats": {
+        "Barrel Count": 7,
+        "Hitpoints": 2600,
+        "Level": 4,
+        "Lifetime": "104s",
+        "Troop Level": 12,
+        "Troops Spawned / Archers": 4,
+        "Troops Spawned / Barbarians": 2,
+        "Troops Spawned / Giants": 1,
+        "Troops Spawned / Wall Breakers": 2
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Troop_Launcher"
+    },
+    "unicorn": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Single Target",
+      "damage_mode": "heal",
+      "damage_per_attack": null,
+      "data_sources": {
+        "domain": "pinned_game_data",
+        "dps": "non_attacking_role"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 0,
+      "group": "pets",
+      "heal_per_attack": 75,
+      "housing": null,
+      "hp": 2325,
+      "hps": 75,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "Personal Healer",
+      "movement_speed": 16,
+      "preferred_target": "Hero",
+      "range_tiles": 2.5,
+      "reference_slug": "unicorn",
+      "revision": 626773,
+      "source_title": "Unicorn",
+      "source_url": "https://clashofclans.fandom.com/wiki/Unicorn?oldid=626773",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Effect Type": "Single Target",
+        "Healing Range": "2.5 tiles",
+        "Healing Speed": "1s",
+        "Healing Targets": "Ground and Air",
+        "Movement Speed": 16,
+        "Preferred Healing Target": "Hero",
+        "Special Ability": "Personal Healer"
+      },
+      "wiki_level_stats": {
+        "Healing per Pulse": 75,
+        "Healing per Second": 75,
+        "Hitpoints": 2325,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Unicorn"
+    },
+    "valkyrie": {
+      "additional_stats": {},
+      "attack_interval_s": 1.8,
+      "attack_type": "Area Splash 1 Tile Radius (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 489.6,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 272,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 8,
+      "hp": 3400,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 13,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "None",
+      "range_tiles": 0.5,
+      "reference_slug": "valkyrie",
+      "revision": 626712,
+      "source_title": "Valkyrie",
+      "source_url": "https://clashofclans.fandom.com/wiki/Valkyrie?oldid=626712",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.8s",
+        "Attack Type": "Area Splash 1 Tile Radius (Ground Only)",
+        "Housing Space": 8,
+        "Movement Speed": 24,
+        "Preferred Target": "None",
+        "Range": "0.5 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 489.6,
+        "Damage per Second": 272,
+        "Hitpoints": 3400,
+        "Level": 13
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Valkyrie"
+    },
+    "wall_breaker": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Area Splash (Ground Only)",
+      "damage_mode": "suicide",
+      "damage_per_attack": 134,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": null,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 2,
+      "hp": 180,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "Walls (Damage x40)",
+      "range_tiles": 1,
+      "reference_slug": "wall-breaker",
+      "revision": 626721,
+      "source_title": "Wall Breaker",
+      "source_url": "https://clashofclans.fandom.com/wiki/Wall_Breaker?oldid=626721",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Area Splash (Ground Only)",
+        "Damage Radius": "2 tiles",
+        "Housing Space": 2,
+        "Movement Speed": 24,
+        "Preferred Target": "Walls (Damage x40)",
+        "Range": "1 tile"
+      },
+      "wiki_level_stats": {
+        "Damage": 134,
+        "Damage vs. Walls": 5360,
+        "Damage when destroyed": 84,
+        "Damage when destroyed vs. Walls": 3360,
+        "Hitpoints": 180,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Wall_Breaker"
+    },
+    "wall_wrecker": {
+      "additional_stats": {},
+      "attack_interval_s": 1.3,
+      "attack_type": "Area Splash",
+      "damage_mode": "direct",
+      "damage_per_attack": 871,
+      "data_sources": {
+        "domain": "movement_classification",
+        "range_tiles": "pinned_game_data",
+        "target_domains": "pinned_game_data"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 670,
+      "group": "sieges",
+      "heal_per_attack": null,
+      "housing": 1,
+      "hp": 10000,
+      "hps": null,
+      "immune_to_spells": true,
+      "level": 6,
+      "mechanics": "",
+      "movement_speed": 12,
+      "preferred_target": "Walls (Damage x10)",
+      "range_tiles": 1.5,
+      "reference_slug": "wall-wrecker",
+      "revision": 626732,
+      "source_title": "Wall Wrecker",
+      "source_url": "https://clashofclans.fandom.com/wiki/Wall_Wrecker?oldid=626732",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1.3s",
+        "Attack Type": "Area Splash",
+        "Housing Space": 1,
+        "Movement Speed": 12,
+        "Preferred Target": "Walls (Damage x10)"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 871,
+        "Damage per Second": 670,
+        "Damage vs. Walls": 8710,
+        "Hitpoints": 10000,
+        "Level": 6
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Wall_Wrecker"
+    },
+    "witch": {
+      "additional_stats": {},
+      "attack_interval_s": 0.7,
+      "attack_type": "Area Splash 0.3 Tile Radius (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 210,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 300,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 12,
+      "hp": 750,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 9,
+      "mechanics": "Summons Skeletons; direct attack and summoned damage are separate.",
+      "movement_speed": 12,
+      "preferred_target": "None",
+      "range_tiles": 4,
+      "reference_slug": "witch",
+      "revision": 626716,
+      "source_title": "Witch",
+      "source_url": "https://clashofclans.fandom.com/wiki/Witch?oldid=626716",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "0.7s",
+        "Attack Type": "Area Splash 0.3 Tile Radius (Ground & Air)",
+        "Housing Space": 12,
+        "Movement Speed": 12,
+        "Preferred Target": "None",
+        "Range": "4 tiles",
+        "Summon Cooldown": "7s"
+      },
+      "wiki_level_stats": {
+        "Damage per Hit": 210,
+        "Damage per Second": 300,
+        "Hitpoints": 750,
+        "Level": 9,
+        "Maximum Skeletons Summoned": 16,
+        "Skeleton Level": 2,
+        "Skeletons per Summon": 5
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Witch"
+    },
+    "wizard": {
+      "additional_stats": {},
+      "attack_interval_s": 1.5,
+      "attack_type": "Area Splash 0.3 Tile Radius (Ground & Air)",
+      "damage_mode": "direct",
+      "damage_per_attack": 495,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 330,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 4,
+      "hp": 350,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 15,
+      "mechanics": "",
+      "movement_speed": 16,
+      "preferred_target": "None",
+      "range_tiles": 3,
+      "reference_slug": "wizard",
+      "revision": 626287,
+      "source_title": "Wizard",
+      "source_url": "https://clashofclans.fandom.com/wiki/Wizard?oldid=626287",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Speed": "1.5s",
+        "Attack Type": "Area Splash 0.3 Tile Radius (Ground & Air)",
+        "Housing Space": 4,
+        "Movement Speed": 16,
+        "Preferred Target": "None",
+        "Range": "3 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 495,
+        "Damage per Second": 330,
+        "Hitpoints": 350,
+        "Level": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Wizard"
+    },
+    "yeti": {
+      "additional_stats": {},
+      "attack_interval_s": 1,
+      "attack_type": "Melee (Ground Only)",
+      "damage_mode": "direct",
+      "damage_per_attack": 410,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": 410,
+      "group": "troops",
+      "heal_per_attack": null,
+      "housing": 18,
+      "hp": 5300,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 9,
+      "mechanics": "Releases Yetimites as it takes damage.",
+      "movement_speed": 12,
+      "preferred_target": "Any",
+      "range_tiles": 0.8,
+      "reference_slug": "yeti",
+      "revision": 627022,
+      "source_title": "Yeti",
+      "source_url": "https://clashofclans.fandom.com/wiki/Yeti?oldid=627022",
+      "target_domains": [
+        "ground"
+      ],
+      "targets": "ground",
+      "wiki_constants": {
+        "Attack Speed": "1s",
+        "Attack Type": "Melee (Ground Only)",
+        "Housing Space": 18,
+        "Movement Speed": 12,
+        "Preferred Target": "Any",
+        "Range": "0.8 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage per Attack": 410,
+        "Damage per Second": 410,
+        "Hitpoints": 5300,
+        "Level": 9,
+        "Yetimites spawned": 15
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Yeti"
+    },
+    "yetimite": {
+      "additional_stats": {},
+      "attack_interval_s": null,
+      "attack_type": "Area Splash (0.8 Tile Radius; Air & Ground)",
+      "damage_mode": "suicide",
+      "damage_per_attack": 94,
+      "data_sources": {
+        "domain": "movement_classification"
+      },
+      "domain": "ground",
+      "domain_options": [
+        "ground"
+      ],
+      "dps": null,
+      "group": "summons",
+      "heal_per_attack": null,
+      "housing": 2,
+      "hp": 600,
+      "hps": null,
+      "immune_to_spells": false,
+      "level": 9,
+      "mechanics": "",
+      "movement_speed": 24,
+      "preferred_target": "Defenses (Damage x4)",
+      "range_tiles": 2,
+      "reference_slug": null,
+      "revision": 626720,
+      "source_title": "Yeti/Yetimite",
+      "source_url": "https://clashofclans.fandom.com/wiki/Yeti/Yetimite?oldid=626720",
+      "target_domains": [
+        "ground",
+        "air"
+      ],
+      "targets": "ground, air",
+      "wiki_constants": {
+        "Attack Type": "Area Splash (0.8 Tile Radius; Air & Ground)",
+        "Housing Space": 2,
+        "Movement Speed": 24,
+        "Preferred Target": "Defenses (Damage x4)",
+        "Range": "2 tiles"
+      },
+      "wiki_level_stats": {
+        "Damage": 94,
+        "Damage vs. Defenses": 376,
+        "Damage vs. Resource Building": 47,
+        "Damage vs. Town Hall": 188,
+        "Hitpoints": 600,
+        "Level": 9
+      },
+      "wiki_url": "https://clashofclans.fandom.com/wiki/Yeti/Yetimite"
+    }
+  },
+  "schema": 1,
+  "scope": "Maximum permanent Home Village research levels by the snapshot; optional event-boosted variants, equipment and temporary troops excluded.",
+  "snapshot_date": "2026-12-07",
+  "town_hall": 19
+}
