@@ -15,7 +15,7 @@ Its own [README](raidbench/README.md) and the other Markdown files in that folde
 
 ### Why it is archived
 
-Vishruth said its numbers were not accurate. The team moved to cocsim (`competition/cocsim`), which is built from the client's data tables (not redistributed). RaidBench is kept for reference and is not maintained. Its modules still import `competition.raidbench`, so nothing in it runs from here, and pytest skips the whole `competition/archive` folder.
+Vishruth said its numbers were not accurate. The team moved to ClashSim (`competition/cocsim`), which is built from the client's data tables; their export is included at `competition/cocsim/data/coc-18.600.7-th18.json`. RaidBench is kept for reference and is not maintained. Its modules still import `competition.raidbench`, so nothing in it runs from here, and pytest skips the whole `competition/archive` folder.
 
 ### What stays live
 

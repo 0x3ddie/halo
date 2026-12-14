@@ -1,8 +1,8 @@
-# cocsim
+# ClashSim
 
-cocsim plays Town Hall 18 Clash of Clans raids from the client's data tables. This folder holds the Rust simulator
+ClashSim plays Town Hall 18 Clash of Clans raids from the client's data tables. This folder holds the Rust simulator
 (`sim/`), its Linux build (`lib/`, see [lib/README.md](lib/README.md)), the base layouts (`layouts/`), the client's
-table export (`data/`), and the Python harness that trains and scores Inkling-2-Mini on cocsim with Halo.
+table export (`data/`), and the Python harness that trains and scores Inkling-2-Mini on ClashSim with Halo.
 
 The export is included at `data/coc-18.600.7-th18.json` in this folder: the client's data tables, extracted from the
 game client (version 18.600.7), (c) Supercell, included so the eval can be rerun. The simulator, the prompts and the
@@ -26,7 +26,7 @@ reasoning included. The answer plays the way the game takes taps (`plan.Rules.re
 Each repair is counted by kind (`plan.VIOLATIONS`), and an answer is legal only with none at all, an unknown key or an
 action written out of the order it plays in included. An answer that is not one JSON object, names no loadout of the
 menu or keeps no action scores 0. The eval takes nothing off for a violation. Beside the scores it reports `strict`, the
-score with every answer holding a violation scored 0; `played`, 1 for an answer cocsim played; the share of answers the
+score with every answer holding a violation scored 0; `played`, 1 for an answer ClashSim played; the share of answers the
 rules never read (`unread`: cut at the token cap, or empty), which hold no violation; the share of answers with any
 violation (`violation_rate`), the share holding each kind and each kind's count; and, by the loadout picked, the
 answers, their share and mean reward. It also reports how many bases each loadout was picked most on
@@ -37,7 +37,7 @@ repaired answer in the model's own words would teach the violation it holds.
 
 A menu file is JSON: `format` (1), `name`, `placeholder`, `export_sha256` (the table export it was built on), an
 optional `cocsim_sha256`, `searched_on` (the training bases its search played), `loadouts` (at most 16, each
-`{id, army, stats}`, the army in cocsim's `Loadout` form, the id `none` kept for answers that name no loadout) and
+`{id, army, stats}`, the army in ClashSim's `Loadout` form, the id `none` kept for answers that name no loadout) and
 `example` (`{base, sym, answer, source}`). `read_menu` refuses a menu built on another export, one whose search played
 a base of any of the suite's sets or off its training list, and one whose example sits on an eval base or does not play
 as written on its training base. A menu's digest (`menu.menu_digest`) is the sha256 of its JSON without `example`, keys
@@ -119,12 +119,12 @@ written against that format, such as a dev script that builds prompts and grades
 
 ## Halo version
 
-cocsim is written against Halo 1.3.1. `modal_runs.py` runs everything in Halo's `hopper-1.3.1` image and its 1.3.1 vLLM
+ClashSim is written against Halo 1.3.1. `modal_runs.py` runs everything in Halo's `hopper-1.3.1` image and its 1.3.1 vLLM
 image, which bring their own Halo at `/workspace`; the Hopper image gets this folder added under it, the vLLM image only
 `sample.py`. Python started from the repository root imports the repository's own `halo/`, which must be 1.3.1 as well:
 Halo's competition branch at b9da225f holds the same files as the image's `/workspace/halo`. With Halo 1.3.1's
 dependencies installed (transformers 5.26.0), Halo 1.3.0 fails at import, in `halo/kernels/hub_kernel_dispatch.py`.
-cocsim has not been tested on Halo 1.3.0.
+ClashSim has not been tested on Halo 1.3.0.
 
 ## Tests
 
@@ -174,18 +174,18 @@ record, so a rerun never reuses steps run on another menu or rows file. Offline 
 penalty in `penalty-pin.json`. The rounds and the vLLM scores pin nothing else: such a folder reused with another model
 or seed keeps the answers it already drew. `rounds` and `expert` start only from a model Halo's merge wrote, such as the
 merged warm start, unless `--from-release` asks for another, such as the release. The judged eval (`score`) resumes only
-an eval whose whole header matches its own: model, menu, cocsim build, seeds and sampling. Offline GRPO refuses a round
+an eval whose whole header matches its own: model, menu, ClashSim build, seeds and sampling. Offline GRPO refuses a round
 whose prompts pass the recipe's `max_prompt_length`, and expert iteration one whose kept rows pass
 `rounds.PROMPT_TOKENS` plus `--cap`. Only a launch under a Modal profile of `modal_runs.EXPORT_PROFILES` (`workbench`,
 the main one, and `rltesting`) ships the table export, the layouts, the suite, `lib/`, `teacher/` and `fixtures/` in its
 image, and only it runs the steps that build prompts or play battles. They run in the Modal workspace of whoever
-launches them and read and write one Volume there, which holds the Hub cache, the cocsim builds and each run's output:
+launches them and read and write one Volume there, which holds the Hub cache, the ClashSim builds and each run's output:
 `raidbench-inkling-cache`, or the name in `COCSIM_VOLUME`, set on every command and created when missing. `--cocsim`
 defaults to the build the image ships, `lib/libcocsim.so`. A folder begun under another path, such as `--cocsim
 /vol/cocsim-8f5277f/libcocsim.so`, resumes only under that path again: the eval refuses to resume under another.
 `plan.py`'s clock is the shipped build's, so a build with another clock, such as 8f5277f's 10,800-tick battles, drops
 late actions that the rules call legal: rescore compares only builds that share it. `sim/modal/` holds the simulator's
-own Modal scripts: `build_lib.py` builds and checks a library from the engine in `sim/` (cocsim 600d2a7, 60 ticks a
+own Modal scripts: `build_lib.py` builds and checks a library from the engine in `sim/` (ClashSim 600d2a7, 60 ticks a
 second), not the shipped `lib/libcocsim.so` ([lib/README.md](lib/README.md)), and `plan.py`, `teacher.py`, `train.py`
 (PPO) and `eval.py` fan the planner, the SFT teacher, training and the simulator's eval out over containers. Each
 docstring shows its command.
@@ -213,7 +213,7 @@ container. Every command below names its workspace with `MODAL_PROFILE`, `E` (a 
 - the Volume (`COCSIM_VOLUME`, by default `raidbench-inkling-cache`), created when missing;
 - Inkling-2-Mini at `BASE_REVISION` in the Volume's Hub cache, which downloaded in about a minute;
 - Halo's Hopper image, built on first use. Every run ships the code, the recipes and, under an export profile, the
-  cocsim build from the checkout.
+  ClashSim build from the checkout.
 
 Everything else is built in `E` and copied over. Sizes are as of December 12:
 
@@ -268,7 +268,7 @@ What needs the table export itself, and so stays in `E` unless the export goes w
 - building rows, menus and their examples.
 
 The environment renders each prompt from the export (unit stats, building sizes and hitpoints, the deploy spots) and
-holds each answer to its roster, and the cocsim library reads the export by path for every battle. A round's
+holds each answer to its roster, and the ClashSim library reads the export by path for every battle. A round's
 sampling, fine-tune and merge read none of it, but each round needs both kinds of step. As things stand, only the warm
 start trains without the export. The rows that go over carry the numbers it lists as text: unit stats in the system
 turn, and building sizes, hitpoints and deploy-spot coordinates in the user turn.
@@ -278,8 +278,8 @@ warm start (one epoch, 2,776 rows, 170 steps on one H200, with its merge and a d
 an expert round with K = 32 on one B200 and one H200 took 69 min and $7.74.
 
 `teacher/teacher-spots.jsonl` (347 records on the 140 training bases, sha256
-`7568c6a513df7012f7802041baf8463a5b46286dd37dcf568bf8cb60f504f921`) holds cocsim's plans on the layouts and their
-scores, battles that read the table export. cocsim's planner (`sim/modal/teacher.py`) attacked each training base with
+`7568c6a513df7012f7802041baf8463a5b46286dd37dcf568bf8cb60f504f921`) holds ClashSim's plans on the layouts and their
+scores, battles that read the table export. ClashSim's planner (`sim/modal/teacher.py`) attacked each training base with
 five armies typed into that script under two search labels, 980 plans on the 8f5277f build. Each positioned drop then
 moved to the nearest of the base's 64 deploy spots (`spots.py`): 0.9 tiles on average, 4.3 at most. Every spot-form plan
 compiled, and replays at battle seeds 0 to 2 scored 313.8 on average, against the originals' 330.2. For each base and

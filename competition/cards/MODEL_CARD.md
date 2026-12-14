@@ -14,14 +14,14 @@ tags:
 - clash-of-clans
 - planning
 datasets:
-- "TODO(Vishruth: the dataset repo id)"
+- "eddie-c/th18-attack-plans"
 ---
 
-# Inkling-2-Mini LoRA: planning Town Hall 18 Clash of Clans attacks in cocsim
+# Inkling-2-Mini LoRA: planning Town Hall 18 Clash of Clans attacks in ClashSim
 
 This model was made for the **White Circle Halo Competition**, track `ft-inkling`. It is one LoRA adapter on [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) at commit `fcd43a4241eb71e9f56f5f4d4bb125438cc613d9`, trained from that release with [Halo](https://github.com/whitecircle/halo) 1.3.1: one epoch of SFT, with no expert round or GRPO after it. It replaces our first model, a different adapter trained on an earlier menu of searched armies; a rule written down before this one had any result chose it over that one (Results).
 
-Code, eval and data generation: TODO(Vishruth: public fork URL and branch), folder `competition/cocsim`. Writeup: TODO(Vishruth: writeup URL). Training data: TODO(Vishruth: dataset repo id).
+Code, eval and data generation: [github.com/0x3ddie/halo](https://github.com/0x3ddie/halo/tree/submission), branch `submission`, folder `competition/cocsim`. Writeup: [eddie-c-clashbench-th18.static.hf.space/writeup.html](https://eddie-c-clashbench-th18.static.hf.space/writeup.html), on the [project website](https://huggingface.co/spaces/eddie-c/clashbench-th18). Training data: [eddie-c/th18-attack-plans](https://huggingface.co/datasets/eddie-c/th18-attack-plans), revision `d5a1e1720ebcee318f27666dca9758fa1de5b017`.
 
 ## Files
 
@@ -36,7 +36,7 @@ Code, eval and data generation: TODO(Vishruth: public fork URL and branch), fold
 
 The optimizer, scheduler and RNG states of the checkpoint are not included.
 
-The model was trained and scored with the menu `fixr1-gated` (`competition/cocsim/menus/fixr1-gated.json`, sha256 `9657f28fc47e30a4da68d5aae1c07de4bfbf08acd561aebd1dd1087e82ed5629`, added in commit `a43686d6`) and cocsim 2561ce8 (library sha256 `49622c2027aa2c97148afd13ddf599a5883038e52b7ea3f1b5ebc573fabef7e7`).
+The model was trained and scored with the menu `fixr1-gated` (`competition/cocsim/menus/fixr1-gated.json`, sha256 `9657f28fc47e30a4da68d5aae1c07de4bfbf08acd561aebd1dd1087e82ed5629`, added in commit `a43686d6`) and ClashSim 2561ce8 (library sha256 `49622c2027aa2c97148afd13ddf599a5883038e52b7ea3f1b5ebc573fabef7e7`).
 
 ## What it does
 
@@ -50,19 +50,19 @@ The menu's loadouts, each with camp troops, four heroes with equipment and pets,
 | `loondr` | air | 19 Balloon, 8 Rocket Balloon, 6 Dragon Rider, 1 Super Dragon, 1 Minion | Air Troop Launcher | Barbarian King, Dragon Duke, Grand Warden, Minion Prince | yes |
 | `drider` | air | 14 Dragon Rider, 1 Minion | Air Troop Launcher | Archer Queen, Dragon Duke, Grand Warden, Minion Prince | no |
 
-An army tournament in cocsim chose seven loadouts from 253 candidate armies on the training bases: armies the planner proposed by open search, and seeded random troop draws whose heroes, spells and siege machine the planner searched. No army was written by hand. Three of the seven, chosen for budget, were written into this menu with the attacking Clan Castle left empty. Plain drops of each in the real game were compared with the simulator under a rule fixed before the plays, and `drider` failed it, 18.5 points high, so no training row teaches it; we had first kept it after another Dragon Rider army failed the same rule, a departure from that rule. The menu still lists it.
+An army tournament in ClashSim chose seven loadouts from 253 candidate armies on the training bases: armies the planner proposed by open search, and seeded random troop draws whose heroes, spells and siege machine the planner searched. No army was written by hand. Three of the seven, chosen for budget, were written into this menu with the attacking Clan Castle left empty. Plain drops of each in the real game were compared with the simulator under a rule fixed before the plays, and `drider` failed it, 18.5 points high, so no training row teaches it; we had first kept it after another Dragon Rider army failed the same rule, a departure from that rule. The menu still lists it.
 
-cocsim, a battle simulator built from the client's data tables, plays the answer and scores 100 × stars + destruction percent, out of 400. The headline strict score gives an answer that breaks any rule 0; the clamped (repaired) score plays what it can of a broken answer and counts each violation, and the protocol score zeroes only the violations the suite's protocol calls invalid. This model was trained, chosen and scored on cocsim 2561ce8.
+ClashSim (its code lives under `competition/cocsim/`), a battle simulator built from the client's data tables, plays the answer and scores 100 × stars + destruction percent, out of 400. The headline strict score gives an answer that breaks any rule 0; the clamped (repaired) score plays what it can of a broken answer and counts each violation, and the protocol score zeroes only the violations the suite's protocol calls invalid. This model was trained, chosen and scored on ClashSim 2561ce8.
 
 ## Intended use
 
-Research on planning with language models in a simulated game, and reproducing the competition result. Not for live play: it was trained and scored only in cocsim, its one check in the real game failed the pass we had set for it in advance and did no better than a plain drop of the same army (Results), and it plays only the menu it was trained with.
+Research on planning with language models in a simulated game, and reproducing the competition result. Not for live play: it was trained and scored only in ClashSim, its one check in the real game failed the pass we had set for it in advance and did no better than a plain drop of the same army (Results), and it plays only the menu it was trained with.
 
 ## Results
 
 ### Heldout
 
-The 14 heldout bases of the suite `th18-v2`, sampling seeds 0, 1 and 2 (42 answers per model), think mode, battle seeds 0 to 2, menu `fixr1-gated`, cocsim 2561ce8. This model samples at temperature 0.05 and the base model at 1.0. Scores are shares of 400.
+The 14 heldout bases of the suite `th18-v2`, sampling seeds 0, 1 and 2 (42 answers per model), think mode, battle seeds 0 to 2, menu `fixr1-gated`, ClashSim 2561ce8. This model samples at temperature 0.05 and the base model at 1.0. Scores are shares of 400.
 
 | | Base Inkling-2-Mini, T 1.0 | This model, T 0.05 | This − base (paired by base, 95% CI) |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ The whole gain is rule-following. The strict score gives an answer that breaks a
 
 ### How it was chosen
 
-At 02:48 UTC on December 14, before this model had a result, we wrote down that it would ship only if, on the 15 dev bases (sampling seed 0, think mode, temperature 0.05, battle seeds 0 to 2, cocsim 2561ce8), its mean reward minus our first model's, paired by base, was 0 or more, and it gave no more than 2 fewer rule-clean answers. Our first model's saved dev answers were re-graded on 2561ce8, nothing sampled again.
+At 02:48 UTC on December 14, before this model had a result, we wrote down that it would ship only if, on the 15 dev bases (sampling seed 0, think mode, temperature 0.05, battle seeds 0 to 2, ClashSim 2561ce8), its mean reward minus our first model's, paired by base, was 0 or more, and it gave no more than 2 fewer rule-clean answers. Our first model's saved dev answers were re-graded on 2561ce8, nothing sampled again.
 
 | | Our first model, re-graded | This model | This − first (paired, 95% CI) |
 | --- | --- | --- | --- |
@@ -103,11 +103,11 @@ At 04:56 UTC on December 14, before any result of this model at temperature 1.0 
 
 ### In the real game
 
-We played this model's own answer for the team's own base (temperature 0.05; it picked `loondr` and wrote 28 actions) twice in the game (a private-server copy of the game client at the same version, 18.600.7; we do not name the server), with the attacking Clan Castle empty, after writing down a pass of a mean of 2.0 stars or more. It won 2 stars at 50%, destroying the Town Hall, in 107 s, and 1 star at 48%, destroying the Town Hall, in 75 s: a mean of 1.5 stars and 49%, so it fails. Plain drops of the same army on the same base won 1 star at 46% and 2 stars at 54%, a mean of 1.5 stars and 50%: the model's plan did no better than the plain drop. A third plain drop, 2 stars at 50%, fielded an Ice Hound in place of the Super Dragon, so it is not the same army. All 28 actions executed in both plays; in the first, two deploys put down one unit more or fewer than planned (7 where the plan had 6, and 5 where it had 6). The plan puts 24 of its actions at tick 0, which taps cannot land in one tick: in the game the troops landed in ticks 0 to 18 (the Super Dragon and the Minion at about 90 to 120, after a retried tap), the siege machine and all 8 spells at about ticks 133 to 184, 2 to 3 seconds after the first drop, and the four hero abilities on time. The runner that plays the actions was changed between an earlier attempt, which crashed, and these two plays: it now caps a wave at 24 units. Replaying the two plays as executed, cocsim 2561ce8 gives 1 star at 46% and 1 star at 39%: destruction 4 and 9 points below the game's, and one star fewer in the first play.
+We played this model's own answer for the team's own base (temperature 0.05; it picked `loondr` and wrote 28 actions) twice in the game (a private-server copy of the game client at the same version, 18.600.7; we do not name the server), with the attacking Clan Castle empty, after writing down a pass of a mean of 2.0 stars or more. It won 2 stars at 50%, destroying the Town Hall, in 107 s, and 1 star at 48%, destroying the Town Hall, in 75 s: a mean of 1.5 stars and 49%, so it fails. Plain drops of the same army on the same base won 1 star at 46% and 2 stars at 54%, a mean of 1.5 stars and 50%: the model's plan did no better than the plain drop. A third plain drop, 2 stars at 50%, fielded an Ice Hound in place of the Super Dragon, so it is not the same army. All 28 actions executed in both plays; in the first, two deploys put down one unit more or fewer than planned (7 where the plan had 6, and 5 where it had 6). The plan puts 24 of its actions at tick 0, which taps cannot land in one tick: in the game the troops landed in ticks 0 to 18 (the Super Dragon and the Minion at about 90 to 120, after a retried tap), the siege machine and all 8 spells at about ticks 133 to 184, 2 to 3 seconds after the first drop, and the four hero abilities on time. The runner that plays the actions was changed between an earlier attempt, which crashed, and these two plays: it now caps a wave at 24 units. Replaying the two plays as executed, ClashSim 2561ce8 gives 1 star at 46% and 1 star at 39%: destruction 4 and 9 points below the game's, and one star fewer in the first play. Four short clips of battles on that base, with the account and clan names blurred, are on the [project website](https://huggingface.co/spaces/eddie-c/clashbench-th18): this model's first play, a plain drop of `yeti`, the teacher's searched `yeti` plan and a plain drop of a searched Dragon Rider army.
 
 ### Earlier stage: our first model (a different adapter, not this one)
 
-Our first model was trained on the menu `tournament-fast1`, three Ruin Witch armies (gro1, hyb1, hyb2) with Clan Castle troops, and scored on cocsim 5fbcbc8, which overrated those armies: on 16 battles played in the real game with them, 5fbcbc8 missed the destruction by 21.4 points on average, and the fixed build 2561ce8 by 7.1. On the 14 heldout bases, at sampling seeds 0, 1 and 2, it scored a strict 0.539 at temperature 0.05 against 0.171 for base Inkling-2-Mini at 1.0 (+0.368 [+0.223, +0.511]), with 36 of its 42 answers rule-clean against 11 of 42. Replayed on 2561ce8 (the same 126 saved heldout answers, nothing sampled again), the two strict scores fall to 0.348 and 0.099, a difference of +0.248 [+0.147, +0.355]; its clamped score at 0.05 falls from 0.617 to 0.385, and at 1.0 its clamped lead over the base model falls from +0.119 to +0.086 [-0.012, +0.191]. Temperature 0.05 was chosen for it on the dev set after both models' heldout results at 1.0 (sampling seed 0) had been seen.
+Our first model was trained on the menu `tournament-fast1`, three Ruin Witch armies (gro1, hyb1, hyb2) with Clan Castle troops, and scored on ClashSim 5fbcbc8, which overrated those armies: on 16 battles played in the real game with them, 5fbcbc8 missed the destruction by 21.4 points on average, and the fixed build 2561ce8 by 7.1. On the 14 heldout bases, at sampling seeds 0, 1 and 2, it scored a strict 0.539 at temperature 0.05 against 0.171 for base Inkling-2-Mini at 1.0 (+0.368 [+0.223, +0.511]), with 36 of its 42 answers rule-clean against 11 of 42. Replayed on 2561ce8 (the same 126 saved heldout answers, nothing sampled again), the two strict scores fall to 0.348 and 0.099, a difference of +0.248 [+0.147, +0.355]; its clamped score at 0.05 falls from 0.617 to 0.385, and at 1.0 its clamped lead over the base model falls from +0.119 to +0.086 [-0.012, +0.191]. Temperature 0.05 was chosen for it on the dev set after both models' heldout results at 1.0 (sampling seed 0) had been seen.
 
 Its heldout figures on 5fbcbc8, think mode, scores as shares of 400 with 95% intervals over bases. The first three columns cover sampling seeds 0, 1 and 2; the base model at 0.05 covers sampling seed 0 only:
 
@@ -127,17 +127,17 @@ Paired differences, first model minus the base, on 5fbcbc8: both at 1.0 (samplin
 
 ## Training
 
-- Data: TODO(Vishruth: dataset repo id). Attacks found in cocsim 2561ce8 on the 140 training bases of `th18-v2`: for each base and loadout of the menu, a search of how to use the loadout, its plan moved to the base's 64 deploy spots, then a local refinement; each answer was replayed at battle seeds 0 to 7, and each base kept its best by mean score at seeds 0 to 2, then by mean at seeds 3 to 7, and up to two more close to it. With `drider` left out, the selection kept 219 answers on all 140 bases (`yeti` 95, `loondr` 124). Each kept answer is a row under each of 8 symmetries, except the 2 on the base of the prompt's example, so the rows come from 139 bases: 1,736 rows of 6,782 to 7,542 tokens. Halo holds out 2% of the rows, a random split by row, not by base, as its test split (the recipe's `test_size: 0.02`) and does not train on them: 35 held out, 1,701 trained.
+- Data: [eddie-c/th18-attack-plans](https://huggingface.co/datasets/eddie-c/th18-attack-plans), revision `d5a1e172`. Attacks found in ClashSim 2561ce8 on the 140 training bases of `th18-v2`: for each base and loadout of the menu, a search of how to use the loadout, its plan moved to the base's 64 deploy spots, then a local refinement; each answer was replayed at battle seeds 0 to 7, and each base kept its best by mean score at seeds 0 to 2, then by mean at seeds 3 to 7, and up to two more close to it. With `drider` left out, the selection kept 219 answers on all 140 bases (`yeti` 95, `loondr` 124). Each kept answer is a row under each of 8 symmetries, except the 2 on the base of the prompt's example, so the rows come from 139 bases: 1,736 rows of 6,782 to 7,542 tokens. Halo holds out 2% of the rows, a random split by row, not by base, as its test split (the recipe's `test_size: 0.02`) and does not train on them: 35 held out, 1,701 trained.
 - Recipe: Halo LoRA SFT, rank 16 on the text tower's attention; learning rate 1e-4, cosine, 8 warm-up steps, rows up to 11,264 tokens, seed 0 (`competition/cocsim/recipes/sft-inkling2-mini.yaml`). The config that trained is that file with 1 epoch and 4 accumulation steps a GPU in place of its 2.0 and 16, published here as `recipe.yaml`: data parallel on 4 H200s with 4 accumulation steps of one row each, 16 rows an optimizer step, starting from the release, not from our first adapter. One epoch is 107 optimizer steps; training took 1,299 s, the mean training loss was 0.2505, and the test loss went from 0.2635 at step 25 to 0.2084 at step 107. This adapter is the run's last checkpoint, checkpoint-107.
-- Hardware: Modal, 4 H200s for training, one H200 for each eval, CPU containers for cocsim. The army tournament that chose the menu cost $20.48 of Modal CPU and the teacher pass $8.67, as their drivers counted them. By its log the training container held its 4 H200s for about 27 minutes, training and merge (03:27 to 03:55 UTC on December 14), about 1.8 H200-hours; Modal's bill for the training and the evals was not read.
+- Hardware: Modal, 4 H200s for training, one H200 for each eval, CPU containers for ClashSim. The army tournament that chose the menu cost $20.48 of Modal CPU and the teacher pass $8.67, as their drivers counted them. By its log the training container held its 4 H200s for about 27 minutes, training and merge (03:27 to 03:55 UTC on December 14), about 1.8 H200-hours; Modal's bill for the training and the evals was not read.
 
 ## How to use
 
-The eval loads the model through Halo's own loaders, in Halo's 1.3.1 image, and needs the repository's `competition/cocsim` folder, whose `lib/` holds the build of cocsim 2561ce8 and whose `data/coc-18.600.7-th18.json` holds the client's data tables, extracted from the game client (version 18.600.7), (c) Supercell, and included so the eval can be rerun. This scores base Inkling-2-Mini and this model side by side at temperature 0.05, then the base model at 1.0, and pairs ours with it, into a new, empty folder, on one H200:
+The eval loads the model through Halo's own loaders, in Halo's 1.3.1 image, and needs the repository's `competition/cocsim` folder, whose `lib/` holds the build of ClashSim 2561ce8 and whose `data/coc-18.600.7-th18.json` holds the client's data tables, extracted from the game client (version 18.600.7), (c) Supercell, and included so the eval can be rerun. This scores base Inkling-2-Mini and this model side by side at temperature 0.05, then the base model at 1.0, and pairs ours with it, into a new, empty folder, on one H200:
 
 ```bash
 D=$(mktemp -d)
-python -m competition.cocsim.compare run --adapter TODO(Vishruth: this repo's id) --adapter_revision TODO(Vishruth: the commit to score) \
+python -m competition.cocsim.compare run --adapter eddie-c/inkling-2-mini-th18-attack-planner --adapter_revision 3fa4dd0f77afe26a7e8c03beadc2d59a639baeb6 \
   --menu competition/cocsim/menus/fixr1-gated.json --set heldout --seed 0 1 2 --answer_mode think \
   --temperature 0.05 --output "$D/t005"
 python -m competition.cocsim.evaluate \
@@ -146,13 +146,13 @@ python -m competition.cocsim.evaluate \
 python -m competition.cocsim.compare pair --trained "$D/t005/trained.json" --base "$D/base-t1.json" --output "$D/fair"
 ```
 
-Pass this repository's id as `--adapter` and the commit to score as `--adapter_revision`. `t005/` holds both models at temperature 0.05 and their paired difference; `fair/` holds ours at 0.05 against the base model at 1.0, the headline pairing. The commands sample seeds 0, 1 and 2, the seeds of the headline pairing; the base model at 0.05 has not run on this menu, so `t005/`'s base side is new. They do not run this model at 1.0: that needs a fourth eval, `compare.py run` with `--adapter` at `--temperature 1.0` and `--base "$D/base-t1.json"`, which reuses the saved base eval.
+`--adapter` names this repository and `--adapter_revision` its commit `3fa4dd0f`, which holds the adapter listed under Files (the same sha256). `t005/` holds both models at temperature 0.05 and their paired difference; `fair/` holds ours at 0.05 against the base model at 1.0, the headline pairing. The commands sample seeds 0, 1 and 2, the seeds of the headline pairing; the base model at 0.05 has not run on this menu, so `t005/`'s base side is new. They do not run this model at 1.0: that needs a fourth eval, `compare.py run` with `--adapter` at `--temperature 1.0` and `--base "$D/base-t1.json"`, which reuses the saved base eval.
 
 `--answer_mode plan` asks for the answer with no reasoning.
 
 ## Limitations
 
-- Trained, chosen and scored only in cocsim. cocsim takes its numbers from the client's data tables, but behaviour the tables do not state is a named rule, and only part of it has been checked against the real game, all of it on one base layout. Replayed on 2561ce8, 19 plain drops of searched armies in the real game came out 0.7 points low on average, 13.3 points off in absolute value, and matched the game's stars in 24 of 57 replays (3 battle seeds per play).
+- Trained, chosen and scored only in ClashSim. ClashSim takes its numbers from the client's data tables, but behaviour the tables do not state is a named rule, and only part of it has been checked against the real game, all of it on one base layout. Replayed on 2561ce8, 19 plain drops of searched armies in the real game came out 0.7 points low on average, 13.3 points off in absolute value, and matched the game's stars in 24 of 57 replays (3 battle seeds per play).
 - 2561ce8 is unreliable for air and hybrid armies that lean on heroes: it put one Dragon Rider army 30 points low, for three causes we traced and did not fix, and three others 15 to 25 points high, `drider` among them (18.5). `loondr`'s three plain drops (one of them with an Ice Hound in place of the Super Dragon) were 2.3 points low on average and `yeti`'s two 12 points low.
 - On the team's base the teacher's searched `yeti` plan, the kind of answer this model learns from, won 1 star in both real plays (62% and 58%), against 2 stars in both for the plain drop of the same army; 2561ce8 put the plan 32 and 35 points too high.
 - This model's own answer for that base failed its real-game pass: 1.5 stars and 49% over two plays, no better than the 1.5 stars and 50% of two plain drops of the same army (Results).
